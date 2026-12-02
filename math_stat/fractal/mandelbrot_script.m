@@ -1,5 +1,10 @@
 % The Matlab function can be found in the directory for Matlab.
-%
+
+% Figure: mandelbrot0.png
+
+mandelbrot1('Region',[-2 0.5 -1.3 1.3],'NbrItr',400,'Density',400); ...
+print('mandelbrot0.png', '-dpng', '-r0');
+
 % Figure: mandelbrot1.png
 
 mandelbrot1('Region',[-2 1.5 -1.3 1.3],'NbrItr', 500, 'Periods',[1 2 3 4], 'ColPer',{'red','blue','green','magenta'},'Tol',10^(-8),'Density',150); ...

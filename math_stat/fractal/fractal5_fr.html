@@ -59,7 +59,7 @@ main_title( MStexte, "MMathSStat");
 
 <table class="noB">
 <tr> <td rowspan="1" colspan="1" class="left">
-<a href="fractal4_fr.html"> Document précédent </a> </td>
+<a href="fractal4B_fr.html"> Document précédent </a> </td>
 <td rowspan="1" colspan="1" class="right"> </td>
 </tr>
 </table>
@@ -124,21 +124,22 @@ Mandelbrot.</p>
 
 <h3 id="SS1">Définition</h3>
 
-<p>Presqu'aucune démonstration n'est inclus dans les sections
+<p>Très peu de démonstrations s'ont incluses dans les sections
 théoriques.  La raison principale pour ce choix est qu'elles ne sont
-pas faciles et donc inappropriées pour un site Internet.
-Le lecteur qui veut étudier les démonstrations peut consulter la liste
-de <script language="javascript">
-  buildLinK("#REF", "références",
-  "MMathSStat", "refID", "_top");
+pas faciles et donc inappropriées pour notre simple introduction à l'ensemble
+de Mandelbrot.  Le lecteur qui veut étudier les démonstrations peut
+consulter la liste de <script language="javascript">
+buildLinK("#REF", "références","MMathSStat", "refID", "_top");
 </script>
 au bas de ce document.</p>
 
-<p>Nous avons vu à l'<script language="javascript">
-  buildLinK(fractal4.url_fr+"#egA",
-  "Exemple A du document "+fractal4.text_fr,
-  "MMathSStat", fractal4.id+"egAID", fractal4.target); 
-</script> que toute fonction polynomiale de degré
+<p>Nous avons vu à
+l'<script language="javascript">refResult("fr4A_37","fr","1");</script>
+du document
+<script language="javascript">
+  buildLinK(fractal4A.url_fr,fractal4A.text_fr,"MMathSStat",
+  fractal4A.id, fractal4A.target); </script>
+que toute fonction polynomiale de degré
 <math display="inline"><mn>2</mn></math>
 est conformément conjuguée à une fonction polynomiale
 <math display="inline"><msub><mi>P</mi><mi class="ss1">c</mi></msub></math>
@@ -162,11 +163,12 @@ pour lesquelles l'ensemble de Julia de
 <math display="inline"><msub><mi>P</mi><mi class="ss1">c</mi></msub></math>
 est connexe.</p> 
 
+<div class="Theo">
+<p>
 <script language="javascript">
-divNumbers("Définition","","");
+titleResult("fr5_1","fr");
 </script>
-<p class="Theo">L'<em>ensemble de Mandelbrot</em> est
-l'ensemble
+L'<em>ensemble de Mandelbrot</em> est l'ensemble
 <math display="inline"><mi>M</mi></math>
 définie par</p> 
 
@@ -211,12 +213,11 @@ définie par</p>
 </div>
 
 <p>Il découle de la
-<script language="javascript">refNumbers("propXIII",fractal4.url_fr,
-"proposition suivante")</script>
+<script language="javascript">refResult("fr4B_26","fr","1");</script>
 dans le document
 <script language="javascript">
-buildLinK(fractal4.url_fr,fractal4.text_fr,
-"MMathSStat", fractal4.id, fractal4.target); 
+buildLinK(fractal4B.url_fr,fractal4B.text_fr,
+"MMathSStat", fractal4B.id+"1", fractal4B.target); 
 </script> que</p>
 
 <div class="EQ_center">
@@ -255,7 +256,7 @@ est connexe.</p>
 </div>
 
 <p><script language="javascript">
-  buildLinK("#DH", "A. Douardy and J. Hubbard","MMathSStat", "DHid1", "_top");
+ buildLinK("#DH", "A. Douardy and J. Hubbard [1]","MMathSStat","DHid1","_top");
 </script>
 ont démontré le résultat suivant qui semble contredire ce que l'on
 observe dans la figure précédente.  Nous ne devons jamais oublier que
@@ -264,11 +265,12 @@ numériques et la résolution de l'écran d'ordinateur.  Il n'est donc pas
 surprenant que des détailles minuscules peuvent être manquant dans
 la figure.</p>
 
+<div class="Theo">
+<p>
 <script language="javascript">
-divNumbers("Théorème","","");
+titleResult("fr5_2","fr");
 </script>
-<p class="Theo">L'ensemble de Mandelbrot est connexe et
-simplement connexe.</p>
+L'ensemble de Mandelbrot est connexe et simplement connexe.</p>
 </div>
 
 <p>L'ensemble de Mandelbrot est borné.  Plus précisément, nous avons que
@@ -282,12 +284,11 @@ Pour démontrer cet énoncé, nous remarquons que si
 <math display="inline"><mrow><mi>|</mi><mi>c</mi><mi>|</mi><mo>&gt;</mo>
 <mn>2</mn></mrow></math>,
 alors la démonstration de la
-<script language="javascript">refNumbers("propXVI",fractal4.url_fr,
-"proposition suivante")</script>
+<script language="javascript">refResult("fr4B_30","fr","1");</script>
 dans le document
 <script language="javascript">
-buildLinK(fractal4.url_fr, fractal4.text_fr, "MMathSStat",
-fractal4.id, fractal4.target);
+buildLinK(fractal4B.url_fr, fractal4B.text_fr, "MMathSStat",
+fractal4B.id+"2", fractal4B.target);
 </script>
 peut être légèrement modifiée pour conclure que
 <math display="inline"><mrow><mi>|</mi><msubsup><mi>P</mi>
@@ -332,7 +333,10 @@ Ainsi,
 <mo>&rarr;</mo><mi>&infin;</mi></mrow></math>
 lorsque
 <math display="inline"><mrow><mi>n</mi><mo>&rarr;</mo><mi>&infin;</mi>
-</mrow></math>.
+</mrow></math>
+pour
+<math display="inline"><mrow><mi>|</mi><mi>c</mi><mi>|</mi><mo>&gt;</mo>
+<mn>2</mn></mrow></math>.
 La boule
 <math display="inline"><mover><mrow>
 <msub><mi>B</mi><mn class="ss1">2</mn></msub><mrow>
@@ -425,11 +429,13 @@ n'est pas interprété comme étant un nombre.</p>
 
 <div class="Note" id="rmkPDC">
 <p><em>Remarque</em>: Nous avons mentionné à
+l'<script language="javascript">refResult("fr4A_37","fr","3");</script>
+du document
 <script language="javascript">
-  buildLinK(fractal4.url_fr+"#egA",
-  "l'exemple A du document "+fractal4.text_fr,
-  "MMathSStat", fractal4.id+"egAID2", fractal4.target); 
-</script> que lorsque
+buildLinK(fractal4A.url_fr,fractal4A.text_fr,
+"MMathSStat", fractal4A.id+"3", fractal4A.target); 
+</script>
+que lorsque
 <math display="inline"><mrow><mi>c</mi><mo>&in;</mo><mi>&reals;</mi>
 </mrow></math>
 varie de
@@ -462,12 +468,11 @@ ci-dessous peut être utilisé pour modifier la valeur de
 </div>
 
 <p>Il découle de la
-<script language="javascript">refNumbers("propVII",fractal4.url_fr,
-"proposition suivante");</script>
+<script language="javascript">refResult("fr4A_34","fr","1");</script>    
 dans le document
 <script language="javascript">
-buildLinK(fractal4.url_fr,fractal4.text_fr, "MMathSStat",
-fractal4.id, fractal4.target);
+buildLinK(fractal4A.url_fr,fractal4A.text_fr, "MMathSStat",
+fractal4A.id+"4", fractal4A.target);
 </script> que
 <math display="inline"><mrow><mi>H</mi><mo>&subset;</mo><mi>M</mi></mrow></math>
 car
@@ -480,10 +485,12 @@ a une orbite périodique attractive ou super-attractive, alors
 <math display="inline"><mn>0</mn></math>
 est dans le basin d'attraction de cette orbite périodique.
 
+<div class="Theo">
+<p>
 <script language="javascript">
-divNumbers("Proposition","","");
+titleResult("fr5_3","fr");
 </script>
-<p class="Theo">L'ensemble
+L'ensemble
 <math display="inline"><mi>H</mi></math>
 est un ensemble ouvert.</p>
 </div>
@@ -612,7 +619,7 @@ si
 <math display="inline"><mi>c</mi></math>
 est à l'intérieur d'un voisinage ouvert assez petit de
 <math display="inline"><mi>a</mi></math>
-qui est aussi un sous-ensemble de
+contenu dans
 <math display="inline"><mi>U</mi></math>.
 Donc
 <math display="inline"><msub><mi>P</mi><mi class="ss1">c</mi></msub></math>
@@ -622,7 +629,8 @@ dans un petit voisinage ouvert de
 <math display="inline"><mi>a</mi></math>.
 <span class="Proof_Right">&#8718;</span></p>
 </div>
-<button onclick="moreORless('proof1A','proof1B','proof1C','fr')" class="mORl" id="proof1C">Pour en savoir plus</button>
+<button onclick="moreORless('proof1A','proof1B','proof1C','fr')"
+class="mORl" id="proof1C">Pour en savoir plus</button>
 
 <p>Il découle de la proposition précédente que
 <math display="inline"><mi>H</mi></math>
@@ -630,10 +638,12 @@ est un sous-ensemble de l'intérieur de
 <math display="inline"><mi>M</mi></math>.
 </p>
 
+<div class="Theo">
+<p>
 <script language="javascript">
-divNumbers("Définition","","");
+titleResult("fr5_4","fr");
 </script>
-<p class="Theo">Une composante connexe
+Une composante connexe
 <math display="inline"><mi>W</mi></math>
 de l'intérieur de
 <math display="inline"><mi>M</mi></math>
@@ -644,12 +654,11 @@ est dite <em>hyperbolique</em> si
 </div>
 
 <p>Il découle de la
-<script language="javascript">refNumbers("propXV",fractal4.url_fr,
-"proposition suivante");</script>
+<script language="javascript">refResult("fr4B_29","fr","1");</script>
 dans le document
 <script language="javascript">
-buildLinK(fractal4.url_fr,fractal4.text_fr,
-"MMathSStat", fractal4.id, fractal4.target);
+buildLinK(fractal4B.url_fr,fractal4B.text_fr,
+"MMathSStat", fractal4B.id+"5", fractal4B.target);
 </script>
 que
 <math display="inline"><msub><mi>P</mi><mi class="ss1">c</mi></msub></math>
@@ -658,10 +667,12 @@ pour chaque valeur de
 <math display="inline"><mi>c</mi></math>.
 </p>
 
+<div class="Theo">
+<p>
 <script language="javascript">
-divNumbers("Proposition","","");
+titleResult("fr5_5","fr");
 </script>
-<p class="Theo">Les composantes hyperboliques
+Les composantes hyperboliques
 <math display="inline"><mi>W</mi></math>
 sont des ensembles ouverts.  De plus, la période de l'orbite
 périodique attractive ou super-attractive de
@@ -700,12 +711,11 @@ Soit</p>
 est un sous-ensemble ouvert de
 <math display="inline"><mi>H</mi></math>.
 Il découle de la
-<script language="javascript">refNumbers("propXV",fractal4.url_fr,
-"proposition suivante");</script>
+<script language="javascript">refResult("fr4B_29","fr","2");</script>
 dans le document
 <script language="javascript">
-buildLinK(fractal4.url_fr,fractal4.text_fr,
-"MMathSStat", fractal4.id, fractal4.target); 
+buildLinK(fractal4B.url_fr,fractal4B.text_fr,
+"MMathSStat", fractal4B.id+"6", fractal4B.target); 
 </script>
 que
 <math display="inline"><mrow><msub><mi>W</mi><msub><mi class="ss1">k</mi>
@@ -728,15 +738,18 @@ pour une valeur entière unique
 <math display="inline"><mi>k</mi></math>.
 <span class="Proof_Right">&#8718;</span></p>
 </div>
-<button onclick="moreORless('proof2A','proof2B','proof2C','fr')" class="mORl" id="proof2C">Pour en savoir plus</button>
+<button onclick="moreORless('proof2A','proof2B','proof2C','fr')"
+class="mORl" id="proof2C">Pour en savoir plus</button>
 
 <p>A. Douardy, J. Hubbard and D. Sullivan ont démontré le résultat
 suivant.</p> 
 
+<div class="Theo">
+<p>
 <script language="javascript">
-divNumbers("Théorème","","");
+titleResult("fr5_6","fr");
 </script>
-<p class="Theo">Si
+Si
 <math display="inline"><mi>W</mi></math>
 est une composante hyperbolique de
 <math display="inline"><mi>M</mi></math>,
@@ -794,12 +807,11 @@ sur
 
 <p>Ce théorème demande certaines clarifications.  Premièrement, il
 découle de la
-<script language="javascript">refNumbers("propXV",fractal4.url_fr,
-"proposition suivante");</script>
+<script language="javascript">refResult("fr4B_29","fr","3");</script>
 dans le document
 <script language="javascript">
-buildLinK(fractal4.url_fr,fractal4.text_fr,
-"MMathSStat", fractal4.id, fractal4.target);
+buildLinK(fractal4B.url_fr,fractal4B.text_fr,
+"MMathSStat", fractal4B.id+"7", fractal4B.target);
 </script>
 que
 <math display="inline"><msub><mi>P</mi><mi class="ss1">c</mi></msub></math>
@@ -840,9 +852,14 @@ pour
 <math display="inline"><mrow><mi>j</mi><mo>&ge;</mo><mn>0</mn></mrow></math>.
 Comme nous avons mentionné à la section
 <script language="javascript">
-  buildLinK(fractal4.url_fr+"#SS3",
-  "Une définition équivalente des ensembles de Julia du document "
-  +fractal4.text_fr,"MMathSStat", fractal4.id+"sect3ID", fractal4.target);
+  buildLinK(fractal4A.url_fr+"#SS3",
+  "Une définition équivalente des ensembles de Julia",
+  "MMathSStat", fractal4A.id+"sect3ID", fractal4A.target);
+</script>
+du document
+<script language="javascript">
+  buildLinK(fractal4A.url_fr,fractal4A.text_fr,"MMathSStat",
+  fractal4A.id+"8", fractal4A.target);
 </script>,
 il découle de la règle de dérivation des fonctions composées que
 <math display="inline"><mrow><mfrac><mtext>d</mtext><mrow><mtext>d</mtext>
@@ -880,10 +897,12 @@ démonstration de ce théorème se trouve dans
 <p>Comme nous allons voir très prochainement, la prochaine définition
 joue un rôle majeur dans l'étude de l'ensemble de Mandelbrot.</p>
 
+<div class="Theo">
+<p>
 <script language="javascript">
-divNumbers("Définition","","");
+titleResult("fr5_7","fr");
 </script>
-<p class="Theo">Soit
+Soit
 <math display="inline"><mi>W</mi></math>
 une composante hyperbolique de
 <math display="inline"><mi>M</mi></math>,
@@ -972,10 +991,12 @@ a un point fixe super-attractif à l'origine.</p>
 
 <p>Nous avons aussi le résultat suivant.</p>
 
+<div class="Theo">
+<p>
 <script language="javascript">
-divNumbers("Proposition","propI","");
+titleResult("fr5_8","fr");
 </script>
-<p class="Theo">Pour tout
+Pour tout
 <math display="inline"><mrow><mfrac><mi>p</mi><mi>q</mi></mfrac><mo>&in;</mo>
 <mi>&rationals;</mi><mo>&cap;</mo><mrow>
 <mo fence="true" form="prefix" stretchy="false">]</mo><mn>0</mn>
@@ -1039,10 +1060,13 @@ définie par
 <mi>z</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow>
 </mrow></math>.
 Nous avons de l'<script language="javascript">
-buildLinK(fractal4.url_fr+"#egA",
-"Exemple A du document "+fractal4.text_fr,
-"MMathSStat", fractal4.id+"egAID", fractal4.target);
-</script> que
+refResult("fr4A_37","fr","9");</script>
+du document
+<script language="javascript">
+buildLinK(fractal4A.url_fr,fractal4A.text_fr,"MMathSStat",
+fractal4A.id+"10", fractal4A.target);
+</script>
+que
 <math display="inline"><msub><mi>P</mi><mi class="ss1">c</mi></msub></math>
 est conformément conjuguée à
 <math display="inline"><msub><mi>f</mi><mi class="ss1">&mu;</mi></msub></math>;
@@ -1221,7 +1245,7 @@ peu d'imagination.</p>
 <mo fence="true" form="postfix" stretchy="true">)</mo></mrow>
 <mo fence="true" form="postfix" stretchy="true">}</mo></mrow></mrow></math>
 mentionnés à la
-<script language="javascript">refNumbers("propI");</script>
+<script language="javascript">refResult("fr5_8","fr","1");</script>
 sont des <em>points de bifurcation</em> car, lorsque
 <math display="inline"><mi>c</mi></math>
 varie de
@@ -1246,6 +1270,28 @@ où elle a une orbite périodique attractive de période
 <math display="inline"><mi>q</mi></math>.
 Il y a un nombre infini de points de bifurcation sur la frontière de
 <math display="inline"><msub><mi>W</mi><mn class="ss1">0</mn></msub></math>.
+En particulier, le point
+<math display="inline"><mrow><msub><mi>c</mi><mn class="ss1">0</mn></msub>
+<mo>=</mo><mo form="prefix" stretchy="false">-</mo><mn>3</mn><mi>/</mi>
+<mn>4</mn></mrow></math>
+est un <em>point de bifurcation</em> car, quand
+<math display="inline"><mi>c</mi></math>
+varie de
+<math display="inline"><mrow><mi>c</mi><mi>&in;</mi><msub><mi>W</mi>
+<mn class="ss1">0</mn></msub><mrow></math>
+à
+<math display="inline"><mrow><mi>c</mi><mi>&in;</mi><msub><mi>W</mi>
+<mrow><mn class="ss1">1</mn><mi class="ss1">/</mi>
+<mn class="ss1">2</mn></mrow></msub><mrow></math>
+en passant par
+<math display="inline"><mrow><msub><mi>c</mi><mn class="ss1">0</mn></msub>
+<mo>=</mo><mo form="prefix" stretchy="false">-</mo><mn>3</mn><mi>/</mi>
+<mn>4</mn></mrow></math>,
+la fonction
+<math display="inline"><msub><mi>P</mi><mi class="ss1">c</mi></msub></math>
+passe de la situation où elle a un point fixe attractif à la situation
+où elle a une orbite périodique attractive de période
+<math display="inline"><mn>2</mn></math>.
 </p>
 
 <figure class="center" id="man1">
@@ -1283,9 +1329,10 @@ utilisée pour produire la figure ci-dans cette section calcule seulement un
 nombre fini (bien que grand) d'itérations.  De plus, des points
 <math display="inline"><mrow><mi>c</mi><mi>&in;</mi><msub><mi>W</mi>
 <mn class="ss1">0</mn></msub><mrow></math>
-qui sont très près du point de bifurcation à
-<math display="inline"><mrow><mo form="prefix" stretchy="false">-</mo>
-<mn>3</mn><mi>/</mi><mn>4</mn></mrow></math>
+qui sont très près du point de bifurcation
+<math display="inline"><mrow><msub><mi>c</mi><mn class="ss1">0</mn></msub>
+<mo>=</mo><mo form="prefix" stretchy="false">-</mo><mn>3</mn><mi>/</mi>
+<mn>4</mn></mrow></math>
 peuvent être colorés en bleu par erreur.  Cela est dû au fait que la
 suite
 <math display="inline"><msub><mrow>
@@ -1396,8 +1443,9 @@ Nous avons que
 <mo fence="true" form="postfix" stretchy="false">}</mo></mrow></mrow></math>
 pour un
 <math display="inline"><mrow><msub><mi>c</mi><mn class="ss1">1</mn>
-</msub><mo>&lt;</mo><mo form="prefix" stretchy="false">-</mo><mn>3</mn>
-<mi>/</mi><mn>4</mn></mrow></math>.
+</msub><mo>&lt;</mo><msub><mi>c</mi><mn class="ss1">0</mn></msub>
+<mo>=</mo><mo form="prefix" stretchy="false">-</mo><mn>3</mn><mi>/</mi>
+<mn>4</mn></mrow></math>.
 Le point
 <math display="inline"><msub><mi>c</mi><mn class="ss1">1</mn></msub></math>
 est un point de bifurcation.  La fonction polynomiale
@@ -1486,7 +1534,14 @@ for
 <math display="inline"><mi>c</mi></math>
 décroît jusqu'à
 <math display="inline"><mrow><mo form="prefix" stretchy="false">-</mo>
-<mn>2</mn></mrow></math>.
+<mn>2</mn></mrow></math>
+comme nous l'avons expliquée à
+l'<script language="javascript">refResult("fr4A_37","fr","15");</script>
+du document
+<script language="javascript">
+  buildLinK(fractal4A.url_fr,fractal4A.text_fr,"MMathSStat",
+  fractal4A.id+"10s", fractal4A.target);
+</script>.
 </li>
 </ul>
 
@@ -1819,7 +1874,10 @@ tels que
 <math display="inline"><msub><mi>P</mi><mi class="ss1">c</mi></msub></math>
 a une orbite périodique attractive ou super-attractive de période
 <math display="inline"><mn>12</mn></math>
-(région en rouge), et ainsi de suite.</p>
+(région en rouge), et ainsi de suite.  Nous pouvons trouver d'autres
+<q lang="fr">petits</q> ensembles de Mandelbrot partout au
+<q lang="fr">voisinage</q> du plus grand ensemble de Mandelbrot.
+</p>
 
 <hr class="MMathSStat">
 
@@ -1827,11 +1885,11 @@ a une orbite périodique attractive ou super-attractive de période
 <math display="inline"><msub><mi>P</mi><mi class="ss1">c</mi></msub></math>
 </h3>
 
-<p>Cette section aurait pu être incluse dans le
+<p>Cette section aurait pu être incluse dans le document sur
 <script language="javascript">
-  buildLinK(fractal5.url_en, "document précédent","MMathSStat",
-  fractal5.id+"ID1",fractal5.tager);
-</script> portant sur les ensembles de Julia.  Cependant, puisque que
+  buildLinK(fractal4B.url_fr, fractal4B.text_fr,"MMathSStat",
+  fractal4B.id+"11",fractal4B.tager);
+</script>.  Cependant, puisque que
 cette section est spécifiquement pour la fonction polynomiale
 <math display="inline"><msub><mi>P</mi><mi class="ss1">c</mi></msub></math>
 et est étroitement liée à notre étude de l'ensemble de Mandelbrot, il
@@ -1839,20 +1897,18 @@ est plus approprié de l'inclure dans le présent document.  La majorité
 des démonstrations des résultats énoncés dans cette section se
 trouvent dans
 <script language="javascript">
-  buildLinK("#DH1", "A. Douady and J. Hubbard (1984, 2007)","MMathSStat",
+  buildLinK("#DH1", "A. Douady and J. Hubbard [2]","MMathSStat",
   "DH1ID1","_top");
 </script>.</p>
 
 <p>La
-<script language="javascript">refNumbers("propXIII",fractal4.url_fr,
-"proposition suivante");</script>
+<script language="javascript">refResult("fr4B_26","fr","2");</script>    
 et la
-<script language="javascript">refNumbers("propXIV",fractal4.url_fr,
-"proposition suivante");</script>
+<script language="javascript">refResult("fr4B_28","fr","1");</script>
 dans le document
 <script language="javascript">
-buildLinK(fractal4.url_fr,fractal4.text_fr,"MMathSStat",
-fractal4.id, fractal4.target);
+buildLinK(fractal4B.url_fr,fractal4B.text_fr,"MMathSStat",
+fractal4B.id+"13", fractal4B.target);
 </script> sont valide si l'ensemble de Julia
 <math display="inline"><msub><mi>J</mi><mi class="ss1">P</mi></msub></math>
 est remplacé par l'ensemble de Julia plein
@@ -1867,10 +1923,12 @@ est connexe si et seulement si
 <mi class="ss1">P</mi><mi class="ss2">c</mi></msub></msub></mrow></math>.
 </p>
 
+<div class="Theo">
+<p>
 <script language="javascript">
-divNumbers("Proposition","","");
+titleResult("fr5_9","fr");
 </script>
-<p class="Theo">Si l'ensemble de Julia plein
+Si l'ensemble de Julia plein
 <math display="inline"><msub><mi>K</mi><msub><mi class="ss1">P</mi>
 <mi class="ss2">c</mi></msub></msub></math>
 de
@@ -1907,16 +1965,19 @@ pour
 </p>
 </div>
 
-<p>Nous fournissons cependant un résultat un peu plus fort.  Ce
+<p>Nous fournissons cependant un résultat un peu plus général.  Ce
 résultat n'est pas nécessaire pour cette section car nous considérons
 seulement les ensembles de Julia connexes et même localement
-connexes.  Cependant, ce résultat est utile pour l'étude de l'ensemble
-de Mandelbrot à la prochaine section.</p> 
+connexes.  Cependant, ce résultat est utile pour l'étude des ensembles
+de Julia en général.  De plus, ce résultat et la discussion qui le
+suit sont au coeur de la démonstration du résultat précédent.</p> 
 
+<div class="Theo">
+<p>
 <script language="javascript">
-divNumbers("Proposition","propII","");
+titleResult("fr5_10","fr");
 </script>
-<p class="Theo">Soit
+Soit
 <math display="inline"><msub><mi>K</mi><msub><mi class="ss1">P</mi>
 <mi class="ss2">c</mi></msub></msub></math>
 l'ensemble de Julia plein de
@@ -2140,8 +2201,8 @@ est utilisée.  L'égalité entre les deux formules provient de la relation</p>
 <mn class="ss1">2</mn><mrow>
 <mo form="prefix" stretchy="false" lspace="0em" rspace="0em" class="ss2">-</mo>
 <mi class="ss2">n</mi></mrow></msup></mrow></msup><msup><mrow>
-<mo fence="true" form="prefix" stretchy="false">(</mo><msubsup><mi>P</mi>
-<mi class="ss1">c</mi><mrow>
+<mo fence="false" symmetric="true" minsize="1.5em" maxsize="1.5em">(</mo>
+<msubsup><mi>P</mi><mi class="ss1">c</mi><mrow>
 <mo form="prefix" stretchy="false" lspace="0em" rspace="0em" class="ss1">&compfn;</mo><mrow>
 <mo fence="true" form="prefix" stretchy="false" class="ss1">(</mo>
 <mi class="ss1">n</mi><mo class="ss1">-</mo><mn class="ss1">1</mn>
@@ -2149,8 +2210,8 @@ est utilisée.  L'égalité entre les deux formules provient de la relation</p>
 </mrow></mrow></msubsup><mrow>
 <mo fence="true" form="prefix" stretchy="false">(</mo><mi>z</mi>
 <mo fence="true" form="postfix" stretchy="false">)</mo></mrow>
-<mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mrow><msup>
-<mn class="ss1">2</mn><mrow>
+<mo fence="false" symmetric="true" minsize="1.5em" maxsize="1.5em">)</mo>
+</mrow><mrow><msup><mn class="ss1">2</mn><mrow>
 <mo form="prefix" stretchy="false" lspace="0em" rspace="0em" class="ss2">-</mo>
 <mi class="ss2">n</mi><mo class="ss2">+</mo><mn class="ss2">1</mn></mrow>
 </msup></mrow></msup></mfrac>
@@ -2201,8 +2262,8 @@ est utilisée.  L'égalité entre les deux formules provient de la relation</p>
 <mn class="ss2">3</mn></mrow></msup></msup><mo>&hellip;</mo><msup><mrow>
 <mo fence="true" form="prefix" stretchy="true">(</mo><mn>1</mn><mo>+</mo>
 <mfrac><mi>c</mi><msup><mrow>
-<mo fence="true" form="prefix" stretchy="false">(</mo><msubsup><mi>P</mi>
-<mi class="ss1">c</mi><mrow>
+<mo fence="false" symmetric="true" minsize="1.5em" maxsize="1.5em">(</mo>
+<msubsup><mi>P</mi><mi class="ss1">c</mi><mrow>
 <mo form="prefix" stretchy="false" lspace="0em" rspace="0em" class="ss1">&compfn;</mo>
 <mrow><mo fence="true" form="prefix" stretchy="false" class="ss1">(</mo>
 <mi class="ss1">n</mi><mo class="ss1">-</mo><mn class="ss1">1</mn>
@@ -2210,8 +2271,8 @@ est utilisée.  L'égalité entre les deux formules provient de la relation</p>
 </mrow></mrow></msubsup><mrow>
 <mo fence="true" form="prefix" stretchy="false">(</mo><mi>z</mi>
 <mo fence="true" form="postfix" stretchy="false">)</mo></mrow>
-<mo fence="true" form="postfix" stretchy="false">)</mo></mrow>
-<mn class="ss1">2</mn></msup></mfrac>
+<mo fence="false" symmetric="true" minsize="1.5em" maxsize="1.5em">)</mo>
+</mrow><mn class="ss1">2</mn></msup></mfrac>
 <mo fence="true" form="postfix" stretchy="true">)</mo></mrow><msup>
 <mn class="ss1">2</mn><mrow>
 <mo form="prefix" stretchy="false" lspace="0em" rspace="0em" class="ss2">-</mo>
@@ -2288,10 +2349,12 @@ de la façon suivante.</p>
 <mo fence="true" form="postfix" stretchy="true"></mo></mrow></mrow></math>
 </div>
 
+<div class="Theo">
+<p>
 <script language="javascript">
-divNumbers("Proposition","","");
+titleResult("fr5_11","fr");
 </script>
-<p class="Theo">La fonction
+La fonction
 <math display="inline"><msub><mi>G</mi><mi class="ss1">c</mi></msub></math>
 est bien définie.  De plus,
 <math display="inline"><mrow><msub><mi>G</mi><mi class="ss1">c</mi></msub>
@@ -2568,7 +2631,7 @@ et
 est assez grand pour avoir
 <math display="inline"><mrow><msubsup><mi>P</mi><mi class="ss1">c</mi><mrow>
 <mo form="prefix" stretchy="false" lspace="0em" rspace="0em" class="ss1">&compfn;</mo>
-<msub><mi class="ss1">n</mi><mn class="ss2">1</mn></msub></mrow></msubsup><mrow>
+<mi class="ss1">n</mi></mrow></msubsup><mrow>
 <mo fence="true" form="prefix" stretchy="false">(</mo>
 <msub><mi>P</mi><mi class="ss1">c</mi></msub><mrow>
 <mo fence="true" form="prefix" stretchy="false">(</mo><mi>z</mi>
@@ -2644,7 +2707,7 @@ pour
 <mi class="ss2">c</mi></msub></msub></math>
 de
 <math display="inline"><msub><mi>P</mi><mi class="ss1">c</mi></msub></math>
-est connexe, le lecteur peut vérifier que
+est connexe, alors
 <math display="inline"><mrow><msub><mi>G</mi><mi class="ss1">c</mi>
 </msub><mrow><mo fence="true" form="prefix" stretchy="false">(</mo>
 <mi>z</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow>
@@ -2661,10 +2724,12 @@ pour tout
 </p>
 </div>
 
+<div class="Theo">
+<p>
 <script language="javascript">
-divNumbers("Proposition","","");
+titleResult("fr5_12","fr");
 </script>
-<p class="Theo">Nous avons que
+Nous avons que
 <math display="inline"><msub><mi>G</mi><mi class="ss1">c</mi></msub></math>
 est harmonique,  
 <math display="inline"><mrow><msub><mi>G</mi><mi class="ss1">c</mi></msub>
@@ -2702,7 +2767,7 @@ holomorphe définie localement par
 <mi class="ss1">c</mi><mrow>
 <mo form="prefix" stretchy="false" lspace="0em" rspace="0em" class="ss1">&compfn;</mo>
 <mi class="ss1">m</mi></mrow></msubsup></mrow></math>
-pour
+pour certains
 <math display="inline"><mrow><mi>m</mi><mo>&ge;</mo><mn>0</mn></mrow></math>.
 <span id="proof4A">&nbsp;...</span></p>
 <div id="proof4B" class="moreORless">
@@ -2821,7 +2886,9 @@ tel que
 <mrow><mi class="ss1">m</mi><mo class="ss1">&ge;</mo><mn class="ss1">1</mn>
 </mrow></munder></mrow><msubsup><mi>P</mi><mi class="ss1">c</mi><mrow>
 <mo form="prefix" stretchy="false" lspace="0em" rspace="0em" class="ss1">&compfn;</mo>
+<mrow><mo fence="true" form="prefix" stretchy="false" class="ss1">(</mo>
 <mo form="prefix" stretchy="false" class="ss1">-</mo><mi class="ss1">m</mi>
+<mo fence="true" form="postfix" stretchy="false" class="ss1">)</mo></mrow>
 </mrow></msubsup><mrow>
 <mo fence="true" form="prefix" stretchy="false">(</mo><mi>B</mi>
 <mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>&supset;</mo>
@@ -2902,9 +2969,10 @@ que</p>
 <mo fence="true" form="postfix" stretchy="true">)</mo></mrow></mrow><msup>
 <mn>2</mn><mi class="ss1">m</mi></msup></mfrac><mo>=</mo><mfrac><mrow>
 <mi>ln</mi><mrow><mo fence="true" form="prefix" stretchy="true">(</mo>
-<mrow><mo fence="true" form="prefix" stretchy="true">|</mo><msub>
-<mi>lim</mi><mrow><mi class="ss1">n</mi><mo class="ss1">&rarr;</mo>
-<mi class="ss1">&infin;</mi></mrow></msub><msup><mrow>
+<mrow><mo fence="true" form="prefix" stretchy="true">|</mo>
+<munder><mi>lim</mi><mrow><mi class="ss1">n</mi><mo class="ss1">&rarr;</mo>
+<mi class="ss1">&infin;</mi></mrow></munder>
+<msup><mrow>
 <mo fence="true" form="prefix" stretchy="false">(</mo><msubsup><mi>P</mi>
 <mi class="ss1">c</mi><mrow>
 <mo form="prefix" stretchy="false" lspace="0em" rspace="0em" class="ss1">&compfn;</mo>
@@ -2958,7 +3026,7 @@ que</p>
 <mi class="ss2">c</mi></msub></msub></mrow></math>,
 où
 <math display="inline"><mrow><mi>m</mi><mo>&ge;</mo><mn>0</mn></mrow></math>
-est la plus petite valeur telle que
+est (la plus petite valeur) telle que
 <math display="inline"><mrow>
 <msubsup><mi>P</mi><mi class="ss1">c</mi><mrow>
 <mo form="prefix" stretchy="false" lspace="0em" rspace="0em" class="ss1">&compfn;</mo>
@@ -3100,7 +3168,10 @@ Nous avons que
 <msub><mi>Q</mi><mi class="ss1">c</mi></msub><mrow>
 <mo fence="true" form="prefix" stretchy="false">(</mo><mi>r</mi>
 <mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></math>.
-La famille de courbes orthogonales à la famille de courbes fermées
+Puisque
+<math display="inline"><msub><mi>\phi;</mi><mi class="ss1">c</mi></msub></math>
+est un homéomorphisme conforme, la famille de courbes orthogonales à
+la famille de courbes fermées
 <math display="inline"><msub><mrow>
 <mo fence="true" form="prefix" stretchy="false">{</mo><msub><mi>&Gamma;</mi>
 <mi class="ss1">c</mi></msub><mrow>
@@ -3114,10 +3185,10 @@ est la famille de courbes
 <mo fence="true" form="prefix" stretchy="false">{</mo><msub><mi>&Omega;</mi>
 <mi class="ss1">c</mi></msub><mrow>
 <mo fence="true" form="prefix" stretchy="false">(</mo>
-<mi>r</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow>
-<mo fence="true" form="postfix" stretchy="false">}</mo></mrow><mrow>
-<mi class="ss1">r</mi><mo class="ss1">&gt;</mo><mn class="ss1">1</mn>
-</mrow></msub></math>
+<mi>t</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow>
+<mo fence="true" form="postfix" stretchy="false">}</mo></mrow>
+<mrow><mn class="ss1">0</mn><mo class="ss1">&le;</mo><mi class="ss1">t</mi>
+<mo class="ss1">&lt;</mo><mn class="ss1">1</mn></mrow></msub></math>
 où</p>
 
 <div class="EQ_center">
@@ -3150,39 +3221,7 @@ sont appelées des <em>courbes équipotentielles</em> et les courbes
 <mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></math>
 sont appelées des <em>lignes de champs</em> ou <em>rayons externes</em>.</p>
 
-<p>Puisque</p>
-
-<div class="EQ_center">
-<math display="block" style="display:block math;"><mrow><mi>ln</mi><mrow>
-<mo fence="true" form="prefix" stretchy="false">(</mo><mi>|</mi><msubsup>
-<mi>P</mi><mi class="ss1">c</mi><mrow>
-<mo form="prefix" stretchy="false" lspace="0em" rspace="0em" class+"ss1">&compfn;</mo>
-<mrow><mo fence="true" form="prefix" stretchy="false" class="ss1">(</mo>
-<mi class="ss1">m</mi><mo class="ss1">-</mo><mi class="ss1">k</mi>
-<mo fence="true" form="postfix" stretchy="false" class="ss1">)</mo></mrow>
-</mrow></msubsup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo>
-<mi>z</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow>
-<mi>|</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow>
-<mo>&le;</mo><msup><mn>2</mn><mi class="ss1">m</mi></msup>
-<mo stretchy="false">&hArr;</mo><mi>ln</mi><mrow>
-<mo fence="true" form="prefix" stretchy="true">(</mo><mrow>
-<mo fence="true" form="prefix" stretchy="true">|</mo><mfrac><mrow><msubsup>
-<mi>P</mi><mi class="ss1">c</mi><mrow>
-<mo form="prefix" stretchy="false" lspace="0em" rspace="0em" class="ss1">&compfn;</mo>
-<mrow><mo fence="true" form="prefix" stretchy="false" class="ss1">(</mo>
-<mi class="ss1">m</mi><mo class="ss1">-</mo><mi class="ss1">k</mi>
-<mo fence="true" form="postfix" stretchy="false" class="ss1">)</mo></mrow>
-</mrow></msubsup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo>
-<mi>z</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow>
-</mrow><msup><mn>2</mn><mrow><mi class="ss1">m</mi><mo class="ss1">-</mo>
-<mi class="ss1">k</mi></mrow></msup></mfrac><mo>&le;</mo><msup><mn>2</mn>
-<mi class="ss1">k</mi></msup>
-<mo fence="true" form="postfix" stretchy="true">|</mo></mrow>
-<mo fence="true" form="postfix" stretchy="true">)</mo></mrow>
-<mspace width="1ex"></mspace><mtext>,</mtext></mrow></math>
-</div>
-
-<p>nous obtenons que</p>
+<p>Nous avons que</p>
 
 <div class="EQ_center">
 <math display="block" style="display:block math;"><mrow><mrow>
@@ -3258,7 +3297,10 @@ sont appelées des <em>lignes de champs</em> ou <em>rayons externes</em>.</p>
 <math display="block" style="display:block math;"><mrow><msubsup><mi>P</mi>
 <mi class="ss1">c</mi><mrow>
 <mo form="prefix" stretchy="false" lspace="0em" rspace="0em" class="ss1">&compfn;</mo>
-<mo form="prefix" stretchy="false" class="ss1">-</mo><mi class="ss1">j</mi>
+<mrow><mo fence="true" form="prefix" stretchy="false" class="ss1">(</mo>
+<mo form="prefix" stretchy="false" class="ss1">-</mo>
+<mi class="ss1" class="ss1">j</mi>
+<mo fence="true" form="postfix" stretchy="false" class="ss1">)</mo></mrow>
 </mrow></msubsup><mrow>
 <mo fence="true" form="prefix" stretchy="true">(</mo><msub><mi>Q</mi>
 <mi class="ss1">c</mi></msub><mrow>
@@ -3268,7 +3310,10 @@ sont appelées des <em>lignes de champs</em> ou <em>rayons externes</em>.</p>
 <mo fence="true" form="postfix" stretchy="ture">)</mo></mrow><mo>=</mo>
 <msubsup><mi>P</mi><mi class="ss1">c</mi><mrow>
 <mo form="prefix" stretchy="false" lspace="0em" rspace="0em" class="ss1">&compfn;</mo>
-<mo form="prefix" stretchy="false" class="ss1">-</mo><mi class="ss1">j</mi>
+<mrow><mo fence="true" form="prefix" stretchy="false" class="ss1">(</mo>
+<mo form="prefix" stretchy="false" class="ss1">-</mo>
+<mi class="ss1" class="ss1">j</mi>
+<mo fence="true" form="postfix" stretchy="false" class="ss1">)</mo></mrow>
 </mrow></msubsup><mrow><mo fence="true" form="prefix" stretchy="true">(</mo>
 <mrow><mo fence="true" form="prefix" stretchy="true">{</mo><mi>z</mi>
 <mo lspace="0.2222em" rspace="0.2222em">:</mo><mfrac><mrow><mi>ln</mi>
@@ -3323,8 +3368,12 @@ et considérons les ensembles</p>
 <mi class="ss2">j</mi></mrow></msup></msup>
 <mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mo>=</mo>
 <msubsup><mi>P</mi><mi class="ss1">c</mi><mrow>
-<mo form="prefix" stretchy="false" lspace="0em" rspace="0em" class="ss1">&compfn;</mo>
-<mo form="prefix" stretchy="false" class="ss1">-</mo><mi class="ss1">j</mi>
+<mo form="prefix" stretchy="false" lspace="0em" rspace="0em"
+class="ss1">&compfn;</mo>
+<mrow><mo fence="true" form="prefix" stretchy="false" class="ss1">(</mo>
+<mo form="prefix" stretchy="false" class="ss1">-</mo>
+<mi class="ss1" class="ss1">j</mi>
+<mo fence="true" form="postfix" stretchy="false" class="ss1">)</mo></mrow>
 </mrow></msubsup><mrow><mo fence="true" form="prefix" stretchy="true">(</mo>
 <msub><mi>Q</mi><mi class="ss1">c</mi></msub><mrow>
 <mo fence="true" form="prefix" stretchy="true">(</mo><msup><mi>e</mi><msup>
@@ -3426,7 +3475,9 @@ Donc, </p>
 <mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mo>=</mo>
 <mi>&part;</mi><msubsup><mi>P</mi><mi class="ss1">c</mi><mrow>
 <mo form="prefix" stretchy="false" lspace="0em" rspace="0em" class="ss1">&compfn;</mo>
+<mrow><mo fence="true" form="prefix" stretchy="false" class="ss1">(</mo>
 <mo form="prefix" stretchy="false" class="ss1">-</mo><mi class="ss1">j</mi>
+<mo fence="true" form="postfix" stretchy="false" class="ss1">)</mo></mrow>
 </mrow></msubsup><mrow><mo form="prefix" stretchy="true">(</mo><msub><mi>Q</mi>
 <mi class="ss1">c</mi></msub><mrow>
 <mo fence="true" form="prefix" stretchy="true">(</mo><msup><mi>e</mi><msup>
@@ -3435,17 +3486,17 @@ Donc, </p>
 <mo fence="true" form="postfix" stretchy="true">)</mo></mrow><mo>≈</mo>
 <mi>&part;</mi><msubsup><mi>P</mi><mi class="ss1">c</mi><mrow>
 <mo form="prefix" stretchy="false" lspace="0em" rspace="0em" class="ss1">&compfn;</mo>
+<mrow><mo fence="true" form="prefix" stretchy="false" class="ss1">(</mo>
 <mo form="prefix" stretchy="false" class="ss1">-</mo>
-<mi class="ss1" class="ss1">j</mi></mrow></msubsup>
-<mrow><mo form="prefix" stretchy="true">(</mo><msub><mi>Q</mi>
-<mi class="ss1">c</mi></msub><mrow>
-<mo fence="true" form="prefix" stretchy="true">(</mo><mover>
+<mi class="ss1" class="ss1">j</mi>
+<mo fence="true" form="postfix" stretchy="false" class="ss1">)</mo></mrow>
+</mrow></msubsup>
+<mrow><mo fence="true" form="prefix" stretchy="true">(</mo><mover>
 <mrow><msub><mi>B</mi><msup><mi class="ss1">e</mi><mn class="ss2">8</mn>
 </msup></msub><mo form="prefix" stretchy="false">(</mo><mn>0</mn>
 <mo form="postfix" stretchy="false" lspace="0em" rspace="0em">)</mo></mrow>
 <mo strectchy="true">&macr;</mo>
 </mover><mo fence="true" form="postfix" stretchy="true">)</mo></mrow>
-<mo fence="true" form="postfix" stretchy="true">)</mo></mrow>
 </mrow></math>
 </div>
 
@@ -3544,7 +3595,7 @@ Les points
 <mi class="ss2">j</mi></mrow></msup></msup>
 <mo fence="false" symmetric="true" minsize="1.2em" maxsize="1.7em">)</mo>
 </mrow></mrow></math>
-atteignent
+atteignent l'extérieur de
 <math display="inline"><mrow><msub><mi>Q</mi>
 <mi class="ss1">c</mi></msub><mrow>
 <mo fence="false" symmetric="true" minsize="1.2em" maxsize="1.7em">(</mo>
@@ -3559,6 +3610,7 @@ itérations; c'est-à-dire, nous obtenons
 <mi class="ss1">k</mi></mrow></msubsup><mrow>
 <mo fence="true" form="prefix" stretchy="false">(</mo><mi>z</mi>
 <mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>&in;</mo>
+<mi>&complexes;</mi><mo>&setminus;</mo>
 <msub><mi>Q</mi><mi class="ss1">c</mi></msub><mrow>
 <mo fence="true" form="prefix" stretchy="false">(</mo><msup><mi>e</mi>
 <mn class="ss1">8</mn></msup>
@@ -3579,7 +3631,10 @@ Julia.</p>
 <p>Si l'ensemble de Julia plein
 <math display="inline"><msub><mi>K</mi><msub><mi class="ss1">P</mi>
 <mi class="ss2">c</mi></msub></msub></math>
-est localement connexe, alors il est démontré à l'aide d'un théorème
+est localement connexe, alors
+<math display="inline"><mrow><mi>&part;</mi><msub><mi>K</mi><msub>
+<mi class="ss1">P</mi><mi class="ss2">c</mi></msub></msub></mrow></math>
+est une <em>courbe de Jordan</em> et il est démontré à l'aide d'un théorème
 de Carathéodory que la fonction holomorphe
 <math display="inline"><mrow><msub><mi>&psi;</mi><mi class="ss1">c</mi>
 </msub><mo>=</mo><msubsup><mi>&phi;</mi><mi class="ss1">c</mi><mrow>
@@ -3780,7 +3835,7 @@ Le contexte va déterminer laquelle des deux fonctions est utilisées.</p>
 <math display="inline"><mi>T</mi></math>
 de période
 <math display="inline"><mi>k</mi></math>
-ou un diviseur de
+ou de période un diviseur de
 <math display="inline"><mi>k</mi></math>
 sont de la forme
 <math display="inline"><mrow><mi>t</mi><mo>=</mo><mfrac><mi>j</mi><mrow>
@@ -3908,8 +3963,8 @@ nous utilisons la relation
 <mo fence="true" form="postfix" stretchy="false">)</mo></mrow>
 <mo fence="true" form="postfix" stretchy="false">)</mo></mrow>
 <mn class="ss1">2</mn></msup></mrow></math>
-que nous avons vue dans la démonstration de la première proposition de
-cette section.
+que nous avons vue dans la démonstration de la
+<script language="javascript">refResult("fr5_11","fr","2");</script>.
 Donc</p>
 
 <div class="EQ_center">
@@ -4012,10 +4067,12 @@ procaine section.</p>
 <p>Les points suivants jouent un rôle important dans l'étude des
 ensembles de Julia et de l'ensemble de Mandelbrot.</p>
 
+<div class="Theo">
+<p>
 <script language="javascript">
-divNumbers("Définition","","");
+titleResult("fr5_13","fr");
 </script>
-<p class="Theo">Un point
+Un point
 <math display="inline"><mrow><mi>c</mi><mo>&in;</mo><mi>&complexes;</mi>
 </mrow></math>
 est un <em>point de Misiurewicz</em> si
@@ -4026,12 +4083,11 @@ est un point éventuellement périodique mais n'est pas un point périodique de
 </div>
 
 <p>Il découle de la
-<script language="javascript">refNumbers("propXII",fractal4.url_fr,
-"proposition suivante");</script>
+<script language="javascript">refResult("fr4B_24","fr","1");</script>
 dans le document
 <script language="javascript">
-buildLinK(fractal4.url_en,fractal4.text_fr,
-"MMathSStat", fractal4.id, fractal4.target); 
+buildLinK(fractal4B.url_en,fractal4B.text_fr,
+"MMathSStat", fractal4B.id+"pm1", fractal4B.target); 
 </script>
 que
 <math display="inline"><mrow><msub><mi>J</mi><msub><mi class="ss1">P</mi>
@@ -4041,18 +4097,50 @@ quand
 <math display="inline"><mi>c</mi></math>
 est un point de Misiurewicz.</p>
 
+<div class="Theo">
+<p>
 <script language="javascript">
-divNumbers("Proposition","","");
+titleResult("fr5_14","fr");
 </script>
-<p class="Theo">Si
+Si
 <math display="inline"><mi>c</mi></math>
 est un point qui appartient à une composante hyperbolique de
-l'ensemble de Mandelbrot ou un point de Misiurewicz, alors l'ensemble
-de Julia plein
+l'ensemble de Mandelbrot ou si
+<math display="inline"><mi>c</mi></math>
+est un point de Misiurewicz, alors l'ensemble de Julia plein
 <math display="inline"><msub><mi>K</mi><msub><mi class="ss1">P</mi>
 <mi class="ss2">c</mi></msub></msub></math>
 est localement connexe.</p>
 </div>
+
+<p>La démonstration de la proposition précédente repose sur plusieurs
+résultats démontrés dans la section
+<q lang="fr">Connexité locale de certains ensembles de Julia</q>
+du document par <script language="javascript">
+buildLinK("#DH1", "A. Douady and J. Hubbard [2]","MMathSStat",
+"DH1ID1","_top");</script>.  Si
+<math display="inline"><mi>c</mi></math>
+est un point de Misiurewicz, alors
+<math display="inline"><msub><mi>P</mi><mi class="ss1">c</mi></msub></math>
+est en expansion. De plus,
+<math display="inline"><msub><mi>K</mi><mi class="ss1">P</mi></msub></math>
+est localement connexe pour les fonctions polynomiales en expansion
+<math display="inline"><mi>P</mi></math>.
+En fait, l'énoncé précédent est vrai avec une hypothèse moins
+contraignante.  Nous avons que
+<math display="inline"><msub><mi>K</mi><mi class="ss1">P</mi></msub></math>
+est localement connexe pour les fonctions polynomiales
+<em>sous-hyperboliques</em>
+<math display="inline"><mi>P</mi></math>.
+Nous n'allons pas étudier ce sujet car il demande l'utilisation des
+mesures riemanniennnes.  L'introduction de ce concept va allonger encore
+plus notre introduction aux ensembles de Julia et à l'ensemble de
+Mandelbrot que nous avions prévu courte.</p>
+
+<!-- HERE
+Justify the previous proposition for c a point belonging to an
+hyperbolic component of the Mandelbrot set.
+-->
 
 <p>Il va être utilise pour l'étude de l'ensemble de Mandelbrot dans la
 prochaine section de pouvoir décrire certaines rayons externes de
@@ -4220,8 +4308,12 @@ si
 <math display="inlie"><mrow><mi>c</mi><mo>&ne;</mo><mn>0</mn></mrow></math>.
 </p>
 
-<div class="Example" id="egA">
-<p><em>Exemple A</em>: Nous considérons la composante hyperbolique
+<div class="Example">
+<p>
+<script language="javascript">
+titleResult("fr5_23","fr");
+</script>
+Nous considérons la composante hyperbolique
 <math display="inline"><msub><mi>W</mi><mrow><mn class="ss1">1</mn>
 <mi class="ss1">/</mi><mn class="ss1">2</mn></mrow></msub></math>.
 Nous avons que
@@ -4313,8 +4405,12 @@ aboutissent à
 </div>
 </div>
 
-<div class="Example" id="egB">
-<p><em>Exemple B (<script language="javascript">
+<div class="Example">
+<p>
+<script language="javascript">
+titleResult("fr5_24","fr");
+</script>
+<em>(<script language="javascript">
   buildLinK("#LK", "B. Branner","MMathSStat","LKID5","_top");
 </script>)</em>: Nous considérons la composante hyperbolique 
 <math display="inline"><mi>W</mi></math>
@@ -4469,13 +4565,12 @@ sont les composantes connexes de
 <mi class="ss2">c</mi></msub></msub><mo>&setminus;</mo><msub><mi>J</mi><msub>
 <mi class="ss1">P</mi><mi class="ss2">c</mi></msub></msub></mrow></math>.
 Nous avons de la
-<script language="javascript">refNumbers("propXI",fractal4.url_fr,
-"proposition suivante");</script>
+<script language="javascript">refResult("fr4B_22","fr","21");</script>
 dans le document
 <script language="javascript">
-buildLinK(fractal4.url_fr,fractal4.text_fr, "MMathSStat",fractal4.id, "_top");
-</script>
-que
+buildLinK(fractal4B.url_fr,fractal4B.text_fr,"MMathSStat",fractal4B.id,
+fractal4B.target);
+</script> que
 <math display="inline"><msub><mi>D</mi><mi class="ss1">j</mi></msub></math>
 est simplement connexe.  Nous pouvons définir un homéomorphisme
 <math display="inline"><mrow><msub><mi>&rho;</mi><mi class="ss1">j</mi>
@@ -4589,10 +4684,12 @@ Cet arc régulier est unique.</p>
 </div>
 </div>
 
+<div class="Theo">
+<p>
 <script language="javascript">
-divNumbers("Définition","","");
+titleResult("fr5_15","fr");
 </script>
-<p class="Theo">Soit
+Soit
 <math display="inline"><mrow><msub><mi>A</mi><mi class="ss1">c</mi></msub>
 <mo>=</mo><msub><mrow><mo fence="true" form="prefix" stretchy="true">{</mo>
 <msubsup><mi>P</mi><mi class="ss1">c</mi><mrow>
@@ -4651,8 +4748,12 @@ est injective sur la fermeture de chacune des composantes connexes de
 </math>.
 </p>
 
-<div class="Example" id="egC">
-<p><em>Exemple C</em>: Nous avons dessiné à droite dans la figure
+<div class="Example">
+<p>
+<script language="javascript">
+titleResult("fr5_25","fr");
+</script>
+Nous avons dessiné à droite dans la figure
 ci-dessous un schéma de l'arbre de Hubbert
 <math display="inline"><msub><mi>H</mi><mi class="ss1">c</mi></msub></math>
 de
@@ -4721,10 +4822,12 @@ est un point fixe répulsif car
 </mrow></math>.
 </p>
 
+<div class="Theo">
+<p>
 <script language="javascript">
-divNumbers("Proposition","propIII","");
+titleResult("fr5_16","fr");
 </script>
-<p class="Theo">Soit
+Soit
 <math display="inline"><mrow><msub><mover><mi>A</mi>
 <mo stretchy="false" style="math-depth:0;">&circ;</mo></mover>
 <mi class="ss1">c</mi></msub><mo>=</mo><msub><mi>A</mi><mi class="ss1">c</mi>
@@ -4910,10 +5013,12 @@ les régions dénotées par I, II et III.</p>
        alt="Illustration d'un point avec trois accès." class="framed">
 </div>
 
+<div class="Theo">
+<p>
 <script language="javascript">
-divNumbers("Proposition","","");
+titleResult("fr5_17","fr");
 </script>
-<p class="Theo">Nous assumons que 
+Nous assumons que 
 <math display="inline"><mrow><mi>z</mi><mo>&in;</mo><msub><mi>H</mi>
 <mi class="ss1">c</mi></msub><mo>&cap;</mo><mi>&part;</mi><msub><mi>K</mi>
 <msub><mi class="ss1">P</mi><mi class="ss2">c</mi></msub></msub></mrow></math>
@@ -4956,10 +5061,12 @@ et
 <mo>=</mo><mn>1</mn></mrow></math>
 autrement.</p>
 
+<div class="Theo">
+<p>
 <script language="javascript">
-divNumbers("Proposition","","");
+titleResult("fr5_18","fr");
 </script>
-<p class="Theo">Si
+Si
 <math display="inline"><mrow><msub><mi>A</mi><mi class="ss1">c</mi></msub>
 <mo>=</mo><msub><mrow><mo fence="true" form="prefix" stretchy="true">{</mo>
 <msubsup><mi>P</mi><mi class="ss1">c</mi><mrow>
@@ -5069,9 +5176,8 @@ est un point fixe, alors
 </div>
 
 <div class="Example">
-<p><em>Exemple</em>: À l'<script language="javascript">
-buildLinK("#egC","Exemple C","MMathSStat","egCId2","_top"); 
-</script>, nous avons que
+<p><em>Exemple</em>: À l<script language="javascript">
+refResult("fr5_25","fr","1");</script>, nous avons que
 <math display="inline"><mrow><msub><mi>A</mi><mi class="ss1">c</mi></msub>
 <mo>=</mo><msub><mrow><mo fence="true" form="prefix" stretchy="true">{</mo>
 <msubsup><mi>P</mi><mi class="ss1">c</mi><mrow>
@@ -5189,10 +5295,12 @@ pour
 <mo form="postfix" stretchy="false">}</mo></mrow></mrow></math>.
 </p>
 
+<div class="Theo">
+<p>
 <script language="javascript">
-divNumbers("Théorème","theoIV","");
+titleResult("fr5_19","fr");
 </script>
-<p class="Theo">Supposons que
+Supposons que
 <math display="inline"><mrow><mi>z</mi><mo>&in;</mo><msub><mi>A</mi>
 <mi class="ss1">c</mi></msub></mrow></math>
 et que
@@ -5369,7 +5477,7 @@ assez près de
 
 <p>Donc, pour déterminer la valeur de
 <math display="inline"><mi>t</mi></math> au
-<script language="javascript">refNumbers("theoIV")</script>,
+<script language="javascript">refResult("fr5_19","fr","4");</script>,
 nous avons seulement à prendre en note les itérations des
 accès relativement à
 <math display="inline"><msub><mi>T</mi><mi class="ss1">c</mi></msub></math>
@@ -5377,11 +5485,12 @@ sous l'action de
 <math display="inline"><msub><mi>P</mi><mi class="ss1">c</mi></msub></math>.
 Nous allons illustrer cet énoncé dans les exemples ci-dessous.</p>
 
+<div class="Theo">
+<p>
 <script language="javascript">
-divNumbers("Corollaire","","");
+titleResult("fr5_20","fr");
 </script>
-<p class="Theo">Il y a un et seulement un rayon externe qui
-aboutit à
+Il y a un et seulement un rayon externe qui aboutit à
 <math display="inline"><mrow><mi>z</mi><mo>&in;</mo><msub><mi>A</mi>
 <mi class="ss1">c</mi></msub></mrow></math>
 par accès à  
@@ -5407,8 +5516,12 @@ est un nombre premier si et seulement si
 est un point périodique.</p>
 </div>
 
-<div class="Example" id="egD">
-<p><em>Exemple D</em>: Nous considérons
+<div class="Example">
+<p>
+<script language="javascript">
+titleResult("fr5_26","fr");
+</script>
+Nous considérons
 <math display="inline"><msub><mi>P</mi><mi class="ss1">c</mi></msub></math>
 avec
 <math display="inline"><mrow><mi>c</mi><mo>=</mo><mi>i</mi></mrow></math>.
@@ -5596,7 +5709,7 @@ lorsqu'ils sont multipliés par
 Notons qu'il y a deux accès à
 <math display="inline"><msub><mi>z</mi><mn class="ss1">0</mn></msub></math>.
 Le lecteur est invité à vérifier que le
-<script language="javascript">refNumbers("theoIV");</script>
+<script language="javascript">refResult("fr5_19","fr","5");</script>
 donne ces deux valeurs de
 <math display="inline"><mi>t</mi></math>
 comme nous l'avons fait au paragraphe précédent.
@@ -5615,8 +5728,12 @@ et
 </math>?</p>
 </div>
 
-<div class="Example" id="egE">
-<p><em>Exemple E</em>: Nous considérons
+<div class="Example">
+<p>
+<script language="javascript">
+titleResult("fr5_27","fr");
+</script>
+Nous considérons
 <math display="inline"><msub><mi>P</mi><mi class="ss1">c</mi></msub></math>
 avec
 <math display="inline"><mrow><mi>c</mi><mo>&approx;</mo>
@@ -5812,7 +5929,7 @@ dans la figure ci-dessous) est
 <mspace width="0.2em"></mspace><mn>1</mn>
 <mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></math>.
 Si nous utilisons le
-<script language="javascript">refNumbers("theoIV");</script>
+<script language="javascript">refResult("fr5_19","fr","6");</script>
 pour trouver la valeur de 
 <math display="inline"><mi>t</mi></math>
 pour le premier rayon externe qui aboutit à 
@@ -5935,7 +6052,7 @@ Nous avons que
 <mi class="ss1">c</mi></msub>
 <mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></math>.
 Comme à la
-<script language="javascript">refNumbers("propIII");</script>,
+<script language="javascript">refResult("fr5_16","fr","7");</script>,
 nous pouvons exprimer
 <math display="inline"><msubsup><mi>H</mi><mi class="ss1">c</mi><mrow>
 <mo fence="true" form="prefix" stretchy="false" class="ss1">[</mo>
@@ -6133,10 +6250,12 @@ pour
 <h3 id="SS4">Courbes équipotentielles et rayons externes de l'ensemble
   de Mandelbrot</h3>
 
+<div class="Theo">
+<p>
 <script language="javascript">
-divNumbers("Proposition","","");
+titleResult("fr5_21","fr");
 </script>
-<p class="Theo">La fonction
+La fonction
 <math display="inline"><mrow><msub><mi>&phi;</mi><mi class="ss1">c</mi></msub>
 <mo lspace="0.2222em" rspace="0.2222em">:</mo><mi>&complexes;</mi>
 <mo>&setminus;</mo><mover><mrow><msub><mi>B</mi><mi class="ss1">a</mi>
@@ -6150,7 +6269,7 @@ divNumbers("Proposition","","");
 </mrow><mo strectchy="true">&macr;</mo>
 </mover></mrow></math>
 définie à la
-<script language="javascript">refNumbers("propII");</script>
+<script language="javascript">refResult("fr5_10","fr","8");</script>
 peut être étendu à un homéomorphisme conforme
 <math display="inline"><mrow><msub><mi>&phi;</mi><mi class="ss1">c</mi>
 </msub><mo lspace="0.2222em" rspace="0.2222em">:</mo><mi>&complexes;</mi>
@@ -6565,6 +6684,10 @@ où</p>
 <p>Comme pour les ensembles de Julia pleins, ces courbes sont appelées
 <em>lignes de champs</em> ou <em>rayons externes</em>.</p>
 
+<!--  HERE
+The nest statement has to be updated ?????
+-->
+
 <p>Puisque nous ne savons pas si l'ensemble de Mandelbrot est
 localement connexe, nous ne savons pas si la fonction
 <math display="inline"><mrow><msub><mi>&psi;</mi><mi class="ss1">M</mi>
@@ -6593,10 +6716,12 @@ aboutissent sur la frontière de
 <math display="inline"><mi>M</mi></math>.
 Nous résumons ci-dessous ce qui est connu à ce sujet.</p>
 
+<div class="Theo">
+<p>
 <script language="javascript">
-divNumbers("Proposition","","");
+titleResult("fr5_22","fr");
 </script>
-<p class="Theo">Supposons que
+Supposons que
 <math display="inline"><mrow><mi>t</mi><mo>&in;</mo>
 <mi>&rationals;</mi><mi>/</mi><mi>&integers;</mi></mrow></math>.
 Alors, le rayon externe
@@ -6714,17 +6839,11 @@ est pair.</p>
 
 <div class="Example">
 <p><em>Exemple</em>: Nous obtenons les résultats suivants en se basant
-sur des exemples
-<script language="javascript">
-  buildLinK("#egA","Exemple A","MMathSStat","egAID", "_top"); 
-</script>, <script language="javascript">
-  buildLinK("#egB","Exemple B","MMathSStat","egBID", "_top"); 
-</script>, <script language="javascript">
-  buildLinK("#egD","Exemple D","MMathSStat","egCID", "_top"); 
-</script> et
-<script language="javascript">
-  buildLinK("#egE","Exemple E","MMathSStat","egDID", "_top"); 
-</script>.</p>
+sur les exemples
+<script language="javascript">refResult("fr5_23","fr","3");</script>,
+<script language="javascript">refResult("fr5_24","fr","4");</script>,
+<script language="javascript">refResult("fr5_26","fr","5");</script> et
+<script language="javascript">refResult("fr5_27","fr","6");</script>.</p>
 
 <ul>
 <li>Les deux rayon externes de
@@ -6888,7 +7007,7 @@ avec
 </mrow></math>.
 Dans la publication
 <script language="javascript">
-  buildLinK("#DH2","A. Douady and J. Hubbard (1985)","MMathSStat",
+  buildLinK("#DH2","A. Douady and J. Hubbard [3]","MMathSStat",
   "DH2ID", "_top");
 </script>, ils montrent que des ensembles de Mandelbrot sont présents
 dans l'espace paramétrique de certaines familles de fonctions
@@ -7188,14 +7307,14 @@ mathematics, AMS short course lecture notes (1989), 57-74.</li>
 <li id="AD">A. Douady, <em>Systèmes dynamiques holomorphes</em>,
 Séminaire Bourbaki, 35<sup>e</sup> année, <em>599</em>, Astérisque
 105-106 (1982), 39-63.</li>
-<li id="DH">A. Douady and J. Hubbard, <em>Itération des polynômes
+<li id="DH">A. Douady and J. Hubbard [1], <em>Itération des polynômes
 quadratiques complexes</em>, C. R. Acad. Sci. Paris, <em>294</em> (1982),
 123-126.</li>
-<li id="DH1">A. Douady and J. Hubbard (avec la collaboration de
+<li id="DH1">A. Douady and J. Hubbard [2] (avec la collaboration de
 P. Lavours, T. Lei et P. Sentena), <em>Étude dynamique des polynômes
 complexes</em>, Soc. Math. France (2007). (The initial version was
 published in Publ. Math. Orsay in 1984, 1985.)</li>
-<li id="DH2">A. Douady and J. Hubbard, <em>On the Dynamics of
+<li id="DH2">A. Douady and J. Hubbard [3], <em>On the Dynamics of
 Polynomial-Like Mappings</em>, Ann. Sci. École
 Norm. Sup.,(4) <em>18</em> (1985), 287-343.</li>
 <li id="PJS">H.-O. Peitgen, H. j&#252;rgens and D. Saupe, <em>Chaos
@@ -7204,7 +7323,7 @@ and Fractals: New Frontiers of Science</em>, Springer-Verlag (1992).</li>
 
 <table class="noB">
 <tr><td rowspan="1" colspan="1" class="left">
-<a href="fractal4_fr.html"> Document précédent </a> </td>
+<a href="fractal4B_fr.html"> Document précédent </a> </td>
 <td rowspan="1" colspan="1" class="right"> </d>
 </tr>
 </table>

@@ -299,6 +299,82 @@ function moreORless(IDdots,IDtext,IDbnt,lang) {
 /**********************************************************************
  * Numbering theorems, propositions, ...
  **********************************************************************/
+var RESULTS = new Array();
+var result = 0;
+var chapter = "A";
+
+/* Function to create the mumber of a theorem, a proposition, ...*/
+function newResult(Label,TypeEN,TypeFR,UrlEN,UrlFR,NameEN,NameFR) {
+    const obj = new Object();
+    obj.lbl = Label;
+    obj.tp_en = TypeEN;
+    obj.tp_fr = TypeFR;
+    obj.url_en = UrlEN;
+    obj.url_fr = UrlFR;
+    if ( NameEN !== undefined )
+	obj.nm_en = NameEN;
+    if ( NameFR !== undefined )
+	obj.nm_fr = NameFR;
+    ++result;
+    obj.nbr = chapter+"."+result;
+    RESULTS.push(obj);
+}
+
+function findResult(Label) {
+    for (let i = 0 ; i < RESULTS.length ; i++) {
+	if ( RESULTS[i].lbl === Label )
+	    return RESULTS[i];
+    }
+    return null;
+}
+
+function titleResult(Label,Lang) {
+    obj = findResult(Label);
+    if ( obj != null ) {
+	let nm = obj.nm_en;
+	let tp = obj.tp_en;
+	if ( Lang === "fr" ) {
+	    nm = obj.nm_fr;
+	    tp = obj.tp_fr;
+	}
+	document.write("<em class=\"Theo\" id=\""+obj.lbl+"\">"+
+		   tp+" <font class=\"Theo\">"+obj.nbr+"</font>");
+	if ( nm !== undefined ) {
+	    document.write(" ("+nm+")");
+	}
+	document.write("</em>:");
+    }
+    else {
+	document.write("<em class=\"Theo\">Empty</em>");
+    }
+}
+    
+function refResult(Label,Lang,supp_ID) {
+    var text1 = "";
+    var text2 = "";
+    if ( supp_ID !== undefined )
+	text2 = supp_ID;
+    
+    obj = findResult(Label);
+    if ( obj != null ) {
+	let nm = obj.nm_en;
+	let tp = obj.tp_en;
+	let url = obj.url_en;
+	if ( Lang === "fr" ) {
+	    nm = obj.nm_fr;
+	    tp = obj.tp_fr;
+	    url = obj.url_fr;
+	}
+	if ( nm !== undefined )
+	    text1 = " ("+nm+")";
+	buildLinK(url+"#"+obj.lbl,tp+" "+obj.nbr+text1,"MMathSStat",
+		  "ID"+obj.lbl+obj.result+supp_ID,"_blank");
+    }
+}
+
+/**********************************************************************
+ * Numbering theorems, propositions, ...
+ **********************************************************************/
 var NUMBERS = new Array();
 var numbers = 0;
 

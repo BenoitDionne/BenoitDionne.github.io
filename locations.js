@@ -406,12 +406,19 @@ var fractal3 = new item
      null, null, null, "fractal3", "_top", "fractal3");
 websites[websites_nbr++] = fractal3;
 
-var fractal4 = new item
-    ("Les ensembles de Julia", "Julia Sets",
-     location_bd+"math_stat/fractal/fractal4_fr.html",
-     location_bd+"math_stat/fractal/fractal4_en.html",
-     null, null, null, "fractal4", "_top", "fractal4");
-websites[websites_nbr++] = fractal4;
+var fractal4A = new item
+    ("Les ensembles de Julia : 1<sup>er</sup> partie", "Julia Sets : Part 1",
+     location_bd+"math_stat/fractal/fractal4A_fr.html",
+     location_bd+"math_stat/fractal/fractal4A_en.html",
+     null, null, null, "fractal4A", "_top", "fractal4A");
+websites[websites_nbr++] = fractal4A;
+
+var fractal4B = new item
+    ("Les ensembles de Julia : 2<sup>e</sup> partie", "Julia Sets : Part 2",
+     location_bd+"math_stat/fractal/fractal4B_fr.html",
+     location_bd+"math_stat/fractal/fractal4B_en.html",
+     null, null, null, "fractal4B", "_top", "fractal4B");
+websites[websites_nbr++] = fractal4B;
 
 var fractal5 = new item
     ("L'ensemble de Mandelbrot", "Mandelbrot Set",
@@ -669,6 +676,356 @@ var MAAcasestudies = new item
 websites[websites_nbr++] = MAAcasestudies;
 
 /******************************************************************
+ * List of results (theorems, propositions, ...) for the seciton on
+ *  chaos and fractals.
+ ******************************************************************/
+
+result = 0;
+chapter = "A";
+newResult("fr0_1", "Definition", "Définition", fractal0.url_en,
+	  fractal0.url_fr);
+newResult("fr0_2", "Definition", "Définition", fractal0.url_en,
+	  fractal0.url_fr);
+newResult("fr0_3", "Proposition", "Proposition", fractal0.url_en,
+	  fractal0.url_fr);
+newResult("fr0_4", "Theorem", "Théorème", fractal0.url_en, fractal0.url_fr,
+	  "Fixed Point Theorem or Contraction Mapping Theorem",
+	  "Théorème du point fixe");
+newResult("fr0_5", "Proposition", "Proposition", fractal0.url_en,
+	  fractal0.url_fr);
+newResult("fr0_6", "Proposition", "Proposition", fractal0.url_en,
+	  fractal0.url_fr);
+newResult("fr0_7", "Definition", "Définition", fractal0.url_en,
+	  fractal0.url_fr);
+newResult("fr0_8", "Proposition", "Proposition", fractal0.url_en,
+	  fractal0.url_fr);
+newResult("fr0_9", "Theorem", "Théorème", fractal0.url_en, fractal0.url_fr,
+	  "Period-Doubling Bifurcation",
+	  "bifurcation par doublement de période");
+newResult("fr0_10", "Theorem", "Théorème", fractal0.url_en, fractal0.url_fr);
+newResult("fr0_11", "Theorem", "Théorème", fractal0.url_en, fractal0.url_fr,
+	  "Sarkovskii", "Sarkovskii");
+
+result = 0;
+chapter = "B";
+newResult("fr1_1", "Definition", "Définition", fractal1.url_en,
+	  fractal1.url_fr);
+newResult("fr1_2", "Definition", "Définition", fractal1.url_en,
+	  fractal1.url_fr);
+newResult("fr1_3", "Definition", "Définition", fractal1.url_en,
+	  fractal1.url_fr);
+newResult("fr1_4", "Theorem", "Théorème", fractal1.url_en, fractal1.url_fr,
+	  "Jacobi", "Jacobi");
+newResult("fr1_5", "Definition", "Définition", fractal1.url_en,
+	  fractal1.url_fr);
+newResult("fr1_6", "Proposition", "Proposition", fractal1.url_en,
+	  fractal1.url_fr);
+newResult("fr1_7", "Proposition", "Proposition", fractal1.url_en,
+	  fractal1.url_fr);
+newResult("fr1_8", "Definition", "Définition", fractal1.url_en,
+	  fractal1.url_fr);
+newResult("fr1_9", "Proposition", "Proposition", fractal1.url_en,
+	  fractal1.url_fr);
+newResult("fr1_10", "Proposition", "Proposition", fractal1.url_en,
+	  fractal1.url_fr);
+newResult("fr1_11", "Corollary", "Corollaire", fractal1.url_en,
+	  fractal1.url_fr);
+newResult("fr1_12", "Definition", "Définition", fractal1.url_en,
+	  fractal1.url_fr);
+newResult("fr1_13", "Definition", "Définition", fractal1.url_en,
+	  fractal1.url_fr);
+newResult("fr1_14", "Definition", "Définition", fractal1.url_en,
+	  fractal1.url_fr);
+newResult("fr1_15", "Lemma", "Lemme", fractal1.url_en, fractal1.url_fr);
+newResult("fr1_16", "Lemma", "Lemme", fractal1.url_en, fractal1.url_fr);
+newResult("fr1_17", "Theorem", "Théorème", fractal1.url_en, fractal1.url_fr);
+newResult("fr1_18", "Theorem", "Théorème", fractal1.url_en, fractal1.url_fr);
+
+result = 0;
+chapter = "C";
+newResult("fr2_1", "Proposition", "Proposition", fractal2.url_en,
+	  fractal2.url_fr);
+newResult("fr2_2", "Proposition", "Proposition", fractal2.url_en,
+	  fractal2.url_fr);
+newResult("fr2_3", "Definition", "Définition", fractal2.url_en,
+	  fractal2.url_fr);
+newResult("fr2_4", "Proposition", "Proposition", fractal2.url_en,
+	  fractal2.url_fr);
+newResult("fr2_5", "Theorem", "Théorème", fractal2.url_en, fractal2.url_fr);
+newResult("fr2_6", "Definition", "Définition", fractal2.url_en,
+	  fractal2.url_fr);
+newResult("fr2_7", "Definition", "Définition", fractal2.url_en,
+	  fractal2.url_fr);
+newResult("fr2_8", "Proposition", "Proposition", fractal2.url_en,
+	  fractal2.url_fr);
+newResult("fr2_9", "Theorem", "Théorème", fractal2.url_en, fractal2.url_fr);
+newResult("fr2_10", "Theorem", "Théorème", fractal2.url_en, fractal2.url_fr);
+newResult("fr2_11", "Theorem", "Théorème", fractal2.url_en, fractal2.url_fr);
+newResult("fr2_12", "Theorem", "Théorème", fractal2.url_en, fractal2.url_fr,
+	  "Collage","Collage");
+newResult("fr2_13", "Proposition", "Proposition", fractal2.url_en,
+	  fractal2.url_fr);
+newResult("fr2_14", "Definition", "Définition", fractal2.url_en,
+	  fractal2.url_fr);
+newResult("fr2_15", "Proposition", "Proposition", fractal2.url_en,
+	  fractal2.url_fr);
+newResult("fr2_16", "Definition", "Définition", fractal2.url_en,
+	  fractal2.url_fr);
+newResult("fr2_17", "Definition", "Définition", fractal2.url_en,
+	  fractal2.url_fr);
+newResult("fr2_18", "Theorem", "Théorème", fractal2.url_en, fractal2.url_fr);
+newResult("fr2_19", "Definition", "Définition", fractal2.url_en,
+	  fractal2.url_fr);
+newResult("fr2_20", "Proposition", "Proposition", fractal2.url_en,
+	  fractal2.url_fr);
+newResult("fr2_21", "Theorem", "Théorème", fractal2.url_en, fractal2.url_fr,
+	  "Collage","Collage");
+
+result = 0;
+chapter = "D";
+newResult("fr3_1", "Definition", "Définition", fractal3.url_en,
+	  fractal3.url_fr);
+newResult("fr3_2", "Theorem", "Théorème", fractal3.url_en, fractal3.url_fr);
+newResult("fr3_3", "Proposition", "Proposition", fractal3.url_en,
+	  fractal3.url_fr);
+newResult("fr3_4", "Definition", "Définition", fractal3.url_en,
+	  fractal3.url_fr);
+newResult("fr3_5", "Proposition", "Proposition", fractal3.url_en,
+	  fractal3.url_fr);
+newResult("fr3_6", "Proposition", "Proposition", fractal3.url_en,
+	  fractal3.url_fr);
+newResult("fr3_7", "Definition", "Définition", fractal3.url_en,
+	  fractal3.url_fr);
+newResult("fr3_8", "Proposition", "Proposition", fractal3.url_en,
+	  fractal3.url_fr);
+newResult("fr3_9", "Proposition", "Proposition", fractal3.url_en,
+	  fractal3.url_fr);
+newResult("fr3_10", "Proposition", "Proposition", fractal3.url_en,
+	  fractal3.url_fr);
+newResult("fr3_11", "Proposition", "Proposition", fractal3.url_en,
+	  fractal3.url_fr);
+newResult("fr3_12", "Definition", "Définition", fractal3.url_en,
+	  fractal3.url_fr);
+newResult("fr3_13", "Proposition", "Proposition", fractal3.url_en,
+	  fractal3.url_fr);
+newResult("fr3_14", "Proposition", "Proposition", fractal3.url_en,
+	  fractal3.url_fr);
+newResult("fr3_15", "Definition", "Définition", fractal3.url_en,
+	  fractal3.url_fr);
+newResult("fr3_16", "Proposition", "Proposition", fractal3.url_en,
+	  fractal3.url_fr);
+newResult("fr3_17", "Proposition", "Proposition", fractal3.url_en,
+	  fractal3.url_fr);
+newResult("fr3_18", "Definition", "Définition", fractal3.url_en,
+	  fractal3.url_fr);
+newResult("fr3_19", "Proposition", "Proposition", fractal3.url_en,
+	  fractal3.url_fr);
+newResult("fr3_20", "Proposition", "Proposition", fractal3.url_en,
+	  fractal3.url_fr);
+newResult("fr3_21", "Definition", "Définition", fractal3.url_en,
+	  fractal3.url_fr);
+newResult("fr3_22", "Definition", "Définition", fractal3.url_en,
+	  fractal3.url_fr);
+newResult("fr3_23", "Theorem", "Théorème", fractal3.url_en, fractal3.url_fr);
+
+result = 0;
+chapter = "E";
+newResult("fr4A_1", "Definition", "Définition", fractal4A.url_en,
+	  fractal4A.url_fr);
+newResult("fr4A_37", "Example", "Exemple", fractal4A.url_en,
+	  fractal4A.url_fr);
+newResult("fr4A_2", "Theorem", "Théorème", fractal4A.url_en, fractal4A.url_fr,
+	  "Uniformization Theorem", "Théorème d'uniformisation");
+newResult("fr4A_3", "Definition", "Définition", fractal4A.url_en,
+	  fractal4A.url_fr);
+newResult("fr4A_4", "Theorem", "Théorème", fractal4A.url_en, fractal4A.url_fr,
+	  "Arzela-Ascoli", "Arzela-Ascoli");
+newResult("fr4A_5", "Theorem", "Théorème", fractal4A.url_en, fractal4A.url_fr,
+	  "Montel", "Montel");
+newResult("fr4A_6", "Theorem", "Théorème", fractal4A.url_en, fractal4A.url_fr,
+	  "Montel", "Montel");
+newResult("fr4A_7", "Theorem", "Théorème", fractal4A.url_en, fractal4A.url_fr,
+	  "Schwarz", "Schwarz");
+newResult("fr4A_8", "Definition", "Définition", fractal4A.url_en,
+	  fractal4A.url_fr);
+newResult("fr4A_9", "Theorem", "Théorème", fractal4A.url_en, fractal4A.url_fr);
+newResult("fr4A_10", "Lemma", "Lemme", fractal4A.url_en, fractal4A.url_fr);
+newResult("fr4A_11", "Proposition", "Proposition", fractal4A.url_en,
+	  fractal4A.url_fr);
+newResult("fr4A_12", "Definition", "Définition", fractal4A.url_en,
+	  fractal4A.url_fr);
+newResult("fr4A_13", "Definition", "Définition", fractal4A.url_en,
+	  fractal4A.url_fr);
+newResult("fr4A_14", "Proposition", "Proposition", fractal4A.url_en,
+	  fractal4A.url_fr);
+newResult("fr4A_15", "Proposition", "Proposition", fractal4A.url_en,
+	  fractal4A.url_fr);
+newResult("fr4A_16", "Proposition", "Proposition", fractal4A.url_en,
+	  fractal4A.url_fr);
+newResult("fr4A_17", "Proposition", "Proposition", fractal4A.url_en,
+	  fractal4A.url_fr);
+newResult("fr4A_18", "Proposition", "Proposition", fractal4A.url_en,
+	  fractal4A.url_fr);
+newResult("fr4A_19", "Proposition", "Proposition", fractal4A.url_en,
+	  fractal4A.url_fr);
+newResult("fr4A_20", "Proposition", "Proposition", fractal4A.url_en,
+	  fractal4A.url_fr);
+newResult("fr4A_21", "Proposition", "Proposition", fractal4A.url_en,
+	  fractal4A.url_fr);
+newResult("fr4A_22", "Definition", "Définition", fractal4A.url_en,
+	  fractal4A.url_fr);
+newResult("fr4A_23", "Definition", "Définition", fractal4A.url_en,
+	  fractal4A.url_fr);
+newResult("fr4A_24", "Proposition", "Proposition", fractal4A.url_en,
+	  fractal4A.url_fr);
+newResult("fr4A_25", "Proposition", "Proposition", fractal4A.url_en,
+	  fractal4A.url_fr);
+newResult("fr4A_26", "Proposition", "Proposition", fractal4A.url_en,
+	  fractal4A.url_fr);
+newResult("fr4A_27", "Proposition", "Proposition", fractal4A.url_en,
+	  fractal4A.url_fr);
+newResult("fr4A_28", "Proposition", "Proposition", fractal4A.url_en,
+	  fractal4A.url_fr);
+newResult("fr4A_29", "Proposition", "Proposition", fractal4A.url_en,
+	  fractal4A.url_fr);
+newResult("fr4A_30", "Definition", "Définition", fractal4A.url_en,
+	  fractal4A.url_fr);
+newResult("fr4A_31", "Proposition", "Proposition", fractal4A.url_en,
+	  fractal4A.url_fr);
+newResult("fr4A_32", "Definition", "Définition", fractal4A.url_en,
+	  fractal4A.url_fr);
+newResult("fr4A_33", "Proposition", "Proposition", fractal4A.url_en,
+	  fractal4A.url_fr);
+newResult("fr4A_34", "Proposition", "Proposition", fractal4A.url_en,
+	  fractal4A.url_fr);
+newResult("fr4A_35", "Proposition", "Proposition", fractal4A.url_en,
+	  fractal4A.url_fr);
+newResult("fr4A_36", "Proposition", "Proposition", fractal4A.url_en,
+	  fractal4A.url_fr);
+
+result = 0;
+chapter = "F";
+newResult("fr4B_1", "Theorem", "Théorème", fractal4B.url_en, fractal4B.url_fr);
+newResult("fr4B_2", "Theorem", "Théorème", fractal4B.url_en, fractal4B.url_fr,
+	  "Flower Theorem", "Théorème des fleurs");
+newResult("fr4B_3", "Proposition", "Proposition", fractal4B.url_en,
+	  fractal4B.url_fr);
+newResult("fr4B_4", "Proposition", "Proposition", fractal4B.url_en,
+	  fractal4B.url_fr);
+newResult("fr4B_5", "Theorem", "Théorème", fractal4B.url_en, fractal4B.url_fr);
+newResult("fr4B_6", "Corollary", "Corollaire", fractal4B.url_en,
+	  fractal4B.url_fr);
+newResult("fr4B_7", "Theorem", "Théorème", fractal4B.url_en, fractal4B.url_fr,
+	  "Sullivan", "Sullivan");
+newResult("fr4B_8", "Theorem", "Théorème", fractal4B.url_en, fractal4B.url_fr,
+	  "Shishikura", "Shishikura");
+newResult("fr4B_9", "Definition", "Définition", fractal4B.url_en,
+	  fractal4B.url_fr);
+newResult("fr4B_10", "Theorem", "Théorème", fractal4B.url_en, fractal4B.url_fr);
+newResult("fr4B_11", "Theorem", "Théorème", fractal4B.url_en, fractal4B.url_fr,
+	  "Sullivan", "Sullivan");
+newResult("fr4B_12", "Proposition", "Proposition", fractal4B.url_en,
+	  fractal4B.url_fr, "Fatou", "Fatou");
+newResult("fr4B_13", "Corollary", "Corollaire", fractal4B.url_en,
+	  fractal4B.url_fr);
+newResult("fr4B_14", "Proposition", "Proposition", fractal4B.url_en,
+	  fractal4B.url_fr);
+newResult("fr4B_15", "Proposition", "Proposition", fractal4B.url_en,
+	  fractal4B.url_fr);
+newResult("fr4B_31", "Example", "Exemple", fractal4B.url_en,
+	  fractal4B.url_fr);
+newResult("fr4B_32", "Example", "Exemple", fractal4B.url_en,
+	  fractal4B.url_fr);
+newResult("fr4B_33", "Example", "Exemple", fractal4B.url_en,
+	  fractal4B.url_fr);
+newResult("fr4B_16", "Definition", "Définition", fractal4B.url_en,
+	  fractal4B.url_fr);
+newResult("fr4B_17", "Proposition", "Proposition", fractal4B.url_en,
+	  fractal4B.url_fr);
+newResult("fr4B_18", "Definition", "Définition", fractal4B.url_en,
+	  fractal4B.url_fr);
+newResult("fr4B_19", "Proposition", "Proposition", fractal4B.url_en,
+	  fractal4B.url_fr);
+newResult("fr4B_20", "Proposition", "Proposition", fractal4B.url_en,
+	  fractal4B.url_fr);
+newResult("fr4B_21", "Proposition", "Proposition", fractal4B.url_en,
+	  fractal4B.url_fr);
+newResult("fr4B_22", "Proposition", "Proposition", fractal4B.url_en,
+	  fractal4B.url_fr);
+newResult("fr4B_23", "Proposition", "Proposition", fractal4B.url_en,
+	  fractal4B.url_fr);
+newResult("fr4B_24", "Proposition", "Proposition", fractal4B.url_en,
+	  fractal4B.url_fr);
+newResult("fr4B_25", "Definition", "Définition", fractal4B.url_en,
+	  fractal4B.url_fr);
+newResult("fr4B_26", "Proposition", "Proposition", fractal4B.url_en,
+	  fractal4B.url_fr);
+newResult("fr4B_27", "Definition", "Définition", fractal4B.url_en,
+	  fractal4B.url_fr);
+newResult("fr4B_28", "Proposition", "Proposition", fractal4B.url_en,
+	  fractal4B.url_fr);
+newResult("fr4B_33", "Example", "Exemple", fractal4B.url_en,
+	  fractal4B.url_fr);
+newResult("fr4B_29", "Proposition", "Proposition", fractal4B.url_en,
+	  fractal4B.url_fr);
+newResult("fr4B_30", "Proposition", "Proposition", fractal4B.url_en,
+	  fractal4B.url_fr);
+
+result = 0;
+chapter = "G";
+newResult("fr5_1", "Definition", "Définition", fractal5.url_en,
+	  fractal5.url_fr);
+newResult("fr5_2", "Theorem", "Théorème", fractal5.url_en, fractal5.url_fr);
+newResult("fr5_3", "Proposition", "Proposition", fractal5.url_en,
+	  fractal5.url_fr);
+newResult("fr5_4", "Definition", "Définition", fractal5.url_en,
+	  fractal5.url_fr);
+newResult("fr5_5", "Proposition", "Proposition", fractal5.url_en,
+	  fractal5.url_fr);
+newResult("fr5_6", "Theorem", "Théorème", fractal5.url_en, fractal5.url_fr);
+newResult("fr5_7", "Definition", "Définition", fractal5.url_en,
+	  fractal5.url_fr);
+newResult("fr5_8", "Proposition", "Proposition", fractal5.url_en,
+	  fractal5.url_fr);
+newResult("fr5_9", "Proposition", "Proposition", fractal5.url_en,
+	  fractal5.url_fr);
+newResult("fr5_10", "Proposition", "Proposition", fractal5.url_en,
+	  fractal5.url_fr);
+newResult("fr5_11", "Proposition", "Proposition", fractal5.url_en,
+	  fractal5.url_fr);
+newResult("fr5_12", "Proposition", "Proposition", fractal5.url_en,
+	  fractal5.url_fr);
+newResult("fr5_13", "Definition", "Définition", fractal5.url_en,
+	  fractal5.url_fr);
+newResult("fr5_14", "Proposition", "Proposition", fractal5.url_en,
+	  fractal5.url_fr);
+newResult("fr5_23", "Example", "Exemple", fractal5.url_en,
+	  fractal5.url_fr);
+newResult("fr5_24", "Example", "Exemple", fractal5.url_en,
+	  fractal5.url_fr);
+newResult("fr5_15", "Definition", "Définition", fractal5.url_en,
+	  fractal5.url_fr);
+newResult("fr5_25", "Example", "Exemple", fractal5.url_en,
+	  fractal5.url_fr);
+newResult("fr5_16", "Proposition", "Proposition", fractal5.url_en,
+	  fractal5.url_fr);
+newResult("fr5_17", "Proposition", "Proposition", fractal5.url_en,
+	  fractal5.url_fr);
+newResult("fr5_18", "Proposition", "Proposition", fractal5.url_en,
+	  fractal5.url_fr);
+newResult("fr5_19", "Theorem", "Théorème", fractal5.url_en, fractal5.url_fr);
+newResult("fr5_20", "Corollary", "Corollaire", fractal5.url_en,
+	  fractal5.url_fr);
+newResult("fr5_26", "Example", "Exemple", fractal5.url_en,
+	  fractal5.url_fr);
+newResult("fr5_27", "Example", "Exemple", fractal5.url_en,
+	  fractal5.url_fr);
+newResult("fr5_21", "Proposition", "Proposition", fractal5.url_en,
+	  fractal5.url_fr);
+newResult("fr5_22", "Proposition", "Proposition", fractal5.url_en,
+	  fractal5.url_fr);
+
+/******************************************************************
  * Menu structure
  ******************************************************************/
 
@@ -817,7 +1174,9 @@ ROOT[root_nbr] = initItem(welcomeMenu, ROOT_item, ROOT, welcomeLinks);
 	    applyLinks[apply_nbr++]
 		= initItem(fractal3, mathLinks[math_nbr], applyLinks, null); 
 	    applyLinks[apply_nbr++]
-		= initItem(fractal4, mathLinks[math_nbr], applyLinks, null); 
+		= initItem(fractal4A, mathLinks[math_nbr], applyLinks, null); 
+	    applyLinks[apply_nbr++]
+		= initItem(fractal4B, mathLinks[math_nbr], applyLinks, null); 
 	    applyLinks[apply_nbr++]
 		= initItem(fractal5, mathLinks[math_nbr], applyLinks, null); 
 	}
