@@ -99,11 +99,12 @@ document.write("<img class=\"MMathSStat\" alt=\"Construction sign\" src=\""
     +"');\"> Previous </button> <button type=\"button\" "
     +"onclick=\"hideElement('"+ID+"'); showElement('"+nextID
     +"');\"> Next </button> <button type=\"button\" "
-    +"onclick=\"hideElement('historyFrame');hideElement('"+ID
-    +"')\"> Hide </button> </div> </div>");
+    +"onclick=\"hideElement('historyFrame'); hideElement('history_INFO');"
+    +"hideElement('"+ID+"');\"> Hide </button> </div> </div>");
   }
   if ( /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent) ) {
     hideElement("historyFrame");
+    hideElement("history_INFO");
   } else {
     showElement("history0");
   }
@@ -133,6 +134,12 @@ Started long ago when you and I were only love (So many people)
 ---
 Lost in a Lost World, <a class="lyric" href="https://en.wikipedia.org/wiki/The_Moody_Blues"> The Moody Blues</a>
 </pre>
+</div>
+
+<div style="clear: right;" class="history_INFO" id="history_INFO">
+<p class="history_INFO"> A scrollbar is available when necessary to
+view the complete description of an image.  The scrollbar appears when
+the mouse passes over the text.</p> 
 </div>
 
 <hr style="clear: right;" class="MMathSStat">

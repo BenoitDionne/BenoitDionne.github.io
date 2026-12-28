@@ -110,13 +110,13 @@ analysis.</p>
 
 <p>Some reader may choose to skip the theoritical sections and instead
 choose to read only the section on the <script language="javascript">
- buildLinK(fractal4B.url_en+"#JuliaFig",
+ buildLinK(fractal4C.url_en+"#JuliaFig",
 "Graphical Representation of Julia Sets","MMathSStat", "nextID", "_top");
 </script>
 in the document
 <script language="javascript">
-  buildLinK(fractal4B.url_en,fractal4B.text_en,"MMathSStat",
-  fractal4B.id+"nextID", fractal4B.target);
+  buildLinK(fractal4C.url_en,fractal4C.text_en,"MMathSStat",
+  fractal4C.id+"nextID", fractal4C.target);
 </script>
 where they may generates Julia sets for polynomial functions of degree
 two.</p>
@@ -319,7 +319,11 @@ becomes a compact metric space.</p>
 Since
 <math display="inline"><mrow>
 <msub><mi>&complexes;</mi><mi class="ss1">&infin;</mi></msub></mrow></math>
-is a compact analytic manifold, we obtain that the holomorphic functions
+is a compact analytic manifold of dimension
+<math display="inline"><mn>1</mn></math>
+over
+<math display="inline"><mn>&complexes;</mn></math>,
+we obtain that the holomorphic functions
 <math display="inline"><mrow><mi>R</mi>
 <mo lspace="0.2222em" rspace="0.2222em">:</mo>
 <msub><mi>&complexes;</mi><mi class="ss1">&infin;</mi></msub><mo>&rarr;</mo>
@@ -740,6 +744,11 @@ titleResult("fr4A_2","en");
 Every simply connected Riemann surface of
 <math display="inline"><msub><mi>&complexes;</mi>
 <mi class="ss1">&infin;</mi></msub></math>
+(i.e. an analytic manifold
+of dimension
+<math display="inline"><mn>1</mn></math>
+over
+<math display="inline"><mn>&complexes;</mn></math>)
 is conformally conjugate to one and only one of
 <math display="inline"><mrow><msub><mi>B</mi>
 <mn class="ss1">1</mn></msub><mrow>
@@ -765,7 +774,11 @@ contains three points is conformally conjugate to the set
 </p>
 
 <div class="Note">
-<p><em>Remark</em>: For the reader who may not have seen Riemann
+<p>
+<script language="javascript">
+titleResult("fr4A_38","en");
+</script>
+For the reader who may not have studied Riemann
 surfaces before, the simplest example of a Riemann surface is given by
 the function
 <math display="inline"><mrow><mi>f</mi>
@@ -1072,6 +1085,58 @@ for some
 </mrow></math>.
 </p>
 </div>
+
+<p>The next result will frequently be used to continuously extend
+a conformal homeomorphism defined on an open disk (or any other simply
+connected open set) to the closure of this disk.</p>
+
+<div class="Theo">
+<p>
+<script language="javascript">
+titleResult("fr4A_38","en");
+</script>
+Let
+<math display="inline"><mrow><mi>U</mi><mo>&subset;</mo><msub>
+<mi>&complexes;</mi><mi class="ss1">&infin;</mi></msub></mrow></math>
+be an open set and
+<math display="inline"><mrow><mi>f</mi>
+<mo lspace="0.2222em" rspace="0.2222em">:</mo><msub><mi>B</mi>
+<mn class="ss1">1</mn></msub><mrow>
+<mo fence="true" form="prefix" stretchy="false">(</mo><mn>0</mn>
+<mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>&rarr;</mo>
+<mi>U</mi></mrow></math>
+be a conformal homeomorphism.  Then the function
+<math display="inline"><mi>f</mi></math>
+can be continuously extended to a function from
+<math display="inline"><mrow><mover><mrow><msub><mi>B</mi><mn class="ss1">1</mn>
+</msub><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>0</mn>
+<mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow>
+<mo strectchy="true">&macr;</mo></mover></mrow></math>
+to
+<math display="inline"><mover><mi>U</mi><mo strectchy="true">&macr;</mo>
+</mover></math>
+if and only if
+<math display="inline"><mrow><mi>&part;</mi><mi>U</mi></mrow></math>
+or
+<math display="inline"><mrow><msub><mi>&complexes;</mi>
+<mi class="ss1">&infin;</mi></msub><mo>&setminus;</mo><mi>U</mi></mrow></math>
+is locally connected.</p>
+</div>
+
+<p>We recall that a set
+<math display="inline"><mrow><mi>A</mi><mo>&subset;</mo><msub><mi>C</mi>
+<mi class="ss1">&infin;</mi></msub></mrow></math>
+is <em>locally connected</em> if, for every
+<math display="inline"><mrow><mi>z</mi><mo>&in;</mo><mi>A</mi></mrow></math>,
+there exists an open neighbourhood
+<math display="inline"><mi>U</mi></math>
+of
+<math display="inline"><mi>z</mi></math>
+such that
+<math display="inline"><mrow><mi>U</mi><mo>&cap;</mo><mi>A</mi></mrow></math>
+is a connected set in the induced topology on
+<math display="inline"><mi>A</mi></math>.
+</p>
 
 <hr class="MMathSStat">
 
@@ -3576,7 +3641,7 @@ is satisfied, then
 </mrow></msub></math>
 is a periodic orbit of period
 <math display="inline"><morw><mi>n</mi><mo>-</mo><mi>m</mi></mrow>.</math>.
-</p>
+Note that periodic point are trivially eventually periodic.</p>
 
 <p>Suppose that
 <math display="inline"><mrow><mi>z</mi><mo>&in;</mo>
@@ -6206,7 +6271,7 @@ is a super-attractive fixed point, then it is a critical point.  Thus
 contains a critical point; namely,
 <math display="inline"><mi>z</mi></math>.
 Similarly, if <math display="inline"><mi>z</mi></math>
-is an attractive fixed point which is also a critical point, then the result
+is an attractive fixed point which is also a critical value, then the result
 is obvious.  We may suppose that
 <math display="inline"><mi>z</mi></math>.
 is an attractive fixed point which is not a critical point.</p>
@@ -6280,7 +6345,7 @@ it can be proved that
 <mn class="ss1">1</mn></msub><mrow>
 <mo fence="true" form="prefix" stretchy="false">(</mo><mn>0</mn>
 <mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>&rarr;</mo>
-<mi>W</mi><mi>/</mi><mo>&sim;</mo><mspace width="1ex"></mspace><mo>&cong;</mo>
+<mi>W</mi><mi>/</mi><mo>&sim;</mo><mspace width="0.2em"></mspace><mo>&cong;</mo>
 <msup><mi>T</mi><mn class="ss1">2</mn></msup>
 </mrow></math>
 defines a conformal conjugacy between the torus

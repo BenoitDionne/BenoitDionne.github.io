@@ -1,0 +1,779 @@
+<!doctype html>
+<html>
+
+<head>
+<title>
+Math. et Stat. -- Benoit Dionne
+</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="Title" content="Mathematiques et Statistique">
+<meta name="Author" content="Benoit Dionne">
+<meta scheme="Year-Month-Day" name="Date of Publication" content="2026-03-15">
+<meta name="Keywords" content="mathematiques,statistique,universite,ottawa">
+<meta name="Copyright" content= "&copy; 2014 Benoit Dionne, uOttawa">
+<meta http-equiv="Expires" content="">
+<meta http-equiv="Content-Language" content="fr-CA">
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta http-equiv="Content-Style-Type" content="text/css">
+
+<script language="javascript" src="../../utilities.js">
+document.write("Include javascript file has failed")
+</script>
+
+<script language="javascript" src="../../locations.js">
+document.write("Include javascript file has failed")
+</script>
+
+<script language="javascript" src="PcDDS.js">
+  document.write("Include javascript file has failed")
+</script>
+
+<script language="javascript" src="mandelbrot.js">
+  document.write("Include javascript file has failed")
+</script>
+
+<script language="javascript" src="julia.js">
+  document.write("Include javascript file has failed")
+</script>
+
+<link href="../../style.css" rel="stylesheet" type="text/css">
+
+</head>
+<body>
+
+<script language="javascript">
+top_function(fractal4C,"fr");
+</script>
+
+<script language="javascript"> 
+  topPage("TOP", "fr");
+</script>
+
+<div class="page_contents"> <!--  The contents starts here -->
+
+<script language="javascript">
+main_title( MStexte, "MMathSStat");
+</script>
+
+<table class="noB">
+<tr> <td rowspan="1" colspan="1" class="left">
+<a href="fractal4B_fr.html"> Document précédent </a> </td>
+<td rowspan="1" colspan="1" class="right">
+<a href="fractal5_fr.html"> Document suivant </a> </td>
+</tr>
+</table>
+
+<h2 id="TOP"> Les ensembles de Julia : 3<sup>e</sup> partie</h2>
+
+<div style="float: left; margin-right: 20px">
+<div class="center"><em>Contenu</em></div>
+<ul>
+  <li> <script language="javascript">
+      buildLinK("#SS1", "Définition",
+      "MMathSStat", "SS1ID", "_top");
+  </script> </li>
+  <li> <script language="javascript">
+      buildLinK("#SS3","Les ensemble de Julia pleins","MMathSStat",
+      "SS3ID", "_top");
+  </script> </li>
+  <li> <script language="javascript">
+      buildLinK("#SS4", "Courbes équipotentielles et rayons externes",
+      "MMathSStat", "SS4ID","_top");
+  </script></li>
+  <li><script language="javascript">
+      buildLinK("#SS5","Représentation graphique des courbes équipotentielles",
+      "MMathSStat", "SS5ID", "_top");
+  </script> </li>
+  <li><script language="javascript">
+      buildLinK("#SS6","Arbres de Hubbard", "MMathSStat", "SS6ID", "_top");
+  </script>
+  <ul>
+  <li><script language="javascript">
+      buildLinK("#SS7","Les fonctions polynomiales de degré 2 : Partie 1",
+      "MMathSStat", "SS7ID", "_top");
+  </script> </li>
+  <li> <script language="javascript">
+      buildLinK("#SS8", "Unicité", "MMathSStat", "SS8ID","_top");
+  </script></li>
+  <li> <script language="javascript">
+      buildLinK("#SS9", "Les fonctions polynomiales de degré 2 : Partie 2",
+      "MMathSStat", "SS9ID","_top");
+  </script></li>
+  </ul>
+  </li>
+  <li> <script language="javascript">
+      buildLinK("#SS10", "Arguments externes", "MMathSStat", "SS10ID", "_top");
+  </script></li>
+  <li><script language="javascript">
+      buildLinK("#JuliaFig", "Représentation graphique des ensembles de Julia",
+      "MMathSStat", "JuliaFigID", "_top");
+  </script> </li>
+  <li> <script language="javascript">
+      buildLinK("#REF", "Références", "MMathSStat", "ReferencesID", "_top");
+    </script>
+  </li>
+</ul>
+</div>
+
+<p>Certains lecteurs pourraient choisir d'ignorer les sections
+théoriques et plutôt choisir de lire seulement la section sur la
+<script language="javascript">
+ buildLinK("#JuliaFig",
+"Représentation graphique des ensembles de Julia","MMathSStat",
+ "nextID","_top");
+</script>
+où ils peuvent générer les ensembles de Julia pour les fonctions
+polynomiales de degré deux.</p>
+
+<p>Plusieurs des démonstrations des résultats énoncés dans cette section se
+trouvent dans
+<script language="javascript">
+  buildLinK("#DH1", "A. Douady and J. Hubbard [2]","MMathSStat",
+  "DH1ID1","_top");
+</script>.</p>
+
+<hr class="MMathSStat" style="clear: both;">
+
+<h3 id="SS3">Les ensembles de Julia pleins </h3>
+
+<p><em><em>L'ensemble de Julia plein</em></em> de
+<math display="inline"><mi>P</mi></math>
+est l'ensemble
+<math display="inline"><mrow><msub><mi>K</mi><mi class="ss1">P</mi>
+</msub><mo>=</mo><mi>&complexes;</mi>
+<mo>&setminus;</mo><msup><mi>W</mi><mi class="ss1">s</mi></msup><mrow>
+<mo fence="true" form="prefix" stretchy="false">(</mo><mi>&infin;</mi>
+<mo separator="true">,</mo><mi>P</mi>
+<mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></math>.
+Rappelons qu'il découle de la
+<script language="javascript">refResult("fr4A_27","fr","2");</script>
+du document
+<script language="javascript">
+buildLinK(fractal4A.url_fr,fractal4A.text_fr,
+"MMathSStat",fractal4A.id+"01", fractal4A.target);
+</script>
+que
+<math display="inline"><mrow><msup><mi>W</mi><mi class="ss1">s</mi></msup>
+<mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>&infin;</mi>
+<mo separator="true">,</mo><mi>P</mi>
+<mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>&subset;</mo>
+<msub><mi>S</mi><mi class="ss1">P</mi></msub></mrow></math>.
+Voici quelques propriétés de l'ensemble de Julia plein.</p>
+
+<ol class="dec">
+<li>Puisque
+<math display="inline"><mrow><msup><mi>W</mi><mi class="ss1">s</mi></msup>
+<mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>&infin;</mi>
+<mo separator="true">,</mo><mi>P</mi>
+<mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></math>
+est complètement invariant, nous avons que
+<math display="inline"><msub><mi>K</mi><mi class="ss1">P</mi></msub></math>
+est complètement invariant.</li>
+<li>Puisque l'ensemble de Julia plein
+<math display="inline"><msub><mi>K</mi><mi class="ss1">P</mi></msub></math>
+est borné et fermé (car c'est le complément de l'ensemble ouvert
+<math display="inline"><mrow><msup><mi>W</mi><mi class="ss1">s</mi></msup><mrow>
+<mo fence="true" form="prefix" stretchy="false">(</mo><mi>&infin;</mi>
+<mo separator="true">,</mo><mi>P</mi>
+<mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></math>),
+nous avons que
+<math display="inline"><msub><mi>K</mi><mi class="ss1">P</mi></msub></math>
+est un ensemble compact.  Puisque
+<math display="inline"><msub><mi>J</mi><mi class="ss1">P</mi></msub></math>
+est un sous-ensemble fermé de
+<math display="inline"><msub><mi>K</mi><mi class="ss1">P</mi></msub></math>,
+nous avons que
+<math display="inline"><msub><mi>J</mi><mi class="ss1">P</mi></msub></math>
+est aussi compact.</li>
+<li> Il découle de la
+<script language="javascript">refResult("fr4B_14","fr","2");</script>
+du document
+<script language="javascript">
+buildLinK(fractal4B.url_fr,fractal4B.text_fr,
+"MMathSStat",fractal4B.id+"01", fractal4B.target);
+</script>
+que la frontière
+<math display="inline"><mrow><mi>&part;</mi>
+<msub><mi>K</mi><mi class="ss1">P</mi></msub></mrow></math>
+de
+<math display="inline"><msub><mi>K</mi><mi class="ss1">P</mi></msub></math>
+est l'ensemble de Julia
+<math display="inline"><msub><mi>J</mi><mi class="ss1">P</mi></msub></math>
+de
+<math display="inline"><mi>P</mi></math>.
+Cela découle aussi de la
+<script language="javascript">refResult("fr4A_33","fr","2");</script>
+du document
+<script language="javascript">
+buildLinK(fractal4A.url_fr,fractal4A.text_fr,
+"MMathSStat",fractal4A.id+"03", fractal4A.target);
+</script>.</li>
+<li>Il découle de la
+<script language="javascript">refResult("fr4B_21","fr","2");</script>
+du document
+<script language="javascript">
+buildLinK(fractal4B.url_fr,fractal4B.text_fr,
+"MMathSStat",fractal4B.id+"021", fractal4B.target);
+</script>
+que
+<math display="inline"><mrow><msup><mi>W</mi><mi class="ss1">s</mi></msup>
+<mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>&infin;</mi>
+<mo separator="true">,</mo><mi>P</mi>
+<mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo>
+<msub><mi>C</mi><mi class="ss1">&infin;</mi></msub><mo>&setminus;</mo>
+<msub><mi>K</mi><mi class="ss1">P</mi></msub></mrow></math>
+est connexe.</li>
+</ol>
+
+<hr class="MMathSStat">
+  
+<h3 id="SS4">Courbes équipotentielles et rayons externes</h3>
+
+<p>À venir</p>
+  
+<hr class="MMathSStat">
+
+<h3 id="SS5">Représentation graphique des courbes équipotentielles</h3>
+
+<p>À venir</p>
+  
+<hr class="MMathSStat">
+
+<h3 id="SS6">Arbres de Hubbard</h3>
+
+<p>À venir</p>
+  
+<h4 id="SS7">Les fonctions polynomiales de degré 2 : Partie 1</h4>
+
+<p>À venir</p>
+  
+<h4 id="SS8"> Unicité </h4>
+
+<p>À venir</p>
+  
+<h4 id="SS7">Les fonctions polynomiales de degré 2 : Partie 2</h4>
+
+<p>À venir</p>
+  
+<hr class="MMathSStat">
+
+<h3 id="SS10"> Arguments externes </h3>
+
+<p>À venir</p>
+  
+<hr class="MMathSStat">
+
+<h3 id="JuliaFig">Représentation graphique des ensembles de Julia</h3>
+
+<p>La meilleure méthode pour dessiner l'ensemble de Julia d'une
+fonction rationnelle
+<math display="inline"><mrow><mi>R</mi>
+<mo lspace="0.2222em" rspace="0.2222em">:</mo>
+<msub><mi>&complexes;</mi><mi class="ss1">&infin;</mi></msub><mo>&rarr;</mo>
+<msub><mi>&complexes;</mi><mi class="ss1">&infin;</mi></msub></mrow></math>
+repose sur la
+<script language="javascript">refResult("fr4A_16","fr","49");</script>
+dans le document
+<script language="javascript">
+buildLinK(fractal4A.url_fr,fractal4A.text_fr,"MMathSStat",
+fractal4A.id+"31", fractal4A.target);
+</script>.
+En particulier, si nous pouvons trouver un point
+<math display="inline"><mrow><mi>w</mi><mo>&in;</mo><msub>
+<mi>J</mi><mi class="ss1">P</mi></msub></mrow></math>,
+alors
+<math display="inline"><msub><mi>J</mi><mi class="ss1">R</mi></msub></math>
+est la fermeture de
+<math display="inline"><mrow><mrow><munder><mo movablelimits="false">&cup;</mo>
+<mrow><mi class="ss1">n</mi><mo class="ss1">&gt;</mo><mn class="ss1">0</mn>
+</mrow></munder></mrow><msup><mi>R</mi><mrow>
+<mo form="prefix" stretchy="false" lspace="0em" rspace="0em" class="ss1">&compfn;</mo>
+<mrow><mo fence="true" form="prefix" stretchy="false" class="ss1">(</mo>
+<mo form="prefix" stretchy="false" class="ss1">-</mo><mi class="ss1">n</mi>
+<mo fence="true" form="postfix" stretchy="false" class="ss1">)</mo></mrow>
+</mrow></msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo>
+<mrow><mo fence="true" form="prefix" stretchy="false">{</mo><mi>w</mi>
+<mo fence="true" form="postfix" stretchy="false">}</mo></mrow>
+<mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></math>.
+Cependant, le temps de calcul et l'espace mémoire d'un ordinateur
+peuvent limiter l'usage de cette méthode.  De plus, la résolution de
+l'écran d'ordinateur peut affecter l'apparence de l'image.  Cette
+méthode est mise en oeuvre dans le document
+<script language="javascript">
+  buildLinK(matlabProgr.url_fr+"#Sect28", matlabProgr.text_fr+" in Matlab",
+  "MMathSStat", matlabProgr.id, matlabProgr.target);
+</script>.  Donc, cette méthode est réservée pour les situations où
+nous avons accès à un bon ordinateur avec un écran d'ordinateur de
+haute résolution.  Pour une application, comme celle ci-dessous, qui est
+écrite en JavaScript et qui est utilisée pour un site Internet, il est
+préférable d'utiliser la méthode moins exigeante décrite ci-dessous.</p>
+
+<p>Dans la suite de cette section, nous considérons la fonction
+polynomiale
+<math display="inline"><msub><mi>P</mi><mi class="ss1">c</mi></msub></math>
+définie par
+<math display="inline"><mrow><msub><mi>P</mi><mi class="ss1">c</mi></msub>
+<mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>z</mi>
+<mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo>
+<msup><mi>z</mi><mn class="ss1">2</mn></msup><mo>+</mo><mi>c</mi>
+</mrow></math>
+pour
+<math display="inline"><mrow><mi>c</mi><mo>&in;</mo><mi>&complexes;</mi>
+</mrow></math>
+fixe mais arbitraire.</p>
+
+<div class="Note">
+<p><em>Remarque</em>: Rappelons que nous avons vu à
+l'<script language="javascript">refResult("fr4A_37","fr","1");</script>
+dans le document
+<script language="javascript">
+buildLinK(fractal4A.url_fr,fractal4A.text_fr,"MMathSStat",
+fractal4A.id+"32", fractal4A.target);
+</script>
+que toute fonction polynomiale de degré deux est
+conformément conjuguée à une fonction polynomiale
+<math display="inline"><msub><mi>P</mi><mi class="ss1">c</mi></msub></math>
+pour une certaine valeur de
+<math display="inline"><mi>c</mi></math>.
+Ainsi, il n'y a aucune perte de généralité à considérer seulement les
+fonctions polynomiales
+<math display="inline"><msub><mi>P</mi><mi class="ss1">c</mi></msub></math>.
+</p>
+</div>
+
+<p>Pour dessiner l'ensemble de Julia
+<math display="inline"><msub><mi>J</mi><msub><mi class="ss1">P</mi>
+<mi class="ss2">c</mi></msub></msub></math>
+de
+<math display="inline"><msub><mi>P</mi><mi class="ss1">c</mi></msub></math>,
+nous utilisons le fait que
+<math display="inline"><mrow><msub><mi>J</mi><msub><mi class="ss1">P</mi>
+<mi class="ss2">c</mi></msub></msub><mo>=</mo><mi>&part;</mi><msup>
+<mi>W</mi><mi class="ss1">s</mi></msup><mrow>
+<mo fence="true" form="prefix" stretchy="false">(</mo><mi>&infin;</mi>
+<mo separator="true">,</mo><msub><mi>P</mi><mi class="ss1">c</mi></msub>
+<mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo>
+<mi>&part;</mi><msup><mi>W</mi><mi class="ss1">i</mi></msup><mrow>
+<mo fence="true" form="prefix" stretchy="false">(</mo><mi>&infin;</mi>
+<mo separator="true">,</mo><msub><mi>P</mi><mi class="ss1">c</mi></msub>
+<mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></math>,
+la frontière du basin d'attraction du point fixe
+<math display="inline"><mi>&infin;</mi></math>
+de
+<math display="inline"><msub><mi>P</mi><mi class="ss1">c</mi></msub></math>.
+En fait, l'application ci-dessous dessine l'ensemble de Julia plein
+<math display="inline"><msub><mi>K</mi><msub><mi class="ss1">P</mi>
+<mi class="ss2">c</mi></msub></msub></math>
+de
+<math display="inline"><msub><mi>P</mi><mi class="ss1">c</mi></msub></math>.
+Il découle de la
+<script language="javascript">refResult("fr4B_21","fr","90");</script>
+dans le document
+<script language="javascript">
+buildLinK(fractal4B.url_fr,fractal4B.text_fr,"MMathSStat",
+fractal4B.id+"33", fractal4B.target);
+</script>
+que l'ensemble de Julia plein
+<math display="inline"><msub><mi>K</mi><msub><mi class="ss1">P</mi>
+<mi class="ss2">c</mi></msub></msub></math>
+est complètement invariant.</p>
+
+<div class="Theo">
+<p>
+<script language="javascript">
+titleResult("fr4C_3","fr");
+</script>
+Si
+<math display="inline"><mrow><mi>|</mi><mi>z</mi><mi>|</mi><mo>&gt;</mo>
+<mi>C</mi><mo>=</mo><mi>max</mi><mrow>
+<mo fence="true" form="prefix" stretchy="false">{</mo>
+<mi>|</mi><mi>c</mi><mi>|</mi><mo separator="true">,</mo><mn>2</mn>
+<mo fence="true" form="postfix" stretchy="false">}</mo></mrow></mrow></math>,
+alors
+<math display="inline"><mrow><mi>|</mi><msubsup><mi>P</mi>
+<mi class="ss1">c</mi><mrow>
+<mo form="prefix" stretchy="false" lspace="0em" rspace="0em" class="ss1">&compfn;</mo>
+<mi class="ss1">j</mi></mrow></msubsup><mrow>
+<mo fence="true" form="prefix" stretchy="false">(</mo><mi>z</mi>
+<mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mi>|</mi>
+<mo>&rarr;</mo><mi>&infin;</mi></mrow></math>
+lorsque
+<math display="inline"><mrow><mi>j</mi><mo>&rarr;</mo><mi>&infin;</mi>
+</mrow></math>.
+</p>
+</div>
+
+<p><em>Démonstration</em>  Étant donné
+<math display="inline"><mrow><mi>|</mi><mi>z</mi><mi>|</mi><mo>&gt;</mo>
+<mi>C</mi></mrow>.</math>,
+nous démontrons par induction que</p>
+
+<div class="EQ_center">
+<math display="block" style="display:block math;"><mrow><mi>|</mi><msubsup>
+<mi>P</mi><mi class="ss1">c</mi><mrow>
+<mo form="prefix" stretchy="false" lspace="0em" rspace="0em" class="ss1">&compfn;</mo>
+<mi class="ss1">j</mi></mrow></msubsup><mrow>
+<mo fence="true" form="prefix" stretchy="false">(</mo><mi>z</mi>
+<mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mi>|</mi>
+<mo>&ge;</mo><mi>|</mi><mi>z</mi><mi>|</mi><msup><mrow>
+<mo fence="true" form="prefix" stretchy="false">(</mo><mn>1</mn>
+<mo>+</mo><mi>&delta;</mi><mo fence="true" form="postfix" stretchy="false">)</mo>
+</mrow><mi class="ss1">j</mi></msup><mo>&gt;</mo><mi>C</mi></mrow></math>
+</div>
+
+<p>pour tout
+<math display="inline"><mrow><mi>j</mi><mo>&gt;</mo><mn>0</mn></mrow>.</math>
+et une valeur
+<math display="inline"><mrow><mi>&delta;</mi><mo>&gt;</mo>
+<mn>0</mn></mrow></math>.
+<span id="proof15A">&nbsp;...</span></p>
+<div id="proof15B" class="moreORless">
+
+<p>Nous obtenons de
+<math display="inline"><mrow><mi>|</mi><msup><mi>w</mi><mn class="ss1">2</mn>
+</msup><mi>|</mi><mo>=</mo><mi>|</mi><msup><mi>w</mi><mn class="ss1">2</mn>
+</msup><mo>+</mo><mi>c</mi><mo>-</mo><mi>c</mi><mi>|</mi><mo>&le;</mo>
+<mi>|</mi><msup><mi>w</mi><mn class="ss1">2</mn></msup><mo>+</mo><mi>c</mi>
+<mi>|</mi><mo>+</mo><mi>|</mi><mi>c</mi><mi>|</mi></mrow></math>
+que
+<math display="inline"><mrow><mi>|</mi><msup><mi>w</mi><mn class="ss1">2</mn>
+</msup><mi>|</mi><mo>-</mo><mi>|</mi><mi>c</mi><mi>|</mi><mo>&le;</mo>
+<mi>|</mi><msup><mi>w</mi><mn class="ss1">2</mn></msup><mo>+</mo><mi>c</mi>
+<mi>|</mi><mo>=</mo><mi>|</mi><msub><mi>P</mi><mi class="ss1">c</mi></msub>
+<mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>w</mi>
+<mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mi>|</mi>
+</mrow></math>
+pour tout
+<math display="inline"><mrow><mi>w</mi><mo>&in;</mo>
+<mi>&complexes;</mi></mrow></math>.
+Puisque
+<math display="inline"><mrow><mi>|</mi><mi>z</mi><mi>|</mi><mo>&gt;</mo>
+<mi>C</mi></mrow></math>,
+nous avons que
+<math display="inline"><mrow><mi>|</mi><mi>z</mi><mi>|</mi><mo>=</mo>
+<mn>2</mn><mo>+</mo><mi>&delta;</mi></mrow></math>
+pour une valeur
+<math display="inline"><mrow><mi>&delta;</mi><mo>&gt;</mo>
+<mn>0</mn></mrow></math>.
+Ainsi,</p>
+
+<div class="EQ_center">
+<math display="block" style="display:block math;"><mrow><mi>|</mi><msub>
+<mi>P</mi><mi class="ss1">c</mi></msub><mrow>
+<mo fence="true" form="prefix" stretchy="false">(</mo><mi>z</mi>
+<mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mi>|</mi>
+<mo>&ge;</mo><mi>|</mi><msup><mi>z</mi><mn class="ss1">2</mn></msup>
+<mi>|</mi><mo>-</mo><mi>|</mi><mi>c</mi><mi>|</mi><mo>=</mo><msup><mrow>
+<mi>|</mi><mi>z</mi><mi>|</mi></mrow><mn class="ss1">2</mn></msup><mo>-</mo>
+<mi>|</mi><mi>c</mi><mi>|</mi><mo>&ge;</mo><msup><mrow><mi>|</mi><mi>z</mi>
+<mi>|</mi></mrow><mn class="ss1">2</mn></msup><mo>-</mo><mi>|</mi><mi>z</mi>
+<mi>|</mi></mrow></math>
+
+<math display="block" style="display:block math;"><mrow>
+<mo>=</mo><mi>|</mi><mi>z</mi><mi>|</mi><mrow>
+<mo fence="true" form="prefix" stretchy="false">(</mo><mi>|</mi><mi>z</mi>
+<mi>|</mi><mo>-</mo><mn>1</mn>
+<mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo>
+<mi>|</mi><mi>z</mi><mi>|</mi><mrow>
+<mo fence="true" form="prefix" stretchy="false">(</mo><mn>1</mn><mo>+</mo>
+<mi>&delta;</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow>
+<mo>&gt;</mo><mi>|</mi><mi>z</mi><mi>|</mi><mo>&gt;</mo><mi>C</mi>
+<mspace width="1ex"></mspace><mtext>.</mtext></mrow></math>
+</div>
+
+<p>Ceci démontre notre énoncé initial pour
+<math display="inline"><mrow><mi>j</mi><mo>=</mo><mn>1</mn></mrow></math>.
+Nous assumons que notre énoncé initial est vrai pour une valeur
+arbitraire
+<math display="inline"><mrow><mi>j</mi><mo>&ge;</mo><mn>1</mn></mrow></math>.
+Puisque
+<math display="inline"><mrow><mi>|</mi><msubsup>
+<mi>P</mi><mi class="ss1">c</mi><mrow>
+<mo form="prefix" stretchy="false" lspace="0em" rspace="0em" class="ss1">&compfn;</mo>
+<mi class="ss1">j</mi></mrow></msubsup><mrow>
+<mo fence="true" form="prefix" stretchy="false">(</mo><mi>z</mi>
+<mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mi>|</mi>
+<mo>&gt;</mo><mi>C</mi></mrow></math>
+par supposition, nous obtenons de l'énoncé initial avec
+<math display="inline"><mrow><mi>j</mi><mo>=</mo><mn>1</mn></mrow></math>
+que</p>
+
+<div class="EQ_center">
+<math display="block" style="display:block math;"><mrow><mi>|</mi><msubsup>
+<mi>P</mi><mi class="ss1">c</mi><mrow>
+<mo form="prefix" stretchy="false" lspace="0em" rspace="0em" class="ss1">&compfn;</mo>
+<mo fence="true" form="prefix" stretchy="false" class="ss1">(</mo>
+<mi class="ss1">j</mi><mo class="ss1">+</mo><mn class="ss1">1</mn>
+<mo fence="true" form="postfix" stretchy="false" class="ss1">)</mo>
+</mrow></msubsup><mrow>
+<mo fence="true" form="prefix" stretchy="false">(</mo><mi>z</mi>
+<mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mi>|</mi>
+<mo>=</mo><mi>|</mi><msub><mi>P</mi><mi class="ss1">c</mi></msub><mrow>
+<mo fence="true" form="prefix" stretchy="false">(</mo><msubsup>
+<mi>P</mi><mi class="ss1">c</mi><mrow>
+<mo form="prefix" stretchy="false" lspace="0em" rspace="0em" class="ss1">&compfn;</mo>
+<mi class="ss1">j</mi></mrow></msubsup><mrow>
+<mo fence="true" form="prefix" stretchy="false">(</mo><mi>z</mi>
+<mo fence="true" form="postfix" stretchy="false">)</mo></mrow>
+<mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mi>|</mi>
+<mo>&ge;</mo><mi>|</mi><msubsup><mi>P</mi><mi class="ss1">c</mi><mrow>
+<mo form="prefix" stretchy="false" lspace="0em" rspace="0em" class="ss1">&compfn;</mo>
+<mi class="ss1">j</mi></mrow></msubsup><mrow>
+<mo fence="true" form="prefix" stretchy="false">(</mo><mi>z</mi>
+<mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mi>|</mi>
+<mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>1</mn>
+<mo>+</mo><mi>&delta;</mi>
+<mo fence="true" form="postfix" stretchy="false">)</mo></mrow>
+<mspace width="1ex"></mspace><mtext>.</mtext></mrow></math>
+</div>
+
+<p>Il découle de notre assomption que l'énoncé initial est vrai pour
+<math display="inline"><mi>j</mi></math>
+que</p>
+
+<div class="EQ_center">
+<math display="block" style="display:block math;"><mrow><mi>|</mi><msubsup>
+<mi>P</mi><mi class="ss1">c</mi><mrow>
+<mo form="prefix" stretchy="false" lspace="0em" rspace="0em" class="ss1">&compfn;</mo>
+<mo fence="true" form="prefix" stretchy="false" class="ss1">(</mo>
+<mi class="ss1">j</mi><mo class="ss1">+</mo><mn class="ss1">1</mn>
+<mo fence="true" form="postfix" stretchy="false" class="ss1">)</mo>
+</mrow></msubsup><mrow>
+<mo fence="true" form="prefix" stretchy="false">(</mo><mi>z</mi>
+<mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mi>|</mi>
+<mo>&ge;</mo><mi>|</mi><mi>z</mi><mi>|</mi><msup>
+<mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>1</mn>
+<mo>+</mo><mi>&delta;</mi>
+<mo fence="true" form="postfix" stretchy="false">)</mo></mrow>
+<mrow><mi class="ss1">j</mi><mo class="ss1">+</mo>
+<mn class="ss1">1</mn></mrow></msup><mo>&gt;</mo><mi>|</mi>
+<mi>z</mi><mi>|</mi><mo>&gt;</mo><mi>C</mi>
+<mspace width="1ex"></mspace><mtext>.</mtext></mrow></math>
+</div>
+
+<p>Ceci termine la démonstration par induction de notre énoncé initial.
+Ainsi, nous avons que</p>
+
+<div class="EQ_center">
+<math display="block" style="display:block math;"><mrow><mi>|</mi><msubsup>
+<mi>P</mi><mi class="ss1">c</mi><mrow>
+<mo form="prefix" stretchy="false" lspace="0em" rspace="0em" class="ss1">&compfn;</mo>
+<mi class="ss1">j</mi></mrow></msubsup><mrow>
+<mo fence="true" form="prefix" stretchy="false">(</mo><mi>z</mi>
+<mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mi>|</mi>
+<mo>&ge;</mo><mi>|</mi><mi>z</mi><mi>|</mi><msup><mrow>
+<mo fence="true" form="prefix" stretchy="false">(</mo><mn>1</mn>
+<mo>+</mo><mi>&delta;</mi>
+<mo fence="true" form="postfix" stretchy="false">)</mo>
+</mrow><mi class="ss1">j</mi></msup><mo>&rarr;</mo>
+<mi>&infin;</mi></mrow></math>
+</div>
+
+<p>lorsque
+<math display="inline"><mrow><mi>j</mi><mo>&rarr;</mo><mi>&infin;</mi>
+</mrow></math>.
+<span class="Proof_Right">&#8718;</span></p>
+</div>
+<button onclick="moreORless('proof15A','proof15B','proof15C','fr')"
+class="mORl" id="proof15C">Pour en savoir plus</button>
+
+<p>Nous avons donc que
+<math display="inline"><mrow><msup><mi>W</mi><mi class="ss1">s</mi></msup>
+<mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>&infin;</mi>
+<mo separator="true">,</mo><msub><mi>P</mi><mi class="ss1">c</mi></msub>
+<mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo>
+<mrow><mo fence="true" form="prefix" stretchy="false">{</mo><mi>z</mi>
+<mo>&in;</mo><mi>&complexes;</mi><mo lspace="0.2222em" rspace="0.2222em">:</mo>
+<mi>|</mi><msubsup><mi>P</mi><mi class="ss1">c</mi><mrow>
+<mo form="prefix" stretchy="false" lspace="0em" rspace="0em" class="ss1">&compfn;</mo>
+<mi class="ss1">j</mi></mrow></msubsup><mrow>
+<mo fence="true" form="prefix" stretchy="false">(</mo><mi>z</mi>
+<mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mi>|</mi>
+<mo>&gt;</mo><mi>C</mi><mspace width="1ex"></mspace>
+<mtext>pour une valeur de</mtext><mspace width="1ex"></mspace>
+<mi>j</mi><mo fence="true" form="postfix" stretchy="false">}</mo>
+</mrow></mrow></math>.
+</p>
+
+<p>Dans le but de dessiner des ensembles de Julia pleins, nous
+choisissons un grand nombre
+<math display="inline"><mi>N</mi></math>,
+disons
+<math display="inline"><mrow><mi>N</mi><mo>=</mo><mn>50</mn></mrow></math>,
+et nous déclarons que
+<math display="inline"><mrow><mi>z</mi><mo>&in;</mo><msub><mi>K</mi><msub>
+<mi class="ss1">P</mi><mi class="ss2">c</mi></msub></msub></mrow></math>
+si
+<math display="inline"><mrow><mi>|</mi><msubsup><mi>P</mi>
+<mi class="ss1">c</mi><mrow>
+<mo form="prefix" stretchy="false" lspace="0em" rspace="0em" class="ss1">&compfn;</mo>
+<mi class="ss1">n</mi></mrow></msubsup><mrow>
+<mo fence="true" form="prefix" stretchy="false">(</mo><mi>z</mi>
+<mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mi>|</mi>
+<mo>&lt;</mo><mi>C</mi></mrow></math>
+pour tout
+<math display="inline"><mrow><mi>n</mi><mo>&le;</mo><mi>N</mi></mrow></math>.
+Naturellement, nous n'obtenons pas exactement
+<math display="inline"><msub><mi>K</mi><msub>
+<mi class="ss1">P</mi><mi class="ss2">c</mi></msub></msub></math>
+mais, si
+<math display="inline"><mi>N</mi></math>
+est assez grand, c'est une approximation assez précise de
+<math display="inline"><msub><mi>K</mi><msub>
+<mi class="ss1">P</mi><mi class="ss2">c</mi></msub></msub></math>
+pour les écrans d'ordinateurs dont la résolution est limitée par le
+nombre de pixels.  Quand nous dessinons des ensembles de Julia,
+nous devons tenir compte de l'augmentation du temps de calcul lorsque
+nous augmentons
+<math display="inline"><mi>N</mi></math>.
+</p>
+
+<p>Quand
+<math display="inline"><msub><mi>J</mi><msub>
+<mi class="ss1">P</mi><mi class="ss2">c</mi></msub></msub></math>
+est une dendrite, alors
+<math display="inline"><mrow><msub><mi>K</mi><msub>
+<mi class="ss1">P</mi><mi class="ss2">c</mi></msub></msub><mo>=</mo>
+<msub><mi>J</mi><msub><mi class="ss1">P</mi><mi class="ss2">c</mi>
+</msub></msub><mrow></math>
+a un intérieur vide.  Donc, dans cette situation, il est possible que
+la figure soit presque vide si la majorité des pixels de l'écran
+d'ordinateur ne sont pas associés à des points dans
+<math display="inline"><msub><mi>K</mi><msub>
+<mi class="ss1">P</mi><mi class="ss2">c</mi></msub></msub></math>.
+D'autres méthodes numériques pour dessiner les ensembles de Julia,
+incluant les dendrites, sont décrites à la section
+<script language="javascript">
+buildLinK(matlabProgr.url_fr+"#Sect28", "Ensembles de Julia","MMathSStat",
+matlabProgr.id, matlabProgr.target);
+</script> du document
+<script language="javascript">
+  buildLinK(matlabProgr.url_fr, matlabProgr.text_fr+" in Matlab",
+  "MMathSStat", matlabProgr.id, matlabProgr.target);
+</script>.</p>
+
+<p>Nous pouvons utiliser l'application graphique ci-dessous
+pour dessiner des ensembles de Julia pleins.  Étant donné un nombre
+complexe
+<math display="inline"><mi>c</mi></math>,
+les points
+<math display="inline"><mi>z</mi></math>
+du plan complexe qui sont colorés en noire sont des points qui appartiennent
+à l'ensemble
+<math display="inline"><msub><mi>K</mi><msub>
+<mi class="ss1">P</mi><mi class="ss2">c</mi></msub></msub></math>.
+La frontière de la région en noire est donc <em>l'ensemble de Julia</em> de
+<math display="inline"><msub><mi>P</mi><mi class="ss1">c</mi></msub></math>.
+</p>
+
+<div class="center">
+<canvas id="julia" width="400" height="400"> </canvas>
+</div>
+
+<input type="hidden" value="0.27" id="default_c_real">
+<input type="hidden" value="-0.48" id="default_c_img">
+
+<table class="noB">
+<tr><td style="width: 50%;">
+<ul>
+<li>
+<math display="inline"><mrow><mtext>Real</mtext><mrow>
+<mo fence="true" form="prefix" stretchy="false">(</mo><mi>c</mi>
+<mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo>
+</mrow></math>
+  <input type="text" value="0.27" id="c_real"></li>
+<li>
+<math display="inline"><mrow><mtext>Im</mtext><mrow>
+<mo fence="true" form="prefix" stretchy="false">(</mo><mi>c</mi>
+<mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo>
+</mrow></math>
+  <input type="text" value="-0.48" id="c_img"> </li>
+<li> Nombre d'itérations <input type="text" value="100" id="julia_nbr"></li>
+<li> <input type="button" value="Départ" onclick="julia()">
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <input type="button" value="Effacer"
+	 onclick="clearCanvasText
+	  ('julia','c_real','c_img','default_c_real','default_c_img')"> </li>
+</ul>
+</td>
+<td style="width: 50%;">
+<p>Pour <em>agrandir</em> une région de l'ensemble de Julia, il suffit
+de cliquer avec le bouton gauche de la souris sur la région désirée dans la
+figure ci-dessus.  Le nombre d'itérations doit être augmenté lorsque
+l'image est agrandie pour obtenir une image plus précise. </p>
+<p><em>Attention</em>: Augmenter le nombre d'itérations n'assure pas
+la production d'une image plus précise en raison des erreurs de
+troncature.  En fait, le contraire peut se produire.</p>
+<p>Pour voir l'<q lang="fr">ombre</q> d'une dendrite, le nombre
+d'itérations doit être petit.</p>
+<p>Seulement des nombres décimaux peuvent être utilisés comme valeurs
+de
+<math display="inline"><mrow><mtext>Real</mtext><mrow>
+<mo fence="true" form="prefix" stretchy="false">(</mo><mi>c</mi>
+<mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></math>
+et
+<math display="inline"><mrow><mtext>Im</mtext><mrow>
+<mo fence="true" form="prefix" stretchy="false">(</mo><mi>c</mi>
+<mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></math>.
+Un expression de la forme
+<math display="inline"><mrow><mn>1</mn><mi>/</mi><mn>2</mn></mrow></math>
+n'est pas acceptable car le contenu de ces champs n'est pas évalué
+mathématiquement.</p>
+</td>
+</tr>
+</table>
+
+<hr class="MMathSStat">
+
+<h3 id="REF">Références</h3>
+
+<p>Le contenu de ce document est principalement basé sur les livres et
+articles suivants.</p>
+
+<ul>
+<li id="PB">P. Blanchard, <em>Complex Analytic Dynamics of the Riemann
+Sphere</em>, Bull. Amer. Math. Soc. (N.S.) <em>11</em> (1984), 85-141.</li>
+<li id="LK"> B. Branner, <em>The Mandelbrot Set</em>, in
+<em>Chaos and Fractals: The Mathematics Behind the Computer Graphics</em>,
+R. L. Devaney and L. Keen, Editors, Proceeding of symposia in applied
+mathematics, AMS short course lecture notes (1989), 57-74.</li>
+<li id="AD">A. Douady, <em>Systèmes dynamiques holomorphes</em>,
+Séminaire Bourbaki, 35<sup>e</sup> année, <em>599</em>, Astérisque
+105-106 (1982), 39-63.</li>
+<li id="DH">A. Douady and J. Hubbard [1], <em>Itération des polynômes
+quadratiques complexes</em>, C. R. Acad. Sci. Paris, <em>294</em> (1982),
+123-126.</li>
+<li id="DH1">A. Douady and J. Hubbard [2] (avec la collaboration de
+P. Lavours, T. Lei et P. Sentena), <em>Étude dynamique des polynômes
+complexes</em>, Soc. Math. France (2007). (The initial version was
+published in Publ. Math. Orsay in 1984, 1985.)</li>
+<li id="DH2">A. Douady and J. Hubbard [3], <em>On the Dynamics of
+Polynomial-Like Mappings</em>, Ann. Sci. École
+Norm. Sup., (4) <em>18</em> (1985), 287-343.</li>
+<li id="JM1">J. Milnor, <em>Dynamics in One Complex variable,
+3<sup>rd</sup> edition (revised)</em>, Annals of Mathematics Studies,
+Vol. <em>160</em>, Princeton University Press (2011), </li>
+<li id="PJS">H.-O. Peitgen, H. j&#252;rgens and D. Saupe, <em>Chaos
+and Fractals: New Frontiers of Science</em>, Springer-Verlag (1992).</li>
+</ul>
+
+<table class="noB">
+<tr><td rowspan="1" colspan="1" class="left">
+<a href="fractal4B_fr.html"> Document précédent </a> </td>
+<td rowspan="1" colspan="1" class="right">
+<a href="fractal5_fr.html"> Document suivant </a> </td>
+</tr>
+</table>
+
+<hr class="MMathSStat">
+
+</div>  <!-- The content ends here -->
+
+<script language="javascript">
+bottom_function(fractal4C,"fr");
+</script>
+
+</body>
+</html>

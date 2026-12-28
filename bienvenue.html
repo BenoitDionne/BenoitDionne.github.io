@@ -99,11 +99,12 @@ document.write("<img class=\"MMathSStat\" alt=\"Signe de Construction\" src=\""
     +"');\"> Précédant </button> <button type=\"button\" "
     +"onclick=\"hideElement('"+ID+"'); showElement('"+nextID
     +"');\"> Suivant </button> <button type=\"button\" "
-   +"onclick=\"hideElement('historyFrame');hideElement('"+ID
-    +"')\"> Cacher </button> </div> </div>");
+   +"onclick=\"hideElement('historyFrame'); hideElement('history_INFO');"
+    +"hideElement('"+ID+"');\"> Cacher </button> </div> </div>");
   }
   if ( /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent) ) {
     hideElement("historyFrame");
+    hideElement("history_INFO");
   } else {
     showElement("history0");
   }
@@ -133,6 +134,12 @@ Started long ago when you and I were only love (So many people)
 ---
 Lost in a Lost World, <a class="lyric" href="https://en.wikipedia.org/wiki/The_Moody_Blues"> The Moody Blues</a>
 </pre>
+</div>
+
+<div style="clear: right;" class="history_INFO" id="history_INFO">
+<p class="history_INFO"> Une barre de défilement est disponible quand
+cela est nécessaire pour voir toute la description d'une image.  la
+barre de défilement apparaît quand la souris passe au dessus du texte.</p>
 </div>
 
 <hr style="clear: right;" class="MMathSStat">

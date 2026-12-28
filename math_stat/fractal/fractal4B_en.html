@@ -53,7 +53,7 @@ main_title( MStext, "MMathSStat");
 <tr> <td rowspan="1" colspan="1" class="left">
 <a href="fractal4A_en.html"> Previous document </a> </td>
 <td rowspan="1" colspan="1" class="right">
-<a href="fractal5_en.html"> Next document </a> </td>
+<a href="fractal4C_en.html"> Next document </a> </td>
 </tr>
 </table>
 
@@ -83,10 +83,6 @@ main_title( MStext, "MMathSStat");
       "MMathSStat", "SS5ID", "_top");
   </script> </li>
   <li> <script language="javascript">
-      buildLinK("#JuliaFig", "Graphical Representation of Julia Sets",
-      "MMathSStat", "JuliaFigID", "_top");
-  </script></li>
-  <li> <script language="javascript">
       buildLinK("#REF", "References", "MMathSStat", "ReferencesID", "_top");
     </script>
   </li>
@@ -94,18 +90,17 @@ main_title( MStext, "MMathSStat");
 </div>
 
 <p>Some reader may choose to skip the theoritical sections and instead
-choose to read only the section on <script language="javascript">
-buildLinK("#JuliaFig", "Graphical Representation of Julia Sets",
-"MMathSStat", "nextID", "_top");
+choose to read only the section on the <script language="javascript">
+ buildLinK(fractal4C.url_en+"#JuliaFig",
+"Graphical Representation of Julia Sets","MMathSStat", "nextID", "_top");
+</script>
+in the document
+<script language="javascript">
+  buildLinK(fractal4C.url_en,fractal4C.text_en,"MMathSStat",
+  fractal4C.id+"nextID", fractal4C.target);
 </script>
 where they may generates Julia sets for polynomial functions of degree
 two.</p>
-
-<p><em>Warning</em>: If the readers expect to find on this website some
-applications to produce beautiful coloured Julia sets, they will be
-disappointed.  This website is mostly about the theory hidden behind the
-beautiful Julia sets.  The readers can do a Google search to find on
-the web many applications to generate beautiful coloured Julia sets.</p>
 
 <hr class="MMathSStat" style="clear: both;">
 
@@ -1587,9 +1582,10 @@ understanding of the complexity of the action of
 <math display="inline"><msub><mi>S</mi><mi class="ss1">R</mi></msub></math>
 is completely invariant under the action of
 <math display="inline"><mi>R</mi></math>.
-It is clear that a rational function
+Since the image of a connected set by a continuous function is a
+connected set, we have that
 <math display="inline"><mi>R</mi></math>
-maps connected components to connected components.  Given a connected
+maps connected components into connected components.  Given a connected
 component
 <math display="inline"><mi>D</mi></math>
 of
@@ -1686,6 +1682,17 @@ quotient groups with respect to the grand orbit equivalence
 mentioned in the proof of
 <script language="javascript">refResult("fr4A_36","en","35");</script>,
 results of (algebraic) topology and measure theory, and more.</p>
+
+<div class="Note">
+<p><em>Remark</em>: The proof of the previous theorem contains the proof that
+a rational function
+<math display="inline"><mi>R</mi></math>
+maps a connected component of
+<math display="inline"><msub><mi>S</mi><mi class="ss1">R</mi></msub></math>
+injectively onto a connected component of
+<math display="inline"><msub><mi>S</mi><mi class="ss1">R</mi></msub></math>.
+</p>
+</div>
 
 <p>Given two connected components
 <math display="inline"><msub><mi>D</mi><mn class="ss1">1</mn></msub></math>
@@ -2004,7 +2011,7 @@ on
 is described by one and only one of the following scenarios.</p>
 <ul>
 <li>All points of 
-<math display="inline"><mi>X</mi></math>
+<math display="inline"><mi>U</mi></math>
 converges to infinity in the sense that, for every
 <math display="inline"><mrow><mi>z</mi><mo>&in;</mo><mi>U</mi></mrow></math>
 and compact set
@@ -2659,10 +2666,10 @@ and
 <math display="inline"><mrow><mi>H</mi><mrow>
 <mo fence="true" form="prefix" stretchy="false">(</mo><mi>B</mi>
 <mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></math>
+containing 
+<math display="inline"><mi>&infin;</mi></math>
 is a completely invariant connected component under the action of
 <math display="inline"><mi>T</mi></math>.
-that contains
-<math display="inline"><mi>&infin;</mi></math>.
 Thus, we can use the Cauchy integral formula to prove that the family
 of rational functions
 <math display="inline"><mrow><msub><mrow>
@@ -2966,7 +2973,7 @@ be the set of all critical points of
 <math display="inline"><mi>R</mi></math>,
 and
 <math display="inline"><mrow><msub><mrow><mi class="mathcal">&Oscr;</mi>
-<mi class="mathcal">&Cscr;</mi></mrow><mi>R</mi></msub><mo>=</mo>
+<mi class="mathcal">&Cscr;</mi></mrow><mi class="ss1">R</mi></msub><mo>=</mo>
 <mrow><munder><mo movablelimits="false">&cup;</mo>
 <mrow><mi class="ss1">z</mi><mo>&in;</mo><msub><mi class="ss1">&Cscr;</mi>
 <mi class="ss2">R</mi></msub></mrow></munder></mrow><msub><mrow>
@@ -2980,16 +2987,16 @@ and
 </mrow></msub></mrow></math>.
 The rational function
 <math display="inline"><mi>R</mi></math>
-is <em>expanding</em> if
+is <em>hyperbolic</em> if
 <math display="inline"><mrow><msub><mi>J</mi><mi class="ss1">R</mi>
 </msub><mo>&cap;</mo><mover><msub><mrow><mi class="mathcal">&Oscr;</mi>
-<mi class="mathcal">&Cscr;</mi></mrow><mi>R</mi></msub>
+<mi class="mathcal">&Cscr;</mi></mrow><mi class="ss1">R</mi></msub>
 <mo strectchy="true">&macr;</mo></mover><mo>=</mo><mi>&emptyset;</mi>
 </mrow></math>.
 </p>
 </div>
 
-<p>The use of the term <q lang="en">expanding</q> in the previous
+<p>The use of the term <q lang="en">hyperbolic</q> in the previous
 definition will be justified in the section about
 <script language="javascript">
 buildLinK("#SS8", "Expanding Rational Functions","MMathSStat",
@@ -3016,7 +3023,7 @@ and
 is a simply connected open set such that
 <math display="inline"><mrow><mi>V</mi><mo>&cap;</mo>
 <msub><mrow><mi class="mathcal">&Oscr;</mi>
-<mi class="mathcal">&Cscr;</mi></mrow><mi>R</mi></msub>
+<mi class="mathcal">&Cscr;</mi></mrow><mi class="ss1">R</mi></msub>
 <mo>=</mo><mi>&emptyset;</mi></mrow></math>.</p>
 
 <ol class="dec">
@@ -3175,7 +3182,7 @@ Let
 <mo lspace="0.2222em" rspace="0.2222em">:</mo>
 <msub><mi>&complexes;</mi><mi class="ss1">&infin;</mi></msub><mo>&rarr;</mo>
 <msub><mi>&complexes;</mi><mi class="ss1">&infin;</mi></msub></mrow></math>
-be an expanding rational function of degree
+be an hyperbolic rational function of degree
 <math display="inline"><mrow><mi>d</mi><mo>&ge;</mo><mn>2</mn></mrow></math>
 and
 <math display="inline"><mrow><mi>V</mi><mo>&subset;</mo><msub>
@@ -3184,7 +3191,7 @@ be a simply connected open set such that
 <math display="inline"><mrow><mover><mi>V</mi><mo>
 <mo strectchy="true">&macr;</mo></mover><mo>&cap;</mo><mover>
 <msub><mrow><mi class="mathcal">&Oscr;</mi>
-<mi class="mathcal">&Cscr;</mi></mrow><mi>R</mi></msub>
+<mi class="mathcal">&Cscr;</mi></mrow><mi class="ss1">R</mi></msub>
 <mo strectchy="true">&macr;</mo></mover><mo>=</mo>
 <mi>&emptyset;</mi></mrow></math>.
 Moreover, let
@@ -3420,17 +3427,17 @@ is a normal family on
 <p>It follows from
 <math display="inline"><mrow><msub><mi>J</mi><mi class="ss1">R</mi>
 </msub><mo>&cap;</mo><mover><msub><mrow><mi class="mathcal">&Oscr;</mi>
-<mi class="mathcal">&Cscr;</mi></mrow><mi>R</mi></msub>
+<mi class="mathcal">&Cscr;</mi></mrow><mi class="ss1">R</mi></msub>
 <mo strectchy="true">&macr;</mo></mover><mo>=</mo><mi>&emptyset;</mi>
 </mrow></math>
 that
 <math display="inline"><mrow><msub><mi>J</mi><mi class="ss1">R</mi></msub>
-<mo>&ne;</mo><msub><mi>&complexes;</mi><mi class="ss1">R</mi></msub></mrow>
-</math>.
+<mo>&ne;</mo><msub><mi>&complexes;</mi><mi class="ss1">&infin;</mi>
+</msub></mrow></math>.
 Furthermore, no Sullivan domain can be a Siegel Disk or an Herman ring
 because their border is a subset of the closure of orbits of critical
 points in
-<math display="inline"><msub><mi>J</mi><mi calls="ss1">R</mi></msub></math>.
+<math display="inline"><msub><mi>J</mi><mi class="ss1">R</mi></msub></math>.
 Moreover, no Sullivan domain can be a parabolic domain because the
 immediate basin of attraction
 <math display="inline"><mrow><msup><mi>W</mi><mi class="ss1">i</mi>
@@ -3463,13 +3470,13 @@ whose orbit converges to
 we have that
 <math display="inline"><mrow><mi>z</mi><mo>&in;</mo>
 <mover><msub><mrow><mi class="mathcal">&Oscr;</mi>
-<mi class="mathcal">&Cscr;</mi></mrow><mi>R</mi></msub>
+<mi class="mathcal">&Cscr;</mi></mrow><mi class="ss1">R</mi></msub>
 <mo strectchy="true">&macr;</mo></mover></mrow></math>.
 For the same reason, we have that the super-attracting point
 <math display="inline"><mi>z</mi></math>
 in the definition of a super-attracting domain is in
 <math display="inline"><mover><msub><mrow><mi class="mathcal">&Oscr;</mi>
-<mi class="mathcal">&Cscr;</mi></mrow><mi>R</mi></msub>
+<mi class="mathcal">&Cscr;</mi></mrow><mi class="ss1">R</mi></msub>
 <mo strectchy="true">&macr;</mo></mover></math>.
 Therefore, every orbit
 <math display="inline"><msubsup><mrow>
@@ -3486,7 +3493,7 @@ for
 <msub><mi>S</mi><mi class="ss1">R</mi></msub></mrow></math>
 converges to a periodic orbit in
 <math display="inline"><mover><msub><mrow><mi class="mathcal">&Oscr;</mi>
-<mi class="mathcal">&Cscr;</mi></mrow><mi>R</mi></msub>
+<mi class="mathcal">&Cscr;</mi></mrow><mi class="ss1">R</mi></msub>
 <mo strectchy="true">&macr;</mo></mover></math>.
 It follows from
 <script language="javascript">refResult("fr4A_36","en","45");</script>
@@ -4230,26 +4237,35 @@ and
 be an holomorphic function.  Suppose that
 <math display="inline"><mrow><mi>K</mi><mo>&subset;</mo><mi>U</mi></mrow>
 </math>
-is invariant under the action of
-<math display="inline"><mi>f</mi></math>.
+satisfies
+<math display="inline"><mrow><mi>f</mi><mrow>
+<mo fence="true" form="prefix" stretchy="false">(</mo><mi>K</mi>
+<mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>&subset;</mo>
+<mi>K</mi></mrow></math>.
 We say that the function
 <math display="inline"><mi>f</mi></math>
 is <em>expanding</em> on
 <math display="inline"><mi>K</mi></math>
-is there exist an open set
+is there exist</p>
+<ul>
+<li>an open set
 <math display="inline"><mrow><mi>V</mi><mo>&subset;</mo><mi>U</mi></mrow>
 </math>,
-a Riemannian metric on
+</li>
+<li>a Riemannian metric on
 <math display="inline"><mi>V</mi></math>
 defined by a continuous function
 <math display="inline"><mrow><mi>h</mi>
 <mo lspace="0.2222em" rspace="0.2222em">:</mo><mi>V</mi><mo>&rarr;</mo>
 <mo form="prefix" stretchy="false">]</mo><mn>0</mn><mo separator="true">,</mo>
 <mi>&infin;</mi><mo form="postfix" stretchy="false">[</mo></mrow></math>
-and
+and </li>
+<li>
 <math display="inline"><mrow><mi>&lambda;</mi><mo>&gt;</mo><mn>1</mn></mrow>
 </math>
-such that
+</li>
+</ul>
+<p>such that
 <math display="inline"><mrow><mi>K</mi><mo>&subset;</mo><mi>V</mi></mrow>
 </math>
 and
@@ -4280,8 +4296,11 @@ and
 be an holomorphic function.  Suppose that
 <math display="inline"><mrow><mi>K</mi><mo>&subset;</mo><mi>U</mi></mrow>
 </math>
-is a compact subset which is invariant under the action of
-<math display="inline"><mi>f</mi></math>.
+is a compact subset that satisfies
+<math display="inline"><mrow><mi>f</mi><mrow>
+<mo fence="true" form="prefix" stretchy="false">(</mo><mi>K</mi>
+<mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>&subset;</mo>
+<mi>K</mi></mrow></math>.
 The following statement are equivalent.</p>
 <ol class="dec">
 <li> <math display="inline"><mi>f</mi></math>
@@ -4819,19 +4838,20 @@ we get that
 <button onclick="moreORless('proof31A','proof31B','proof31C','en')"
 class="mORl" id="proof31C">Read more</button>
 
-<p>It seems that we have two definitions for an expanding rational
-functions
+<p>We say that a rational function
+<math display="inline"><mrow><mi>R</mi>
+<mo lspace="0.2222em" rspace="0.2222em">:</mo>
+<msub><mi>&complexes;</mi><mi class="ss1">&infin;</mi></msub><mo>&rarr;</mo>
+<msub><mi>&complexes;</mi><mi class="ss1">&infin;</mi></msub></mrow></math>
+is <em>hyperbolic</em> if
 <math display="inline"><mi>R</mi></math>
-on
-<math display="inline"><msub><mi>J</mi><mi>R</mi></msub></math>;
-namely, <script language="javascript">refResult("fr4B_16","en","63");</script>
-and <script language="javascript">refResult("fr4B_18","en","64");</script>
-with
-<math display="inline"><mrow><mi>f</mi><mo>=</mo><mi>R</mi></mrow></math>
-and
-<math display="inline"><mrow><mi>K</mi><mo>=</mo><msub><mi>J</mi>
-<mi class="ss1">R</mi></msub></mrow></math>.
-In fact, they coincide.</p>
+is expanding on
+<math display="inline"><msub><mi>J</mi><mi class="ss1">R</mi></msub></math>.
+There is a relation between this definition of a hyperbolic rational function
+<math display="inline"><mi>R</mi></math>
+and the definition of a hyperbolic rational function
+<math display="inline"><mi>R</mi></math> given in
+<script language="javascript">refResult("fr4B_16","en","63");</script>.</p>
 
 <div class="Theo">
 <p>
@@ -4847,14 +4867,11 @@ be a rational function such that
 <math display="inline"><mrow><mi>&infin;</mi><mo>&notin;</mo><msub>
 <mi>J</mi><mi class="ss1">R</mi></msub></mrow></math>.
 Then <math display="inline"><mi>R</mi></math>
-is <em>expanding</em> according to
+is hyperbolic according to
 <script language="javascript">refResult("fr4B_16","en","65");</script>
 if and only if
 <math display="inline"><mi>R</mi></math>
-is <em>expanding</em> on
-<math display="inline"><msub><mi>J</mi><mi class="ss1">R</mi></msub></math>
-according to
-<script language="javascript">refResult("fr4B_18","en","66");</script>.</p>
+is hyperbolic according to the previous definition.</p>
 </div>
 
 <p><em>Proof (sketch)</em>: We first proof that
@@ -4865,7 +4882,7 @@ according to
 <script language="javascript">refResult("fr4B_18","en","67");</script>
 implies that
 <math display="inline"><mi>R</mi></math>
-is <em>expanding</em> according to
+is <em>hyperbolic</em> according to
 <script language="javascript">refResult("fr4B_16","en","68");</script>.
 <span id="proof32A">&nbsp;...</span></p>
 <div id="proof32B" class="moreORless">
@@ -4905,13 +4922,13 @@ converge to attracting or super-attractive periodic orbits in
 <math display="inline"><msub><mi>S</mi><mi class="ss1">R</mi></msub></math>.
 Hence
 <math display="inline"><mrow><mover><msub><mrow><mi class="mathcal">&Oscr;</mi>
-<mi class="mathcal">&Cscr;</mi></mrow><mi>R</mi></msub>
+<mi class="mathcal">&Cscr;</mi></mrow><mi class="ss1">R</mi></msub>
 <mo strectchy="true">&macr;</mo></mover><mo>&subset;</mo>
 <msub><mi>S</mi><mi class="ss1">R</mi></msub></mrow></math>.</p>
 
 <p>We now proof that
 <math display="inline"><mi>R</mi></math>
-<em>expanding</em> according to
+<em>hyperbolic</em> according to
 <script language="javascript">refResult("fr4B_16","en","70");</script>
 implies that
 <math display="inline"><mi>R</mi></math>
@@ -4932,7 +4949,7 @@ Since
 is compact and
 <math display="inline"><mrow><msub><mi>J</mi><mi class="ss1">R</mi>
 </msub><mo>&cap;</mo><mover><msub><mrow><mi class="mathcal">&Oscr;</mi>
-<mi class="mathcal">&Cscr;</mi></mrow><mi>R</mi></msub>
+<mi class="mathcal">&Cscr;</mi></mrow><mi class="ss1">R</mi></msub>
 <mo strectchy="true">&macr;</mo></mover><mo>=</mo><mi>&emptyset;</mi>
 </mrow></math>,
 there exists a finite open cover
@@ -4959,7 +4976,7 @@ and
 <mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow>
 <mo strectchy="true">&macr;</mo></mover>
 <mo>&cap;</mo><mover><msub><mrow><mi class="mathcal">&Oscr;</mi>
-<mi class="mathcal">&Cscr;</mi></mrow><mi>R</mi></msub>
+<mi class="mathcal">&Cscr;</mi></mrow><mi class="ss1">R</mi></msub>
 <mo strectchy="true">&macr;</mo></mover><mo>=</mo><mi>&emptyset;</mi>
 </mrow></math>
 for all
@@ -5029,7 +5046,7 @@ there exists a subsequence
 <mo fence="false" symmetric="true" minsize="1.4em" maxsize="1.4em">}</mo>
 </mrow><mrow><mi class="ss1">m</mi><mo class="ss1">=</mo><mn class="ss1">0</mn>
 </mrow><mi class="ss1">&infin;</mi></msubsup></math>
-that converges uniformely on compact subsets of
+that converges uniformly on compact subsets of
 <math display="inline"><mrow><msub><mi>B</mi><msub>
 <mi class="ss1">&delta;</mi><mn class="ss2">1</mn></msub></msub><mrow>
 <mo fence="true" form="prefix" stretchy="false">(</mo><msub><mi>z</mi>
@@ -5115,7 +5132,7 @@ of
 <mo fence="false" symmetric="true" minsize="1.4em" maxsize="1.4em">}</mo>
 </mrow><mrow><mi class="ss1">m</mi><mo class="ss1">=</mo><mn class="ss1">0</mn>
 </mrow><mi class="ss1">&infin;</mi></msubsup></math>
-that converges uniformely on compact subsets of
+that converges uniformly on compact subsets of
 <math display="inline"><mrow><msub><mi>B</mi><msub>
 <mi class="ss1">&delta;</mi><mn class="ss2">2</mn></msub></msub><mrow>
 <mo fence="true" form="prefix" stretchy="false">(</mo><msub><mi>z</mi>
@@ -5203,7 +5220,7 @@ of
 <mo fence="false" symmetric="true" minsize="1.4em" maxsize="1.4em">}</mo>
 </mrow><mrow><mi class="ss1">m</mi><mo class="ss1">=</mo><mn class="ss1">0</mn>
 </mrow><mi class="ss1">&infin;</mi></msubsup></math>
-that converges uniformely on compact subsets of
+that converges uniformly on compact subsets of
 <math display="inline"><mrow><msub><mi>B</mi><msub>
 <mi class="ss1">&delta;</mi><mi class="ss2">N</mi></msub></msub><mrow>
 <mo fence="true" form="prefix" stretchy="false">(</mo><msub><mi>z</mi>
@@ -5548,12 +5565,246 @@ according to
 <script language="javascript">refResult("fr4B_18","en","81");</script>.</p>
 -->
 
+<p>We need a little more general definition of expanding functions for
+our studies of the Julia sets.  We have to consider
+Riemannian metrics that are given by functions that may have some
+singularities.</p>  
+
+<p>We consider an open set
+<math display="inline"><mrow><mi>V</mi><mo>&subset;</mo><mi>&complexes;</mi>
+</mrow></math>.
+An <em>admissible Riemannian metric</em> on
+<math display="inline"><mi>V</mi></math>
+is a positive measure
+<math display="inline"><mi>&mu;</mi></math>
+on
+<math display="inline"><mi>V</mi></math>
+defined by a continuous function
+<math display="inline"><mrow><mi>h</mi>
+<mo lspace="0.2222em" rspace="0.2222em">:</mo><mi>V</mi><mo>&setminus;</mo>
+<mrow><mo fence="true" form="prefix" stretchy="false">{</mo><msub><mi>z</mi>
+<mn class="ss1">1</mn></msub><mo separator="true">,</mo><msub><mi>z</mi>
+<mn class="ss1">2</mn></msub><mo separator="true">,</mo><mi>&hellip;</mi>
+<mo separator="true">,</mo><msub><mi>z</mi><mi class="ss1">J</mi></msub>
+<mo fence="true" form="postfix" stretchy="false">}</mo></mrow><mo>&rarr;</mo>
+<mo form="prefix" stretchy="false">]</mo><mn>0</mn><mo separator="true">,</mo>
+<mi>&infin;</mi><mo form="postfix" stretchy="false">[</mo></mrow></math>
+where, for each
+<math display="inline"><mi>j</mi></math>,
+there exist an open neighbourhood
+<math display="inline"><mrow><msub><mi>V</mi><mi>j</mi></msub><mo>&subset;</mo>
+<mi>V</mi></mrow></math>
+of
+<math display="inline"><msub><mi>z</mi><mi class="ss1">j</mi></msub></math>
+and constants
+<math display="inline"><mrow><msub><mi>m</mi><mi class="ss1">j</mi></msub>
+<mo>&gt;</mo><mn>0</mn></mrow></math>,
+<math display="inline"><mrow><mn>0</mn><mo>&lt;</mo><msub><mi>b</mi>
+<mi class="ss1">j</mi></msub><mo>&lt;</mo><mn>1</mn></mrow></math>,
+<math display="inline"><mrow><mn>0</mn>
+<mspace width="0.2em"></mspace><mo>&lt;</mo><msub><mi>c</mi>
+<mi class="ss1">j</mi></msub><mo>&lt;</mo><mi>&infin;</mi></mrow></math>
+such that
+<math display="inline"><mrow><msub><mi>m</mi><mi class="ss1">j</mi>
+</msub><mo>&le;</mo><mi>h</mi><mrow>
+<mo fence="true" form="prefix" stretchy="false">(</mo><mi>z</mi>
+<mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>&le;</mo>
+<msub><mi>c</mi><mi class="ss1">j</mi></msub><msup><mrow><mi>|</mi>
+<mi>z</mi><mo>-</mo><msub><mi>z</mi><mi class="ss1">j</mi></msub><mi>|</mi>
+</mrow><mrow>
+<mo form="prefix" stretchy="false" lspace="0em" rspace="0em" class="ss1">-</mo>
+<msub><mi class="ss1">b</mi><mi class="ss2">j</mi></msub></mrow></msup>
+</mrow></math>
+for all
+<math display="inline"><mrow><mi>z</mi><mo>&in;</mo><msub><mi>V</mi>
+<mi class="ss1">j</mi></msub></mrow></math>.
+
+As for the continuous Riemannian metrics above, we have that
+<math display="inline"><mrow><mi>&mu;</mi><mrow>
+<mo fence="true" form="prefix" stretchy="false">(</mo><mi>E</mi>
+<mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo>
+<msub><mo>&int;</mo><mi class="ss1">E</mi></msub><mi>h</mi><mrow>
+<mo fence="true" form="prefix" stretchy="false">(</mo><mi>v</mi>
+<mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mi>|</mi>
+<mtext>d</mtext><mi>v</mi><mi>|</mi></mrow></math>
+for all <em>Borel</em> sets
+<math display="inline"><mrow><mi>E</mi><mo>&subset;</mo><mi>V</mi></mrow>
+</math>.
+We also refer to the measure
+<math display="inline"><mi>&mu;</mi></math>
+by the expression
+<math display="inline"><mrow><mi>|</mi><mtext>d</mtext><mi>z</mi><mi>|</mi>
+<mo>=</mo><mi>h</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo>
+<mi>v</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow>
+<mi>|</mi><mtext>d</mtext><mi>v</mi><mi>|</mi></mrow></math>.
+The admissible Riemannian metric allows us to define a finite length
+to a peicewise analytic curve.  This is particularly useful when
+some critical points of a rational function are eventually
+periodic.</p>
+
+<div class="Theo">
+<p>
+<script language="javascript">
+titleResult("fr4B_30","en");
+</script>
+Let
+<math display="inline"><mrow><mi>U</mi><mo>&subset;</mo><mi>&complexes;</mi>
+</mrow></math>
+be an open subset of
+<math display="inline"><mi>&complexes;</mi></math>
+and
+<math display="inline"><mrow><mi>f</mi>
+<mo lspace="0.2222em" rspace="0.2222em">:</mo><mi>U</mi><mo>&rarr;</mo>
+<mi>&complexes;</mi></mrow></math>
+be an holomorphic function.  Suppose that
+<math display="inline"><mrow><mi>K</mi><mo>&subset;</mo><mi>U</mi></mrow>
+</math>
+satisfies
+<math display="inline"><mrow><mi>f</mi><mrow>
+<mo fence="true" form="prefix" stretchy="false">(</mo><mi>K</mi>
+<mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>&subset;</mo>
+<mi>K</mi></mrow></math>.
+We say that the function
+<math display="inline"><mi>f</mi></math>
+is <em>sub-expanding</em> on
+<math display="inline"><mi>K</mi></math>
+if there exist</p>
+<ul>
+<li>an open set
+<math display="inline"><mrow><mi>V</mi><mo>&subset;</mo><mi>U</mi></mrow>
+</math>,
+</li>
+<li>
+<math display="inline"><mrow><mi>Z</mi><mo>=</mo><mrow>
+<mo fence="true" form="prefix" stretchy="false">{</mo><msub><mi>z</mi>
+<mn class="ss1">1</mn></msub><mo separator="true">,</mo><msub><mi>z</mi>
+<mn class="ss1">2</mn></msub><mo separator="true">,</mo><mi>&hellip;</mi>
+<mo separator="true">,</mo><msub><mi>z</mi><mi class="ss1">J</mi></msub>
+<mo fence="true" form="postfix" stretchy="false">}</mo></mrow>
+<mo>&subset;</mo><mi>V</mi></mrow></math>,
+</li>
+<li>an admissible Riemannian metric on
+<math display="inline"><mi>V</mi></math>
+defined by a continuous function
+<math display="inline"><mrow><mi>h</mi>
+<mo lspace="0.2222em" rspace="0.2222em">:</mo><mi>V</mi><mo>&setminus;</mo>
+<mi>Z</mi><mo>&rarr;</mo>
+<mo form="prefix" stretchy="false">]</mo><mn>0</mn><mo separator="true">,</mo>
+<mi>&infin;</mi><mo form="postfix" stretchy="false">[</mo></mrow></math>
+and </li>
+<li>
+<math display="inline"><mrow><mi>&lambda;</mi><mo>&gt;</mo><mn>1</mn></mrow>
+</math>
+</li>
+</ul>
+<p>such that
+<math display="inline"><mrow><mi>K</mi><mo>&subset;</mo><mi>V</mi></mrow>
+</math>,
+<math display="inline"><mrow><mi>f</mi><mrow>
+<mo fence="true" form="prefix" stretchy="false">(</mo><mi>Z</mi>
+<mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>&subset;</mo>
+<mi>Z</mi></mrow></math>
+and
+<math display="inline"><mrow><mi>&Vert;</mi><msub><mi>T</mi>
+<mi class="ss1">z</mi></msub><mi>f</mi><msub><mi>&Vert;</mi><mrow>
+<mi class="ss1">h</mi><mo separator="true">,</mo><mi class="ss1">h</mi>
+</mrow></msub><mo>&ge;</mo><mi>&lambda;</mi></mrow></math>
+for all
+<math display="inline"><mrow><mi>z</mi><mo>&in;</mo><mi>K</mi>
+<mo>&setminus;</mo><mrow>
+<mo fence="true" form="prefix" symmetric="true" minsize="1.4em" maxsize="1.4em">(</mo>
+<mi>Z</mi><mo>&cup;</mo><msup><mi>f</mi><mrow>
+<mo form="prefix" stretchy="false" lspace="0em" rspace="0em" class="ss1">-</mo>
+<mn class="ss1">1</mn></mrow></msup><mrow>
+<mo fence="true" form="prefix" stretchy="false">(</mo><mi>Z</mi>
+<mo fence="true" form="postfix" stretchy="false">)</mo></mrow>
+<mo fence="true" form="postfix" symmetric="true" minsize="1.4em" maxsize="1.4em">)</mo>
+</mrow></mrow></math>.
+</p>
+</div>
+
+<p>To be consistent, we say that a rational function
+<math display="inline"><mrow><mi>R</mi>
+<mo lspace="0.2222em" rspace="0.2222em">:</mo>
+<msub><mi>&complexes;</mi><mi class="ss1">&infin;</mi></msub><mo>&rarr;</mo>
+<msub><mi>&complexes;</mi><mi class="ss1">&infin;</mi></msub></mrow></math>
+is <em>sub-hyperbolic</em> if
+<math display="inline"><mi>R</mi></math>
+is sub-expanding on
+<math display="inline"><msub><mi>J</mi><mi class="ss1">R</mi></msub></math>.
+</p>
+
+<p>In anticipation of the next section on polynomial functions, there
+are some results about hyperbolic and sub-hyperbolic polynomial
+functions that we state right now.</p>
+
+<div class="Theo">
+<p>
+<script language="javascript">
+titleResult("fr4B_35","en");
+</script>
+If
+<math display="inline"><mrow><mi>P</mi>
+<mo lspace="0.2222em" rspace="0.2222em">:</mo>
+<msub><mi>&complexes;</mi><mi class="ss1">&infin;</mi></msub><mo>&rarr;</mo>
+<msub><mi>&complexes;</mi><mi class="ss1">&infin;</mi></msub></mrow></math>
+is a sub-hyperbolic polynomial function and
+<math display="inline"><msub><mi>K</mi><mi class="ss1">P</mi></msub></math>
+is connected, then
+<math display="inline"><msub><mi>K</mi><mi class="ss1">P</mi></msub></math>
+is locally connected and so is
+<math display="inline"><msub><mi>J</mi><mi class="ss1">P</mi></msub></math>.
+</p>
+</div>
+
+<p>Note that the previous proposition mentions the set
+<math display="inline"><msub><mi>K</mi><mi class="ss1">P</mi></msub></math>
+which is the main subject of the next document; namely, the document
+<script language="javascript">
+buildLinK(fractal4C.url_en,fractal4C.text_en,
+"MMathSStat",fractal4B.id+"0", fractal4C.target);
+</script>.  For the next section, only the information about the Julia
+set
+<math display="inline"><msub><mi>J</mi><mi class="ss1">P</mi></msub></math>
+is required.</p>
+
+<div class="Theo">
+<p>
+<script language="javascript">
+titleResult("fr4B_36","en");
+</script>
+Let
+<math display="inline"><mrow><mi>P</mi>
+<mo lspace="0.2222em" rspace="0.2222em">:</mo>
+<msub><mi>&complexes;</mi><mi class="ss1">&infin;</mi></msub><mo>&rarr;</mo>
+<msub><mi>&complexes;</mi><mi class="ss1">&infin;</mi></msub></mrow></math>
+be a polynomial function.  Then
+<math display="inline"><mi>P</mi></math>
+is a hyperbolic (resp. sub-hyperbolic) function if and only if the
+orbit of each critical point of
+<math display="inline"><mi>P</mi></math>
+other than
+<math display="inline"><mi>&infin;</mi></math>
+converges to an attractive or super-attractive orbit
+(resp. is eventually periodic or 
+converges to an attractive or super-attractive orbit).</p>
+</div>
+
+<p>The proofs of the previous two propositions are found in the
+section <q lang="en">Connexité locale de certains ensembles de Julia</q>
+of the document by <script language="javascript">
+buildLinK("#DH1", "A. Douady and J. Hubbard","MMathSStat",
+"DH1ID1","_top");</script>.</p>
+
 <hr class="MMathSStat">
 
 <h3 id="SS5">Polynomial Functions</h3>
 
 <p>The next propositions will be useful to draw Julia sets for
-polynomial functions.</p>
+polynomial functions.  The reader must not forget that we consider
+only rational functions of degree equal or greater than two.  Thus, we
+consider only polynomial functions of degree equal or greater than
+two.</p>
 
 <div class="Theo">
 <p>
@@ -5565,7 +5816,7 @@ Let
 <mo lspace="0.2222em" rspace="0.2222em">:</mo>
 <msub><mi>&complexes;</mi><mi class="ss1">&infin;</mi></msub><mo>&rarr;</mo>
 <msub><mi>&complexes;</mi><mi class="ss1">&infin;</mi></msub></mrow></math>
-be a polynomial function of degree greater or equal to two.  We have that
+be a polynomial function.  We have that
 <math display="inline"><mrow><msup><mi>W</mi><mi class="ss1">i</mi>
 </msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo>
 <mi>&infin;</mi><mo separator="true">,</mo><mi>P</mi>
@@ -5643,10 +5894,6 @@ cannot be bounded.
 <button onclick="moreORless('proof27A','proof27B','proof27C','en')"
 class="mORl" id="proof27C">Read more</button>
 
-<p>A proof similar to the proof of
-<script language="javascript">refResult("fr4B_15","en","81");</script>
-yields the following result.</p>
-
 <div class="Theo">
 <p>
 <script language="javascript">
@@ -5662,6 +5909,71 @@ of stable points
 <math display="inline"><msub><mi>S</mi><mi class="ss1">P</mi></msub></math>
 are simply connected.</p>
 </div>
+
+<p><em>Proof (sketch)</em>: The proof has some similarities to the
+proof of
+<script language="javascript">refResult("fr4B_15","en","81");</script>.
+<span id="proof3A">&nbsp;...</span></p>
+<div id="proof3B" class="moreORless">
+
+<p>The proof is by contradiction.  Suppose that
+<math display="inline"><mrow><mi>A</mi><mo>&subset;</mo><msub><mi>S</mi>
+<mi class="ss1">P</mi></msub></mrow></math>
+is a bounded and connected component which is not simply connected.  Since
+<math display="inline"><mi>P</mi></math>
+maps simply connected sets to simply connected sets, we may assume that
+<math display="inline"><mi>A</mi></math>
+is a connected component of period
+<math display="inline"><mi>k</mi></math>
+under the action of
+<math display="inline"><mi>P</mi></math>.
+Hence
+<math display="inline"><mi>A</mi></math>
+is a completely invariant under the action of
+<math display="inline"><mrow><mi>T</mi><mo>=</mo><msup><mi>P</mi>
+<mi class="ss1">k</mi></msup></mrow></math>.
+Let
+<math display="inline"><mrow><mi>Γ</mi><mo>&subset;</mo><mi>A</mi></mrow>
+</math>
+be a closed curve of index
+<math display="inline"><mn>1</mn></math>
+that cannot be homotopically contracted in
+<math display="inline"><mi>A</mi></math>
+to a single point, and let
+<math display="inline"><mi>W</mi></math>
+be the region bounded by
+<math display="inline"><mi>Γ</mi></math>
+that does not contain
+<math display="inline"><mi>&infin;</mi></math>.
+We can use the Cauchy integral formula as we have done in the proof of
+<script language="javascript">refResult("fr4B_15","en","81");</script>
+to prove that the family of polynomial functions
+<math display="inline"><mrow><msub><mrow>
+<mo fence="true" form="prefix" stretchy="false">{</mo>
+<msup><mi>T</mi><mrow>
+<mo form="prefix" stretchy="false" lspace="0em" rspace="0em" class="ss1">&compfn;</mo>
+<mi class="ss1">j</mi></mrow></msup>
+<mo fence="true" form="postfix" stretchy="false">}</mo></mrow>
+<mrow><mi class="ss1">j</mi><mo class="ss1">&gt;</mo>
+<mn class="ss1">0</mn></mrow></msub></mrow></math>
+is normal on
+<math display="inline"><mi>W</mi></math>.
+This contradicts the fact that
+<math display="inline"><msub><mi>J</mi><mi class="ss1">T</mi></msub></math>
+does not contain stable points because
+<math display="inline"><mrow><mi>&part;</mi><mi>A</mi><mo>&subset;</mo>
+<msub><mi>J</mi><mi class="ss1">P</mi></msub><mo>=</mo><msub><mi>J</mi>
+<msup><mi class="ss1">P</mi><mrow>
+<mo form="prefix" stretchy="false" lspace="0em" rspace="0em" class="ss1">&compfn;</mo>
+<mi class="ss2">k</mi></mrow></msup></msub><mo>=</mo><msub><mi>J</mi>
+<mi class="ss1">T</mi></msub></mrow></math>
+and
+<math display="inline"><mrow><mi>&part;</mi><mi>A</mi><mo>&cap;</mo>
+<mi>W</mi><mo>&ne;</mo><mi>&emptyset;</mi></mow></math>.
+<span class="Proof_Right">&#8718;</span></p>
+</div>
+<button onclick="moreORless('proof3A','proof3B','proof3C','en')"
+class="mORl" id="proof3C">Read more</button>
 
 <p>The point
 <math display="inline"><mi>&infin;</mi></math>
@@ -5819,9 +6131,27 @@ for all
 <button onclick="moreORless('proof14A','proof14B','proof14C','en')"
 class="mORl" id="proof14C">Read more</button>
 
-<p>There is a similar result to
-<script language="javascript">refResult("fr4B_13","en","82");</script>
-with a similar proof for polynomial functions.</p>
+<div class="Theo">
+<p>
+<script language="javascript">
+titleResult("fr4B_25","en");
+</script>
+Let
+<math display="inline"><mrow><mi>P</mi>
+<mo lspace="0.2222em" rspace="0.2222em">:</mo>
+<msub><mi>&complexes;</mi><mi class="ss1">&infin;</mi></msub><mo>&rarr;</mo>
+<msub><mi>&complexes;</mi><mi class="ss1">&infin;</mi></msub></mrow></math>
+be a polynomial function.  If the stable set
+<math display="inline"><msub><mi>S</mi><mi class="ss1">R</mi></msub></math>
+is connected in
+<math display="inline"><mrow><msub><mi>&complexes;</mi>
+<mi class="ss1">&infin;</mi></msub></mrow></math>
+and the Julia set
+<math display="inline"><msub><mi>J</mi><mi class="ss1">R</mi></msub></math>
+is connected and locally connected, then 
+<math display="inline"><msub><mi>J</mi><mi class="ss1">R</mi></msub></math>
+is called a <em>dendrite</em>.</p>
+</div>
 
 <div class="Theo">
 <p>
@@ -5837,8 +6167,9 @@ be a polynomial function.  If all the critical points of
 <math display="inline"><mi>P</mi></math>
 except for
 <math display="inline"><mi>&infin;</mi></math>
-are eventually periodic, and none of the finite periodic points
-is a critical point, then
+are eventually periodic, and none is a periodic point, then
+<math display="inline"><msub><mi>J</mi><mi class="ss1">P</mi></msub></math>
+is a dendrite.  In particular,
 <math display="inline"><mrow><msub><mi>&complexes;</mi>
 <mi class="ss1">&infin;</mi></msub><mo>=</mo><msub><mi>J</mi>
 <mi class="ss1">P</mi></msub><mo>&cup;</mo><msup><mi>W</mi>
@@ -5849,50 +6180,61 @@ is a critical point, then
 </p>
 </div>
 
-<p>When
+<p><em>Proof (sketch)</em>: Proceeding as we did for the proof of
+<script language="javascript">refResult("fr4B_13","en","82");</script>,
+we get that the only Sullivan domain is the super-attracting domain
 <math display="inline"><mrow><msup><mi>W</mi><mi class="ss1">i</mi></msup>
 <mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>&infin;</mi>
 <mo separator="true">,</mo><mi>P</mi>
 <mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></math>
-is a simply connected set, the Julia sets that satisfy the conclusion of the
-previous proposition have a special name.</p>
+which is connected.
+<span id="proof4A">&nbsp;...</span></p>
+<div id="proof4B" class="moreORless">
 
-<div class="Theo">
-<p>
-<script language="javascript">
-titleResult("fr4B_25","en");
-</script>
-Let
-<math display="inline"><mrow><mi>R</mi>
-<mo lspace="0.2222em" rspace="0.2222em">:</mo>
-<msub><mi>&complexes;</mi><mi class="ss1">&infin;</mi></msub><mo>&rarr;</mo>
-<msub><mi>&complexes;</mi><mi class="ss1">&infin;</mi></msub></mrow></math>
-be a rational function.  If the stable set
-<math display="inline"><msub><mi>S</mi><mi class="ss1">R</mi></msub></math>
-is composed of only one connected and simply connected component in
+<p>Thus
+<math display="inline"><mrow><msub><mi>S</mi><mi class="ss1">P</mi></msub>
+<mo>=</mo><msup><mi>W</mi><mi class="ss1">i</mi></msup><mrow>
+<mo fence="true" form="prefix" stretchy="false">(</mo><mi>∞</mi>
+<mo separator="true">,</mo><mi>P</mi>
+<mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></math>.
+Hence
+<math display="inline"><mrow><msub><mi>J</mi><mi class="ss1">P</mi></msub>
+<mo>≠</mo><msub><mi>&complexes;</mi><mi class="ss1">&infin;</mi>
+</msub></mrow></math>,
 <math display="inline"><mrow><msub><mi>&complexes;</mi>
-<mi class="ss1">&infin;</mi></msub></mrow></math>,
-and the Julia set
-<math display="inline"><msub><mi>J</mi><mi class="ss1">R</mi></msub></math>
-is locally connected, then 
-<math display="inline"><msub><mi>J</mi><mi class="ss1">R</mi></msub></math>
-is called a <em>dendrite</em>.</p>
+<mi class="ss1">&infin;</mi></msub><mo>=</mo><msub><mi>J</mi>
+<mi class="ss1">P</mi></msub><mo>&cup;</mo><msup><mi>W</mi>
+<mi class="ss1">i</mi></msup><mrow>
+<mo fence="true" form="prefix" stretchy="false">(</mo><mi>&infin;</mi>
+<mo separator="true">,</mo><mi>P</mi>
+<mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></math>
+and
+<math display="inline"><msub><mi>J</mi><mi class="ss1">P</mi></msub></math>
+cannot separate
+<math display="inline"><msub><mi>&complexes;</mi><mi class="ss1">&infin;</mi>
+</msub></math>.
+If also follows from
+<script language="javascript">refResult("fr4A_20","en","82");</script>
+in the document
+<script language="javascript">
+  buildLinK(fractal4A.url_en, fractal4A.text_en,
+  "MMathSStat", fractal4A.id+"82", fractal4A.target);
+</script>
+that
+<math display="inline"><msub><mi>J</mi><mi class="ss1">P</mi></msub></math>
+has an empty interior.  It follows from
+<script language="javascript">refResult("fr4B_36","en","2");</script>
+that
+<math display="inlie"><mi>P</mi></math>
+is a sub-hyperbolic polynomial function.  Thus, we may use
+<script language="javascript">refResult("fr4B_35","en","3");</script>
+to conclude that
+<math display="inline"><msub><mi>J</mi><mi class="ss1">P</mi></msub></math>
+is locally coonected.</p>
+<span class="Proof_Right">&#8718;</span></p>
 </div>
-
-<p>We recall that a set
-<math display="inline"><mrow><mi>A</mi><mo>&subset;</mo><msub><mi>C</mi>
-<mi class="ss1">&infin;</mi></msub></mrow></math>
-is <em>locally connected</em> if, for every
-<math display="inline"><mrow><mi>z</mi><mo>&in;</mo><mi>A</mi></mrow></math>,
-there exists an open neighbourhood
-<math display="inline"><mi>U</mi></math>
-of
-<math display="inline"><mi>z</mi></math>
-such that
-<math display="inline"><mrow><mi>U</mi><mo>&cap;</mo><mi>A</mi></mrow></math>
-is a connected set in the induced topology on
-<math display="inline"><mi>A</mi></math>.
-</p>
+<button onclick="moreORless('proof4A','proof4B','proof4C','en')"
+class="mORl" id="proof4C">Read more</button>
 
 <div class="Example">
 <p><em>Example</em>: The Julia set
@@ -5904,7 +6246,30 @@ of the polynomial function
 is represented in the figure below.  We have that
 <math display="inline"><msub><mi>J</mi><msub><mi class="ss1">P</mi>
 <mn class="ss2">i</mn></msub></msub></math>
-is a dendrite.</p>
+is a dendrite because
+<math display="inline"><mn>0</mn></math>
+is the only finite critical point of
+<math display="inline"><msub><mi>P</mi><mi class="ss1">i</mi></msub></math>
+and
+<math display="inline"><mrow><msubsup><mrow>
+<mo fence="true" form="prefix" symmetric="true" minsize="1.4em" maxsize="1.4em">{</mo>
+<msup><mi>P</mi><mrow>
+<mo form="prefix" stretchy="false" lspace="0em" rspace="0em" class="ss1">&compfn;</mo>
+<mi class="ss1">j</mi></mrow></msup><mrow>
+<mo fence="true" form="prefix" stretchy="false">(</mo><mn>0</mn>
+<mo fence="true" form="postfix" stretchy="false">)</mo></mrow>
+<mo fence="true" form="postfix" symmetric="true" minsize="1.4em" maxsize="1.4em">}</mo>
+</mrow><mrow><mi class="ss1">j</mi><mo class="ss1">=</mo><mn class="ss1">0</mn>
+</mrow><mi class="ss1">&infin;</mi></msubsup><mo>=</mo><mrow>
+<mo fence="true" form="prefix" stretchy="false">{</mo><mn>0</mn>
+<mo separator="true">,</mo><mi>i</mi><mo separator="true">,</mo><mi>i</mi>
+<mo>-</mo><mn>1</mn><mo separator="true">,</mo>
+<mo form="prefix" stretchy="false">-</mo><mi>i</mi>
+<mo separator="true">,</mo><mi>i</mi><mo>-</mo><mn>1</mn>
+<mo separator="true">,</mo><mo form="prefix" stretchy="false">-</mo><mi>i</mi>
+<mo separator="true">,</mo><mi>…</mi>
+<mo fence="true" form="postfix" stretchy="false">}</mo></mrow></mrow></math>
+is an eventually periodic orbit.</p>
 
 <div class="center">
 <img src="julia5.png" style="width: 400px"
@@ -5922,7 +6287,7 @@ Let
 <mo lspace="0.2222em" rspace="0.2222em">:</mo>
 <msub><mi>&complexes;</mi><mi class="ss1">&infin;</mi></msub><mo>&rarr;</mo>
 <msub><mi>&complexes;</mi><mi class="ss1">&infin;</mi></msub></mrow></math>
-be a polynomial function of degree
+be a monic polynomial function of degree
 <math display="inline"><mi>d</mi></math>.
 The following statements are equivalent.</p>
 <ol class="dec">
@@ -6027,14 +6392,14 @@ we get from (2) that
 is connected.</li>
 <li> <em>(3) &rArr; (4)</em>: The proof is by contradiction.  Let
 <math display="inline"><mrow><msub><mover><mi>&Cscr;</mi>
-<mo stretchy="false" class="ss4" style="math-depth:0;">&tilde;</mo></mover>
+<mo stretchy="false" style="math-depth:0;">&circ;</mo></mover>
 <mi class="ss1">P</mi></msub><mo>=</mo><msub><mi>&Cscr;</mi>
 <mi class="ss1">P</mi></msub><mo>&setminus;</mo><mrow>
 <mo fence="true" form="prefix" stretchy="false">{</mo><mi>&infin;</mi>
 <mo fence="true" form="postfix" stretchy="false">}</mo></mrow></mrow></math>
 and suppose that
 <math display="inline"><mrow><msub><mover><mi>&Cscr;</mi>
-<mo stretchy="false" class="ss4" style="math-depth:0;">&tilde;</mo></mover>
+<mo stretchy="false" style="math-depth:0;">&circ;</mo></mover>
 <mi class="ss1">P</mi></msub><mo>&cap;</mo><msup><mi>W</mi>
 <mi class="ss1">i</mi></msup><mrow>
 <mo fence="true" form="prefix" stretchy="false">(</mo><mi>&infin;</mi>
@@ -6100,8 +6465,8 @@ on
 <mn class="ss1">0</mn></msub>
 <mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></math>.
 If
-<math display="inline"><mrow><msub><mover accent="true"><mi>C</mi>
-<mo stretchy="false" class="ss4" style="math-depth:0;">&tilde;</mo>
+<math display="inline"><mrow><msub><mover accent="true"><mi>&Cscr;</mi>
+<mo stretchy="false" style="math-depth:0;">&circ;</mo>
 </mover><mi class="ss1">P</mi></msub><mo>&cap;</mo><msub><mi>A</mi><mrow>
 <mo form="prefix" stretchy="false" lspace="0em" rspace="0em" class="ss1">-</mo>
 <mn class="ss1">1</mn></mrow></msub><mo>=</mo><mi>&emptyset;</mi></mrow></math>,
@@ -6278,8 +6643,8 @@ with
 <mn class="ss1">1</mn></mrow></msub>
 <mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></math>.
 If
-<math display="inline"><mrow><msub><mover accent="true"><mi>C</mi>
-<mo stretchy="false" class="ss4" style="math-depth:0;">&tilde;</mo>
+<math display="inline"><mrow><msub><mover accent="true"><mi>&Cscr;</mi>
+<mo stretchy="false" style="math-depth:0;">&circ;</mo>
 </mover><mi class="ss1">P</mi></msub><mo>&cap;</mo><msub><mi>A</mi><mrow>
 <mo form="prefix" stretchy="false" lspace="0em" rspace="0em" class="ss1">-</mo>
 <mn class="ss1">2</mn></mrow></msub><mo>=</mo><mi>&emptyset;</mi></mrow></math>,
@@ -6333,7 +6698,7 @@ on
 </math>
 cannot be repeated indefinitely because we have assumed that
 <math display="inline"><mrow><msub><mover accent="true"><mi>&Cscr;</mi>
-<mo stretchy="false" class="ss4" style="math-depth:0;">&tilde;</mo></mover>
+<mo stretchy="false" style="math-depth:0;">&circ;</mo></mover>
 <mi class="ss1">P</mi></msub><mo>&cap;</mo><msup><mi>W</mi>
 <mi class="ss1">i</mi></msup><mrow>
 <mo fence="true" form="prefix" stretchy="false">(</mo><mi>&infin;</mi>
@@ -6343,8 +6708,8 @@ cannot be repeated indefinitely because we have assumed that
 Therefore, there exists an integer
 <math display="inline"><mrow><mi>n</mi><mo>&gt;</mo><mn>0</mn></mrow></math>
 such that
-<math display="inline"><mrow><msub><mover accent="true"><mi>C</mi>
-<mo stretchy="false" class="ss4" style="math-depth:0;">&tilde;</mo>
+<math display="inline"><mrow><msub><mover accent="true"><mi>&Cscr;</mi>
+<mo stretchy="false" style="math-depth:0;">&circ;</mo>
 </mover><mi class="ss1">P</mi></msub><mo>&cap;</mo><msub><mi>A</mi><mrow>
 <mo form="prefix" stretchy="false" lspace="0em" rspace="0em" class="ss1">-</mo>
 <mi class="ss1">n</mi></mrow></msub><mo>&ne;</mo>
@@ -6440,7 +6805,7 @@ needed to satisfy (1), we proceed exactly as we have done in
 </math>.
 Since we now assume that
 <math display="inline"><mrow><msub><mover accent="true"><mi>&Cscr;</mi>
-<mo stretchy="false" class="ss4" style="math-depth:0;">&tilde;</mo></mover>
+<mo stretchy="false" style="math-depth:0;">&circ;</mo></mover>
 <mi class="ss1">P</mi></msub><mo>&cap;</mo><msup><mi>W</mi>
 <mi class="ss1">i</mi></msup><mrow>
 <mo fence="true" form="prefix" stretchy="false">(</mo><mi>&infin;</mi>
@@ -6599,7 +6964,7 @@ It is in fact the most important case for our study of the
 <script language="javascript">refResult("fr4B_26","en","83");</script>.
 Let
 <math display="inline"><mrow><msub><mover accent="true"><mi>&Cscr;</mi>
-<mo stretchy="false" class="ss4" style="math-depth:0;">&tilde;</mo></mover>
+<mo stretchy="false" style="math-depth:0;">&circ;</mo></mover>
 <mi class="ss1">P</mi></msub><mo>=</mo><msub><mi>&Cscr;</mi>
 <mi class="ss1">P</mi></msub><mo>&setminus;</mo><mrow>
 <mo fence="true" form="prefix" stretchy="false">{</mo><mi>&infin;</mi>
@@ -7313,8 +7678,21 @@ is totally disconnected otherwise.</p>
 
 <p>To conclude this section, we state a result of Douady and Hubbard
 concerning the maximal number of super-attracting, attracting and
-neutral periodic orbits of a polynomial functions.  We have seen
-earlier that if
+neutral periodic orbits of a polynomial functions.  We have from
+<script language="javascript">refResult("fr4A_36","en","1");</script>
+in the document
+<script language="javascript">
+buildLinK(fractal4A.url_en, fractal4A.text_en, "MMathSStat",
+fractal4A.id+"01", fractal4A.target);
+</script>
+that the maximal number of attracting and super-attracting periodic
+orbits of a polynomial function of degree
+<math display="inline"><mi>d</mi></math>
+is at most
+<math display="inline"><mrow><mi>d</mi><mo>-</mo><mn>1</mn></mrow></math>.
+We have also seen in the proof of
+<script language="javascript">refResult("fr4B_5","en","2");</script>
+that if
 <math display="inline"><msub><mi>k</mi><mn class="ss1">1</mn></msub></math>
 is the number of super-attracting or attracting periodic orbits, and
 <math display="inline"><msub><mi>k</mi><mn class="ss1">2</mn></msub></math>
@@ -7339,7 +7717,7 @@ concept of <em>polynomial-like</em> functions.</p>
 titleResult("fr4B_29","en");
 </script>
 The total number of
-super-attracting, attracting or neutral periodic orbits of a
+super-attracting, attracting and neutral periodic orbits of a
 polynomial function
 <math display="inline"><mrow><mi>P</mi>
 <mo lspace="0.2222em" rspace="0.2222em">:</mo>
@@ -7354,467 +7732,6 @@ is at most
 <p>There are many more results about Julia sets and also many
 fascinating mathematical questions about them that are still
 unanswered.</p>
-
-<hr class="MMathSStat">
-
-<h3 id="JuliaFig">Graphical Representation of Julia Sets</h3>
-
-<p>The best method to draw the Julia set of a rational function
-<math display="inline"><mrow><mi>R</mi>
-<mo lspace="0.2222em" rspace="0.2222em">:</mo>
-<msub><mi>&complexes;</mi><mi class="ss1">&infin;</mi></msub><mo>&rarr;</mo>
-<msub><mi>&complexes;</mi><mi class="ss1">&infin;</mi></msub></mrow></math>
-is based on
-<script language="javascript">refResult("fr4A_16","en","49");</script>.
-In particular, if we can find a point
-<math display="inline"><mrow><mi>w</mi><mo>&in;</mo><msub>
-<mi>J</mi><mi class="ss1">P</mi></msub></mrow></math>,
-then
-<math display="inline"><msub><mi>J</mi><mi class="ss1">R</mi></msub></math>
-is the closure of
-<math display="inline"><mrow><mrow><munder><mo movablelimits="false">&cup;</mo>
-<mrow><mi class="ss1">n</mi><mo class="ss1">&gt;</mo><mn class="ss1">0</mn>
-</mrow></munder></mrow><msup><mi>R</mi><mrow>
-<mo form="prefix" stretchy="false" lspace="0em" rspace="0em" class="ss1">&compfn;</mo>
-<mrow><mo fence="true" form="prefix" stretchy="false" class="ss1">(</mo>
-<mo form="prefix" stretchy="false" class="ss1">-</mo><mi class="ss1">n</mi>
-<mo fence="true" form="postfix" stretchy="false" class="ss1">)</mo></mrow>
-</mrow></msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo>
-<mrow><mo fence="true" form="prefix" stretchy="false">{</mo><mi>w</mi>
-<mo fence="true" form="postfix" stretchy="false">}</mo></mrow>
-<mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></math>.
-However, computation time and memory space of the computer may limit
-the use of this method.  Also, the resolution of the computer screen
-may affect the display of the figure.  An implementation of this
-method is presented in the section <script language="javascript">
-buildLinK(matlabProgr.url_en+"#Sect28", "Julia Sets","MMathSStat",
-matlabProgr.id, matlabProgr.target);
-</script> of the document <script language="javascript">
-  buildLinK(matlabProgr.url_en, matlabProgr.text_en+" in Matlab",
-  "MMathSStat", matlabProgr.id, matlabProgr.target);
-</script>. Thus, this method is reserved for situations where we have access
-to a good computer with a high resolution computer screen.  For an
-application, as the one below, that is written in JavaScript and is
-used for a website, it is preferable to use the less demanding method
-describe below.</p>
-
-<p>In the reminder of this section, we consider the polynomial function 
-<math display="inline"><msub><mi>P</mi><mi class="ss1">c</mi></msub></math>
-defined by
-<math display="inline"><mrow><msub><mi>P</mi><mi class="ss1">c</mi></msub>
-<mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>z</mi>
-<mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo>
-<msup><mi>z</mi><mn class="ss1">2</mn></msup><mo>+</mo><mi>c</mi>
-</mrow></math>
-for
-<math display="inline"><mrow><mi>c</mi><mo>&in;</mo><mi>&complexes;</mi>
-</mrow></math>
-fixed but arbitrary.</p>
-
-<div class="Note">
-<p><em>Remark</em>: Recall that we have seen in
-<script language="javascript">refResult("fr4A_37","en","1");</script>
-that every polynomial function of degree two is conformally
-conjugate to a polynomial function
-<math display="inline"><msub><mi>P</mi><mi class="ss1">c</mi></msub></math>
-for some
-<math display="inline"><mi>c</mi></math>.
-Hence, there is not loss of generality in considering only the
-polynomial functions
-<math display="inline"><msub><mi>P</mi><mi class="ss1">c</mi></msub></math>.
-</p>
-</div>
-
-<p>To draw the Julia set
-<math display="inline"><msub><mi>J</mi><msub><mi class="ss1">P</mi>
-<mi class="ss2">c</mi></msub></msub></math>
-of
-<math display="inline"><msub><mi>P</mi><mi class="ss1">c</mi></msub></math>,
-we use the fact that
-<math display="inline"><mrow><msub><mi>J</mi><msub><mi class="ss1">P</mi>
-<mi class="ss2">c</mi></msub></msub><mo>=</mo><mi>&part;</mi><msup>
-<mi>W</mi><mi class="ss1">s</mi></msup><mrow>
-<mo fence="true" form="prefix" stretchy="false">(</mo><mi>&infin;</mi>
-<mo separator="true">,</mo><msub><mi>P</mi><mi class="ss1">c</mi></msub>
-<mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo>
-<mi>&part;</mi><msup><mi>W</mi><mi class="ss1">i</mi></msup><mrow>
-<mo fence="true" form="prefix" stretchy="false">(</mo><mi>&infin;</mi>
-<mo separator="true">,</mo><msub><mi>P</mi><mi class="ss1">c</mi></msub>
-<mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></math>,
-the boundary of the basin of attraction of the fixed point
-<math display="inline"><mi>&infin;</mi></math>.
-of
-<math display="inline"><msub><mi>P</mi><mi class="ss1">c</mi></msub></math>.
-In fact the graphical application below draws the <em>filled Julia set</em> of
-<math display="inline"><msub><mi>P</mi><mi class="ss1">c</mi></msub></math>;
-namely, the set
-<math display="inline"><mrow><msub><mi>K</mi><msub><mi class="ss1">P</mi>
-<mi class="ss2">c</mi></msub></msub><mo>=</mo><mi>&complexes;</mi>
-<mo>&setminus;</mo><msup><mi>W</mi><mi class="ss1">s</mi></msup><mrow>
-<mo fence="true" form="prefix" stretchy="false">(</mo><mi>&infin;</mi>
-<mo separator="true">,</mo><msub><mi>P</mi><mi class="ss1">c</mi></msub>
-<mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></math>.
-Thus, the boundary
-<math display="inline"><mrow><mi>&part;</mi>
-<msub><mi>K</mi><msub><mi class="ss1">P</mi>
-<mi class="ss2">c</mi></msub></msub></mrow></math>
-of
-<math display="inline"><msub><mi>K</mi><msub><mi class="ss1">P</mi>
-<mi class="ss2">c</mi></msub></msub></math>
-is the Julia set
-<math display="inline"><mrow><msub><mi>J</mi><msub><mi class="ss1">P</mi>
-<mi class="ss2">c</mi></msub></msub></mrow></math>
-of
-<math display="inline"><msub><mi>P</mi><mi class="ss1">c</mi></msub></math>.
-</p>
-
-<p>It follows from
-<script language="javascript">refResult("fr4B_21","en","90");</script>
-that the filled Julia set
-<math display="inline"><msub><mi>K</mi><msub><mi class="ss1">P</mi>
-<mi class="ss2">c</mi></msub></msub></math>
-is completely invariant.</p>
-
-<div class="Theo">
-<p>
-<script language="javascript">
-titleResult("fr4B_30","en");
-</script>
-If
-<math display="inline"><mrow><mi>|</mi><mi>z</mi><mi>|</mi><mo>&gt;</mo>
-<mi>C</mi><mo>=</mo><mi>max</mi><mrow>
-<mo fence="true" form="prefix" stretchy="false">{</mo>
-<mi>|</mi><mi>c</mi><mi>|</mi><mo separator="true">,</mo><mn>2</mn>
-<mo fence="true" form="postfix" stretchy="false">}</mo></mrow></mrow></math>,
-then
-<math display="inline"><mrow><mi>|</mi><msubsup><mi>P</mi>
-<mi class="ss1">c</mi><mrow>
-<mo form="prefix" stretchy="false" lspace="0em" rspace="0em" class="ss1">&compfn;</mo>
-<mi class="ss1">j</mi></mrow></msubsup><mrow>
-<mo fence="true" form="prefix" stretchy="false">(</mo><mi>z</mi>
-<mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mi>|</mi>
-<mo>&rarr;</mo><mi>&infin;</mi></mrow></math>
-as
-<math display="inline"><mrow><mi>j</mi><mo>&rarr;</mo><mi>&infin;</mi>
-</mrow></math>.
-</p>
-</div>
-
-<p><em>Proof</em>  Given
-<math display="inline"><mrow><mi>|</mi><mi>z</mi><mi>|</mi><mo>&gt;</mo>
-<mi>C</mi></mrow>.</math>,
-we prove by induction that</p>
-
-<div class="EQ_center">
-<math display="block" style="display:block math;"><mrow><mi>|</mi><msubsup>
-<mi>P</mi><mi class="ss1">c</mi><mrow>
-<mo form="prefix" stretchy="false" lspace="0em" rspace="0em" class="ss1">&compfn;</mo>
-<mi class="ss1">j</mi></mrow></msubsup><mrow>
-<mo fence="true" form="prefix" stretchy="false">(</mo><mi>z</mi>
-<mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mi>|</mi>
-<mo>&ge;</mo><mi>|</mi><mi>z</mi><mi>|</mi><msup><mrow>
-<mo fence="true" form="prefix" stretchy="false">(</mo><mn>1</mn>
-<mo>+</mo><mi>&delta;</mi><mo fence="true" form="postfix" stretchy="false">)</mo>
-</mrow><mi class="ss1">j</mi></msup><mo>&gt;</mo><mi>C</mi></mrow></math>
-</div>
-
-<p>for all
-<math display="inline"><mrow><mi>j</mi><mo>&gt;</mo><mn>0</mn></mrow>.</math>
-and some
-<math display="inline"><mrow><mi>&delta;</mi><mo>&gt;</mo>
-<mn>0</mn></mrow></math>.
-<span id="proof15A">&nbsp;...</span></p>
-<div id="proof15B" class="moreORless">
-
-<p>We get from
-<math display="inline"><mrow><mi>|</mi><msup><mi>w</mi><mn class="ss1">2</mn>
-</msup><mi>|</mi><mo>=</mo><mi>|</mi><msup><mi>w</mi><mn class="ss1">2</mn>
-</msup><mo>+</mo><mi>c</mi><mo>-</mo><mi>c</mi><mi>|</mi><mo>&le;</mo>
-<mi>|</mi><msup><mi>w</mi><mn class="ss1">2</mn></msup><mo>+</mo><mi>c</mi>
-<mi>|</mi><mo>+</mo><mi>|</mi><mi>c</mi><mi>|</mi></mrow></math>
-that
-<math display="inline"><mrow><mi>|</mi><msup><mi>w</mi><mn class="ss1">2</mn>
-</msup><mi>|</mi><mo>-</mo><mi>|</mi><mi>c</mi><mi>|</mi><mo>&le;</mo>
-<mi>|</mi><msup><mi>w</mi><mn class="ss1">2</mn></msup><mo>+</mo><mi>c</mi>
-<mi>|</mi><mo>=</mo><mi>|</mi><msub><mi>P</mi><mi class="ss1">c</mi></msub>
-<mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>w</mi>
-<mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mi>|</mi>
-</mrow></math>
-for all
-<math display="inline"><mrow><mi>w</mi><mo>&in;</mo>
-<mi>&complexes;</mi></mrow></math>.
-Since
-<math display="inline"><mrow><mi>|</mi><mi>z</mi><mi>|</mi><mo>&gt;</mo>
-<mi>C</mi></mrow></math>,
-we have that
-<math display="inline"><mrow><mi>|</mi><mi>z</mi><mi>|</mi><mo>=</mo>
-<mn>2</mn><mo>+</mo><mi>&delta;</mi></mrow></math>
-for some
-<math display="inline"><mrow><mi>&delta;</mi><mo>&gt;</mo>
-<mn>0</mn></mrow></math>.
-Hence,</p>
-
-<div class="EQ_center">
-<math display="block" style="display:block math;"><mrow><mi>|</mi><msub>
-<mi>P</mi><mi class="ss1">c</mi></msub><mrow>
-<mo fence="true" form="prefix" stretchy="false">(</mo><mi>z</mi>
-<mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mi>|</mi>
-<mo>&ge;</mo><mi>|</mi><msup><mi>z</mi><mn class="ss1">2</mn></msup>
-<mi>|</mi><mo>-</mo><mi>|</mi><mi>c</mi><mi>|</mi><mo>=</mo><msup><mrow>
-<mi>|</mi><mi>z</mi><mi>|</mi></mrow><mn class="ss1">2</mn></msup><mo>-</mo>
-<mi>|</mi><mi>c</mi><mi>|</mi><mo>&ge;</mo><msup><mrow><mi>|</mi><mi>z</mi>
-<mi>|</mi></mrow><mn class="ss1">2</mn></msup><mo>-</mo><mi>|</mi><mi>z</mi>
-<mi>|</mi></mrow></math>
-
-<math display="block" style="display:block math;"><mrow>
-<mo>=</mo><mi>|</mi><mi>z</mi><mi>|</mi><mrow>
-<mo fence="true" form="prefix" stretchy="false">(</mo><mi>|</mi><mi>z</mi>
-<mi>|</mi><mo>-</mo><mn>1</mn>
-<mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo>
-<mi>|</mi><mi>z</mi><mi>|</mi><mrow>
-<mo fence="true" form="prefix" stretchy="false">(</mo><mn>1</mn><mo>+</mo>
-<mi>&delta;</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow>
-<mo>&gt;</mo><mi>|</mi><mi>z</mi><mi>|</mi><mo>&gt;</mo><mi>C</mi>
-<mspace width="1ex"></mspace><mtext>.</mtext></mrow></math>
-</div>
-
-<p>This proves our initial claim for
-<math display="inline"><mrow><mi>j</mi><mo>=</mo><mn>1</mn></mrow></math>.
-We assume that our claim is true for an arbitrary
-<math display="inline"><mrow><mi>j</mi><mo>&ge;</mo><mn>1</mn></mrow></math>.
-Since
-<math display="inline"><mrow><mi>|</mi><msubsup>
-<mi>P</mi><mi class="ss1">c</mi><mrow>
-<mo form="prefix" stretchy="false" lspace="0em" rspace="0em" class="ss1">&compfn;</mo>
-<mi class="ss1">j</mi></mrow></msubsup><mrow>
-<mo fence="true" form="prefix" stretchy="false">(</mo><mi>z</mi>
-<mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mi>|</mi>
-<mo>&gt;</mo><mi>C</mi></mrow></math>
-by assumption, we get from the claim with
-<math display="inline"><mrow><mi>j</mi><mo>=</mo><mn>1</mn></mrow></math>
-that</p>
-
-<div class="EQ_center">
-<math display="block" style="display:block math;"><mrow><mi>|</mi><msubsup>
-<mi>P</mi><mi class="ss1">c</mi><mrow>
-<mo form="prefix" stretchy="false" lspace="0em" rspace="0em" class="ss1">&compfn;</mo>
-<mo fence="true" form="prefix" stretchy="false" class="ss1">(</mo>
-<mi class="ss1">j</mi><mo class="ss1">+</mo><mn class="ss1">1</mn>
-<mo fence="true" form="postfix" stretchy="false" class="ss1">)</mo>
-</mrow></msubsup><mrow>
-<mo fence="true" form="prefix" stretchy="false">(</mo><mi>z</mi>
-<mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mi>|</mi>
-<mo>=</mo><mi>|</mi><msub><mi>P</mi><mi class="ss1">c</mi></msub><mrow>
-<mo fence="true" form="prefix" stretchy="false">(</mo><msubsup>
-<mi>P</mi><mi class="ss1">c</mi><mrow>
-<mo form="prefix" stretchy="false" lspace="0em" rspace="0em" class="ss1">&compfn;</mo>
-<mi class="ss1">j</mi></mrow></msubsup><mrow>
-<mo fence="true" form="prefix" stretchy="false">(</mo><mi>z</mi>
-<mo fence="true" form="postfix" stretchy="false">)</mo></mrow>
-<mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mi>|</mi>
-<mo>&ge;</mo><mi>|</mi><msubsup><mi>P</mi><mi class="ss1">c</mi><mrow>
-<mo form="prefix" stretchy="false" lspace="0em" rspace="0em" class="ss1">&compfn;</mo>
-<mi class="ss1">j</mi></mrow></msubsup><mrow>
-<mo fence="true" form="prefix" stretchy="false">(</mo><mi>z</mi>
-<mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mi>|</mi>
-<mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>1</mn>
-<mo>+</mo><mi>&delta;</mi>
-<mo fence="true" form="postfix" stretchy="false">)</mo></mrow>
-<mspace width="1ex"></mspace><mtext>.</mtext></mrow></math>
-</div>
-
-<p>It now follows from our assumption that the claim is true for
-<math display="inline"><mi>j</mi></math>
-that</p>
-
-<div class="EQ_center">
-<math display="block" style="display:block math;"><mrow><mi>|</mi><msubsup>
-<mi>P</mi><mi class="ss1">c</mi><mrow>
-<mo form="prefix" stretchy="false" lspace="0em" rspace="0em" class="ss1">&compfn;</mo>
-<mo fence="true" form="prefix" stretchy="false" class="ss1">(</mo>
-<mi class="ss1">j</mi><mo class="ss1">+</mo><mn class="ss1">1</mn>
-<mo fence="true" form="postfix" stretchy="false" class="ss1">)</mo>
-</mrow></msubsup><mrow>
-<mo fence="true" form="prefix" stretchy="false">(</mo><mi>z</mi>
-<mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mi>|</mi>
-<mo>&ge;</mo><mi>|</mi><mi>z</mi><mi>|</mi><msup>
-<mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>1</mn>
-<mo>+</mo><mi>&delta;</mi>
-<mo fence="true" form="postfix" stretchy="false">)</mo></mrow>
-<mrow><mi class="ss1">j</mi><mo class="ss1">+</mo>
-<mn class="ss1">1</mn></mrow></msup><mo>&gt;</mo><mi>|</mi>
-<mi>z</mi><mi>|</mi><mo>&gt;</mo><mi>C</mi>
-<mspace width="1ex"></mspace><mtext>.</mtext></mrow></math>
-</div>
-
-<p>This concludes the proof by induction of our initial claim.
-Hence, we have that</p>
-
-<div class="EQ_center">
-<math display="block" style="display:block math;"><mrow><mi>|</mi><msubsup>
-<mi>P</mi><mi class="ss1">c</mi><mrow>
-<mo form="prefix" stretchy="false" lspace="0em" rspace="0em" class="ss1">&compfn;</mo>
-<mi class="ss1">j</mi></mrow></msubsup><mrow>
-<mo fence="true" form="prefix" stretchy="false">(</mo><mi>z</mi>
-<mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mi>|</mi>
-<mo>&ge;</mo><mi>|</mi><mi>z</mi><mi>|</mi><msup><mrow>
-<mo fence="true" form="prefix" stretchy="false">(</mo><mn>1</mn>
-<mo>+</mo><mi>&delta;</mi>
-<mo fence="true" form="postfix" stretchy="false">)</mo>
-</mrow><mi class="ss1">j</mi></msup><mo>&rarr;</mo>
-<mi>&infin;</mi></mrow></math>
-</div>
-
-<p>as
-<math display="inline"><mrow><mi>j</mi><mo>&rarr;</mo><mi>&infin;</mi>
-</mrow></math>.
-<span class="Proof_Right">&#8718;</span></p>
-</div>
-<button onclick="moreORless('proof15A','proof15B','proof15C','en')"
-class="mORl" id="proof15C">Read more</button>
-
-<p>We therefore have that
-<math display="inline"><mrow><msup><mi>W</mi><mi class="ss1">s</mi></msup>
-<mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>&infin;</mi>
-<mo separator="true">,</mo><msub><mi>P</mi><mi class="ss1">c</mi></msub>
-<mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo>
-<mrow><mo fence="true" form="prefix" stretchy="false">{</mo><mi>z</mi>
-<mo>&in;</mo><mi>&complexes;</mi><mo lspace="0.2222em" rspace="0.2222em">:</mo>
-<mi>|</mi><msubsup><mi>P</mi><mi class="ss1">c</mi><mrow>
-<mo form="prefix" stretchy="false" lspace="0em" rspace="0em" class="ss1">&compfn;</mo>
-<mi class="ss1">j</mi></mrow></msubsup><mrow>
-<mo fence="true" form="prefix" stretchy="false">(</mo><mi>z</mi>
-<mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mi>|</mi>
-<mo>&gt;</mo><mi>C</mi><mspace width="1ex"></mspace><mtext>for some</mtext>
-<mspace width="1ex"></mspace>
-<mi>j</mi><mo fence="true" form="postfix" stretchy="false">}</mo>
-</mrow></mrow></math>.
-</p>
-
-<p>For the purpose of drawing filled Julia sets, we select a large
-number
-<math display="inline"><mi>N</mi></math>,
-say
-<math display="inline"><mrow><mi>N</mi><mo>=</mo><mn>50</mn></mrow></math>,
-and declare that
-<math display="inline"><mrow><mi>z</mi><mo>&in;</mo><msub><mi>K</mi><msub>
-<mi class="ss1">P</mi><mi class="ss2">c</mi></msub></msub></mrow></math>
-if
-<math display="inline"><mrow><mi>|</mi><msubsup><mi>P</mi>
-<mi class="ss1">c</mi><mrow>
-<mo form="prefix" stretchy="false" lspace="0em" rspace="0em" class="ss1">&compfn;</mo>
-<mi class="ss1">n</mi></mrow></msubsup><mrow>
-<mo fence="true" form="prefix" stretchy="false">(</mo><mi>z</mi>
-<mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mi>|</mi>
-<mo>&lt;</mo><mi>C</mi></mrow></math>
-for all
-<math display="inline"><mrow><mi>n</mi><mo>&le;</mo><mi>N</mi></mrow></math>.
-Obviously, we do not get exactly
-<math display="inline"><msub><mi>K</mi><msub>
-<mi class="ss1">P</mi><mi class="ss2">c</mi></msub></msub></math>
-but, if
-<math display="inline"><mi>N</mi></math>
-is large enough, it is a sufficiently accurate approximation of
-<math display="inline"><msub><mi>K</mi><msub>
-<mi class="ss1">P</mi><mi class="ss2">c</mi></msub></msub></math>
-for the computer screens whose resolution are limited by the number of
-pixels.  When drawing Julia sets, we have to take into account that
-the computational time is increased when
-<math display="inline"><mi>N</mi></math>
-is increased.</p>
-
-<p>When
-<math display="inline"><msub><mi>J</mi><msub>
-<mi class="ss1">P</mi><mi class="ss2">c</mi></msub></msub></math>
-is a dendrite,  then
-<math display="inline"><mrow><msub><mi>K</mi><msub>
-<mi class="ss1">P</mi><mi class="ss2">c</mi></msub></msub><mo>=</mo>
-<msub><mi>J</mi><msub><mi class="ss1">P</mi><mi class="ss2">c</mi>
-</msub></msub><mrow></math>
-has an empty interior.  Therefore, in this situation, the figure may
-be almost empty if most of the pixels on the computer screen are not
-associated to points in
-<math display="inline"><msub><mi>K</mi><msub>
-<mi class="ss1">P</mi><mi class="ss2">c</mi></msub></msub></math>.
-Other numerical methods to draw Julia sets, including the dendrites,
-are described in the section
-<script language="javascript">
-buildLinK(matlabProgr.url_en+"#Sect28", "Julia Sets","MMathSStat",
-matlabProgr.id, matlabProgr.target);
-</script> of the document
-<script language="javascript">
-  buildLinK(matlabProgr.url_en, matlabProgr.text_en+" in Matlab",
-  "MMathSStat", matlabProgr.id, matlabProgr.target);
-</script>.</p>
-
-<p>We can use the graphical application below to draw some full Julia sets.
-Given a complex number
-<math display="inline"><mi>c</mi></math>,
-the points
-<math display="inline"><mi>z</mi></math>
-of the complex plane that are drawn in black are the points that belong to
-the set
-<math display="inline"><msub><mi>K</mi><msub>
-<mi class="ss1">P</mi><mi class="ss2">c</mi></msub></msub></math>.
-The boundary of the area in black is therefore the <em>Julia set</em> of
-<math display="inline"><msub><mi>P</mi><mi class="ss1">c</mi></msub></math>.
-</p>
-
-<div class="center">
-<canvas id="julia" width="400" height="400"> </canvas>
-</div>
-
-<input type="hidden" value="0.27" id="default_c_real">
-<input type="hidden" value="-0.48" id="default_c_img">
-
-<table class="noB">
-<tr><td style="width: 50%;">
-<ul>
-<li>
-<math display="inline"><mrow><mtext>Real</mtext><mrow>
-<mo fence="true" form="prefix" stretchy="false">(</mo><mi>c</mi>
-<mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo>
-</mrow></math>
-<input type="text" value="0.27" id="c_real"></li>
-<li>
-<math display="inline"><mrow><mtext>Im</mtext><mrow>
-<mo fence="true" form="prefix" stretchy="false">(</mo><mi>c</mi>
-<mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo>
-</mrow></math>
-<input type="text" value="-0.48" id="c_img"></li>
-<li> Number of iterations: <input type="text" value="100" id="julia_nbr"></li>
-<li> <input type="button" value="Start" onclick="julia()">
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <input type="button" value="Clear"
-	 onclick="clearCanvasText
-	  ('julia','c_real','c_img','default_c_real','default_c_img')"> </li>
-</ul>
-</td>
-<td style="width: 50%;">
-<p>To <em>zoom in</em> on a region of the Julia set, it suffices to
-click with the left button of the mouse on the region of interest in
-the figure above.  The number of iterations should be increased when
-zooming in to get a more accurate image.</p> 
-<p><em>Warning</em>: Increasing the number of iterations may not
-produce a more accurate image because of round-off error.  In fact, the
-opposite may happen.</p> 
-<p>To see the <q lang="en">shadow</q> of a dendrite, the number of
-iteration must be small.</p>
-<p>Only decimal numbers can be used as values for
-<math display="inline"><mrow><mtext>Real</mtext><mrow>
-<mo fence="true" form="prefix" stretchy="false">(</mo><mi>c</mi>
-<mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></math>
-and
-<math display="inline"><mrow><mtext>Im</mtext><mrow>
-<mo fence="true" form="prefix" stretchy="false">(</mo><mi>c</mi>
-<mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></math>.
-An expression like
-<math display="inline"><mrow><mn>1</mn><mi>/</mi><mn>2</mn></mrow></math>
-is not accepted because the content of these fields is not evaluated
-mathematically.</p>
-</td>
-</tr>
-</table>
 
 <hr class="MMathSStat">
 
@@ -7839,6 +7756,10 @@ Ssystems</em>, The Benjamin/Cummings Publishing Co., Inc. (1986).</li>
 <li id="AD">A. Douady, <em>Systèmes dynamiques holomorphes</em>,
 Séminaire Bourbaki, 35<sup>e</sup> année, <em>599</em>, Astérisque
 105-106 (1982), 39-63.</li>
+<li id="DH1">A. Douady and J. Hubbard (avec la collaboration de
+P. Lavours, T. Lei et P. Sentena), <em>Étude dynamique des polynômes
+complexes</em>, Soc. Math. France (2007). (The initial version was
+published in Publ. Math. Orsay in 1984, 1985.)</li>
 <li id="PF">P. Fatou, <em>Sur les équations fonctionnelles
 (3<sup>e</sup> mémoire)</em>, Null. Sci. Math., <em>48</em>, (1920),
 208-314.</li>
@@ -7871,7 +7792,7 @@ for a more exhaustive list of references.</p>
 <tr> <td rowspan="1" colspan="1" class="left">
 <a href="fractal4A_en.html"> Previous document </a> </td>
 <td rowspan="1" colspan="1" class="right">
-<a href="fractal5_en.html"> Next document </a> </td>
+<a href="fractal4C_en.html"> Next document </a> </td>
 </tr>
 </table>
 
@@ -7880,7 +7801,7 @@ for a more exhaustive list of references.</p>
 </div>  <!-- The content ends here -->
 
 <script language="javascript">
-bottom_function(fractal4B,"en");
+bottom_function(fractal4C,"en");
 </script>
 
 </body>

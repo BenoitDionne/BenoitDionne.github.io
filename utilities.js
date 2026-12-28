@@ -375,10 +375,13 @@ function refResult(Label,Lang,supp_ID) {
 /**********************************************************************
  * Numbering theorems, propositions, ...
  **********************************************************************/
+/*
 var NUMBERS = new Array();
 var numbers = 0;
+*/
 
 /* Function to create the mumber of a theorem, a proposition, ...*/
+/*
 function nbrItem(Number, Type, Label, Name) {
     this.nbr = Number;
     this.tp = Type;
@@ -420,6 +423,7 @@ function refNumbers(Label, URL, Text) {
 	}
     }
 }
+*/
 
 /**********************************************************************
  * Structures for the images

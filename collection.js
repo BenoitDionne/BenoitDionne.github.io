@@ -9,7 +9,7 @@
  *  link – the image link url (optional)
  *  layer – A layer of HTML that will be displayed on top of the
  *          content (optional)
- *  video – An URL to a video, as per 1.2.7 we support Vimeo and Youtube URLs.
+ *  video – An URL to a video, as per 1.2.7, we support Vimeo and Youtube URLs.
  *  iframe – An URL to be displayed in an iframe.
  *  original a reference to the original IMG element (optional)
  *
@@ -48,7 +48,7 @@ image_list_en[image_nbr_en++] = new image_item
      "Universal Declaration of Human Rights - Dec. 10, 1948",
      "The Universal Declaration of Human Rights was addopted "
      +"on December 10, 1948 by the United Nations General "
-     +"Assembly.  (sources: Wikipedia)", null, null, null, null, "1948/12/10");
+     +"Assembly. (sources: Wikipedia)", null, null, null, null, "1948/12/10");
 
 image_list_en[image_nbr_en++] = new image_item
     (image_collection+"sesame_street.gif",
@@ -57,10 +57,11 @@ image_list_en[image_nbr_en++] = new image_item
      "Sesame Street - Nov. 10, 1969",
      "On November 10, 1969, the first episode of <em class='MMathSStat'> "
      +"Sesame Street </em> was broadcast on PBS.  Elmo, Big Bird, Ernie "
-     +"and Bert, The Count, Cookie Monster, ... have made millions of "
-     +"friends around the world since then. (Sources: www.sesamestreet.org)",
+     +"and Bert, the Count von Count, Cookie Monster, ... have made millions "
+     +"of friends around the world since then. (Sources: www.sesamestreet.org)",
      null, null, null, null, "1969/11/10");
 
+/*
 image_list_en[image_nbr_en++] = new image_item
     (image_collection+"tulips.jpg",
      image_collection+"tulips.jpg",
@@ -74,6 +75,7 @@ image_list_en[image_nbr_en++] = new image_item
      image_collection+"Winterlude.jpg",
      "Winterlude - February",
      "Winterlude in Ottawa.", null, null, null, null, "0/02/0");
+*/
 
 image_list_en[image_nbr_en++] = new image_item
     (image_collection+"kristallnacht.jpg",
@@ -171,6 +173,7 @@ image_list_en[image_nbr_en++] = new image_item
      +"the thousands who will die in the following months of exposure to "
      +"radiations. (sources: Wikipedia)", null, null, null, null, "1945/08/09");
 
+/*
 image_list_en[image_nbr_en++] = new image_item
     (image_collection+"Iris_versicolor.jpg",
      image_collection+"Iris_versicolor.jpg",
@@ -188,6 +191,7 @@ image_list_en[image_nbr_en++] = new image_item
      "The leaf of the sugar maple (Acer saccharum) "
      +"is displayed on the Canadian flag. (sources: Wikipedia)",
      null, null, null, null, "0/07/01");
+*/
 
 image_list_en[image_nbr_en++] = new image_item
     (image_collection+"berlinwall.jpg",
@@ -276,12 +280,13 @@ image_list_fr[image_nbr_fr++] = new image_item
      "Sesame Street - 19 nov. 1969",
      "C'est le 10 novembre 1969 que la première épisode de "
      +"<em class='MMathSStat'> Sesame Street </em> a été télédifussée sur "
-     +"les ondes de PBS.  Elmo, Big Bird, Ernie et Bert, The Count, "
+     +"les ondes de PBS.  Elmo, Big Bird, Ernie et Bert, le Count von Count, "
      +"Cookie Monster, ... se sont fait des millions d'ami(e)s partout "
      +"dans le monde depuis cette première épisode. "
      +"(Source: www.sesamestreet.org)",
      null, null, null, null, "1969/11/10");
 
+/*
 image_list_fr[image_nbr_fr++] = new image_item
     (image_collection+"tulips.jpg",
      image_collection+"tulips.jpg",
@@ -296,6 +301,7 @@ image_list_fr[image_nbr_fr++] = new image_item
      image_collection+"Winterlude.jpg",
      "Bal des neiges - février",
      "Le Bal des neiges à Ottawa.", null, null, null, null, "0/02/0");
+*/
 
 image_list_fr[image_nbr_fr++] = new image_item
     (image_collection+"kristallnacht.jpg",
@@ -400,6 +406,7 @@ image_list_fr[image_nbr_fr++] = new image_item
      +"(source: Wikipedia)",
      null, null, null, null, "1945/08/09");
 
+/*
 image_list_fr[image_nbr_fr++] = new image_item
     (image_collection+"Iris_versicolor.jpg",
      image_collection+"Iris_versicolor.jpg",
@@ -418,6 +425,7 @@ image_list_fr[image_nbr_fr++] = new image_item
      "La feuille de l'érable à sucre (Acer saccharum) apparaît sur le "
      +"drapeau canadien. (source: Wikipedia)",
      null, null, null, null, "0/07/01");
+*/
 
 image_list_fr[image_nbr_fr++] = new image_item
     (image_collection+"berlinwall.jpg",

@@ -110,17 +110,17 @@ l'analyse complexe.</p>
 
 <p>Certains lecteurs pourraient choisir d'ignorer les sections
 théoriques et plutôt choisir de lire seulement la section sur la
- <script language="javascript">
- buildLinK(fractal4B.url_fr+"#JuliaFig",
+<script language="javascript">
+ buildLinK(fractal4C.url_fr+"#JuliaFig",
 "Représentation graphique des ensembles de Julia","MMathSStat",
  "nextID","_top");
 </script>
 du document
 <script language="javascript">
-  buildLinK(fractal4B.url_fr,fractal4B.text_fr,"MMathSStat",
-  fractal4B.id+"nextID", fractal4B.target);
+  buildLinK(fractal4C.url_fr,fractal4C.text_fr,"MMathSStat",
+  fractal4C.id+"nextID", fractal4C.target);
 </script>
-où ils pourront générer les ensembles de Julia pour les fonctions
+où ils peuvent générer les ensembles de Julia pour les fonctions
 polynomiales de degré deux.</p>
 
 <p><em>Avertissement</em>: Si les lecteurs espèrent trouver sur ce
@@ -324,8 +324,11 @@ deviens un espace métrique compacte.</p>
 Puisque
 <math display="inline"><mrow>
 <msub><mi>&complexes;</mi><mi class="ss1">&infin;</mi></msub></mrow></math>
-est une variété analytique compacte, nous obtenons que les fonctions
-holomorphes
+est une variété analytique compacte de dimension
+<math display="inline"><mn>1</mn></math>
+sur
+<math display="inline"><mn>&complexes;</mn></math>,
+nous obtenons que les fonctions holomorphes
 <math display="inline"><mrow><mi>R</mi>
 <mo lspace="0.2222em" rspace="0.2222em">:</mo>
 <msub><mi>&complexes;</mi><mi class="ss1">&infin;</mi></msub><mo>&rarr;</mo>
@@ -747,6 +750,10 @@ titleResult("fr4A_2","fr");
 Toute surface de Riemann simplement connexe de
 <math display="inline"><msub><mi>&complexes;</mi>
 <mi class="ss1">&infin;</mi></msub></math>
+(i.e. une variété analytique de dimension
+<math display="inline"><mn>1</mn></math>
+sur
+<math display="inline"><mn>&complexes;</mn></math>)
 est conformément conjuguée à l'un et un seul des ensembles suivants:
 <math display="inline"><mrow><msub><mi>B</mi>
 <mn class="ss1">1</mn></msub><mrow>
@@ -773,9 +780,12 @@ contient trois points est conformément conjuguée à l'ensemble
 </p>
 
 <div class="Note">
-<p><em>Remarque</em>: Pour le lecteur qui n'aurait pas appris ce
-qu'est une surface de Riemann, l'exemple le plus simple d'une surface
-de Riemann est fourni par la fonction
+<p>
+<script language="javascript">
+titleResult("fr4A_38","fr");
+</script>
+Pour le lecteur qui n'aurait pas déjà étudié les surfaces de Riemann,
+l'exemple le plus simple d'une surface de Riemann est fourni par la fonction
 <math display="inline"><mrow><mi>f</mi>
 <mo lspace="0.2222em" rspace="0.2222em">:</mo><mi>&complexes;</mi>
 <mo>&rarr;</mo><mi>&complexes;</mi></mrow></math>
@@ -1084,6 +1094,58 @@ pour une valeur de
 </mrow></math>.
 </p>
 </div>
+
+<p>Le prochain résultat sera fréquemment utilisé pour étendre de façon
+continue un homéomorphisme conforme défini sur un disque ouvert (ou
+tout autre ensemble ouvert simplement connexe) à la fermeture de ce
+disque.</p>
+
+<div class="Theo">
+<p>
+<script language="javascript">
+titleResult("fr4A_38","fr");
+</script>
+Soit
+<math display="inline"><mrow><mi>U</mi><mo>&subset;</mo><msub>
+<mi>&complexes;</mi><mi class="ss1">&infin;</mi></msub></mrow></math>
+un ensemble ouvert et
+<math display="inline"><mrow><mi>f</mi>
+<mo lspace="0.2222em" rspace="0.2222em">:</mo><msub><mi>B</mi>
+<mn class="ss1">1</mn></msub><mrow>
+<mo fence="true" form="prefix" stretchy="false">(</mo><mn>0</mn>
+<mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>&rarr;</mo>
+<mi>U</mi></mrow></math>
+un homéomorphisme conforme.  Alors la fonction
+<math display="inline"><mi>f</mi></math>
+peut être étendue de façon continu à une fonction de
+<math display="inline"><mrow><mover><mrow><msub><mi>B</mi><mn class="ss1">1</mn>
+</msub><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>0</mn>
+<mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow>
+<mo strectchy="true">&macr;</mo></mover></mrow></math>
+à
+<math display="inline"><mover><mi>U</mi><mo strectchy="true">&macr;</mo>
+</mover></math>
+si et seulement si
+<math display="inline"><mrow><mi>&part;</mi><mi>U</mi></mrow></math>
+ou
+<math display="inline"><mrow><msub><mi>&complexes;</mi>
+<mi class="ss1">&infin;</mi></msub><mo>&setminus;</mo><mi>U</mi></mrow></math>
+est localement connexe.</p>
+</div>
+
+<p>Nous rappelons qu'un ensemble
+<math display="inline"><mrow><mi>V</mi><mo>&subset;</mo><msub><mi>C</mi>
+<mi class="ss1">&infin;</mi></msub></mrow></math>
+est <em>localement connexe</em> si, pour chaque
+<math display="inline"><mrow><mi>z</mi><mo>&in;</mo><mi>V</mi></mrow></math>,
+il existe un voisinage ouvert
+<math display="inline"><mi>U</mi></math>
+de
+<math display="inline"><mi>z</mi></math>
+tel que
+<math display="inline"><mrow><mi>U</mi><mo>&cap;</mo><mi>V</mi></mrow></math>
+est un ensemble connexe dans la topologie induite sur
+<math display="inline"><mi>V</mi></math>.</p>
 
 <hr class="MMathSStat">
 
@@ -3599,7 +3661,8 @@ soit satisfait, alors
 </mrow></msub></math>
 est une orbite périodique de période
 <math display="inline"><morw><mi>n</mi><mo>-</mo><mi>m</mi></mrow>.</math>.
-</p>
+Notons qu'un point périodique est de manière triviale éventuellement
+périodique.</p>
 
 <p>Supposons que
 <math display="inline"><mrow><mi>z</mi><mo>&in;</mo>
@@ -6243,7 +6306,7 @@ est un point fixe super-attractif, alors c'est un point critique.  Donc
 contient un point critique; c'est-à-dire,
 <math display="inline"><mi>z</mi></math>.
 De la même façon, si <math display="inline"><mi>z</mi></math>
-est un point fixe attractif qui est aussi un point critique,
+est un point fixe attractif qui est aussi une valeur critique,
 alors le résultat est évident.  Nous pouvons supposer que
 <math display="inline"><mi>z</mi></math>.
 est un point fixe attractif qui n'est pas un point critique.</p>
@@ -6317,7 +6380,7 @@ Nous pouvons démontrer que
 <mn class="ss1">1</mn></msub><mrow>
 <mo fence="true" form="prefix" stretchy="false">(</mo><mn>0</mn>
 <mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>&rarr;</mo>
-<mi>W</mi><mi>/</mi><mo>&sim;</mo><mspace width="1ex"></mspace><mo>&cong;</mo>
+<mi>W</mi><mi>/</mi><mo>&sim;</mo><mspace width="0.2em"></mspace><mo>&cong;</mo>
 <msup><mi>T</mi><mn class="ss1">2</mn></msup>
 </mrow></math>
 définit une conjugaison conforme entre le tore

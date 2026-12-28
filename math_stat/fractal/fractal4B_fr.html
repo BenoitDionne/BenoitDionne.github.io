@@ -53,7 +53,7 @@ main_title( MStexte, "MMathSStat");
 <tr> <td rowspan="1" colspan="1" class="left">
 <a href="fractal4A_fr.html"> Document précédent </a> </td>
 <td rowspan="1" colspan="1" class="right">
-<a href="fractal5_fr.html"> Document suivant </a> </td>
+<a href="fractal4C_fr.html"> Document suivant </a> </td>
 </tr>
 </table>
 
@@ -82,10 +82,6 @@ main_title( MStexte, "MMathSStat");
       buildLinK("#SS5", "Fonctions polynomiales",
       "MMathSStat", "SS5ID", "_top");
   </script> </li>
-  <li><script language="javascript">
-      buildLinK("#JuliaFig", "Représentation graphique des ensembles de Julia",
-      "MMathSStat", "JuliaFigID", "_top");
-    </script> </li>
   <li> <script language="javascript">
       buildLinK("#REF", "Références", "MMathSStat", "ReferencesID", "_top");
     </script>
@@ -96,19 +92,17 @@ main_title( MStexte, "MMathSStat");
 <p>Certains lecteurs pourraient choisir d'ignorer les sections
 théoriques et plutôt choisir de lire seulement la section sur la
 <script language="javascript">
-  buildLinK("#JuliaFig", "Représentation graphique des ensembles de Julia",
-  "MMathSStat", "nextID", "_top");
+ buildLinK(fractal4C.url_fr+"#JuliaFig",
+"Représentation graphique des ensembles de Julia","MMathSStat",
+ "nextID","_top");
 </script>
-où ils pourront générer les ensembles de Julia pour les fonctions
+du document
+<script language="javascript">
+  buildLinK(fractal4C.url_fr,fractal4C.text_fr,"MMathSStat",
+  fractal4C.id+"nextID", fractal4C.target);
+</script>
+où ils peuvent générer les ensembles de Julia pour les fonctions
 polynomiales de degré deux.</p>
-
-<p><em>Avertissement</em>: Si les lecteurs espèrent trouver sur ce
-site Internet des applications pour produire des beaux
-ensembles de Julia en couleur, ils vont être déçus.  Ce site Internet
-porte principalement sur la théorie qui se cache derrières les beaux
-ensembles de Julia.  Les lecteurs peuvent utiliser Google pour trouver
-sur l'Internet beaucoup d'applications pour produire des beaux
-ensembles de Julia en couleur.</p>
 
 <hr class="MMathSStat" style="clear: both;">
 
@@ -1603,9 +1597,10 @@ la complexité de l'action de
 <math display="inline"><msub><mi>S</mi><mi class="ss1">R</mi></msub></math>
 est complètement invariant sous l'action de
 <math display="inline"><mi>R</mi></math>.
-Il est claire qu'une fonction rationnelle
+Puisque l'image d'un ensemble connexe par une fonction continue est un
+ensemble connexe, nous avons que
 <math display="inline"><mi>R</mi></math>
-envoie un ensemble connexe sur un ensemble connexe.  Étant donné une
+envoie un ensemble connexe dans un ensemble connexe.  Étant donné une
 composante connexe
 <math display="inline"><mi>D</mi></math>
 de
@@ -1703,6 +1698,17 @@ d'orbites complètes mentionnée dans la démonstration de la
 <script language="javascript">refResult("fr4A_36","fr","35");</script>,
 des résultats de la topologie (algébrique) et de la théorie de la
 mesure, et plus encore.</p>
+
+<div class="Note">
+<p><em>Remarque</em>: La démonstration du théorème précédent contient
+la démonstration qu'une fonction rationnelle 
+<math display="inline"><mi>R</mi></math>
+envoie une composante connexe de
+<math display="inline"><msub><mi>S</mi><mi class="ss1">R</mi></msub></math>
+injectivement sur une composante connexe de
+<math display="inline"><msub><mi>S</mi><mi class="ss1">R</mi></msub></math>.
+</p>
+</div>
 
 <p>Étant donné deux composantes connexes
 <math display="inline"><msub><mi>D</mi><mn class="ss1">1</mn></msub></math>
@@ -2023,7 +2029,7 @@ sur
 est décrite par un et un seul des scénarios suivants.</p>
 <ul>
 <li>Tous les points de
-<math display="inline"><mi>X</mi></math>
+<math display="inline"><mi>U</mi></math>
 convergent vers l'infini dans le sens que, pour tout
 <math display="inline"><mrow><mi>z</mi><mo>&in;</mo><mi>U</mi></mrow></math>
 et tout ensemble compact
@@ -2990,7 +2996,7 @@ l'ensemble de point critiques de
 <math display="inline"><mi>R</mi></math>,
 et
 <math display="inline"><mrow><msub><mrow><mi class="mathcal">&Oscr;</mi>
-<mi class="mathcal">&Cscr;</mi></mrow><mi>R</mi></msub><mo>=</mo>
+<mi class="mathcal">&Cscr;</mi></mrow><mi class="ss1">R</mi></msub><mo>=</mo>
 <mrow><munder><mo movablelimits="false">&cup;</mo>
 <mrow><mi class="ss1">z</mi><mo>&in;</mo><msub><mi class="ss1">&Cscr;</mi>
 <mi class="ss2">R</mi></msub></mrow></munder></mrow><msub><mrow>
@@ -3004,16 +3010,16 @@ et
 </mrow></msub></mrow></math>.
 La fonction rationnelle
 <math display="inline"><mi>R</mi></math>
-est <em>(fortement) expansive</em> si
+est <em>hyperbolique</em> si
 <math display="inline"><mrow><msub><mi>J</mi><mi class="ss1">R</mi>
 </msub><mo>&cap;</mo><mover><msub><mrow><mi class="mathcal">&Oscr;</mi>
-<mi class="mathcal">&Cscr;</mi></mrow><mi>R</mi></msub>
+<mi class="mathcal">&Cscr;</mi></mrow><mi class="ss1">R</mi></msub>
 <mo strectchy="true">&macr;</mo></mover><mo>=</mo><mi>&emptyset;</mi>
 </mrow></math>.
 </p>
 </div>
 
-<p>L'usage du terme <q lang="fr">expansive</q> dans la définition
+<p>L'usage du terme <q lang="fr">hyperbolique</q> dans la définition
 précédente sera justifié à la section sur les
 <script language="javascript">
 buildLinK("#SS8","Fonctions rationnelles expansives","MMathSStat",
@@ -3040,7 +3046,7 @@ et
 est un ensemble ouvert simplement connexe tel que
 <math display="inline"><mrow><mi>V</mi><mo>&cap;</mo>
 <msub><mrow><mi class="mathcal">&Oscr;</mi>
-<mi class="mathcal">&Cscr;</mi></mrow><mi>R</mi></msub>
+<mi class="mathcal">&Cscr;</mi></mrow><mi class="ss1">R</mi></msub>
 <mo>=</mo><mi>&emptyset;</mi></mrow></math>.</p>
 
 <ol class="dec">
@@ -3199,7 +3205,7 @@ Soit
 <mo lspace="0.2222em" rspace="0.2222em">:</mo>
 <msub><mi>&complexes;</mi><mi class="ss1">&infin;</mi></msub><mo>&rarr;</mo>
 <msub><mi>&complexes;</mi><mi class="ss1">&infin;</mi></msub></mrow></math>
-une fonction rationnelle expansive de degré
+une fonction rationnelle hyperbolique de degré
 <math display="inline"><mrow><mi>d</mi><mo>&ge;</mo><mn>2</mn></mrow></math>
 et
 <math display="inline"><mrow><mi>V</mi><mo>&subset;</mo><msub>
@@ -3208,7 +3214,7 @@ un ensemble ouvert simplement connexe tel que
 <math display="inline"><mrow><mover><mi>V</mi><mo>
 <mo strectchy="true">&macr;</mo></mover><mo>&cap;</mo><mover>
 <msub><mrow><mi class="mathcal">&Oscr;</mi>
-<mi class="mathcal">&Cscr;</mi></mrow><mi>R</mi></msub>
+<mi class="mathcal">&Cscr;</mi></mrow><mi class="ss1">R</mi></msub>
 <mo strectchy="true">&macr;</mo></mover><mo>=</mo>
 <mi>&emptyset;</mi></mrow></math>.
 De plus, soit
@@ -3445,17 +3451,17 @@ est une famille normale sur
 <p>Il découle de
 <math display="inline"><mrow><msub><mi>J</mi><mi class="ss1">R</mi>
 </msub><mo>&cap;</mo><mover><msub><mrow><mi class="mathcal">&Oscr;</mi>
-<mi class="mathcal">&Cscr;</mi></mrow><mi>R</mi></msub>
+<mi class="mathcal">&Cscr;</mi></mrow><mi class="ss1">R</mi></msub>
 <mo strectchy="true">&macr;</mo></mover><mo>=</mo><mi>&emptyset;</mi>
 </mrow></math>
 que
 <math display="inline"><mrow><msub><mi>J</mi><mi class="ss1">R</mi></msub>
-<mo>&ne;</mo><msub><mi>&complexes;</mi><mi class="ss1">R</mi></msub></mrow>
-</math>.
+<mo>&ne;</mo><msub><mi>&complexes;</mi><mi class="ss1">&infin;</mi>
+</msub></mrow></math>.
 De plus, aucun domaine de Sullivan peut être un disque de Siegel ou un
 anneau de Herman car leur frontière est un sous-ensemble de la
 fermeture des orbites de points critiques dans
-<math display="inline"><msub><mi>J</mi><mi calls="ss1">R</mi></msub></math>.
+<math display="inline"><msub><mi>J</mi><mi class="ss1">R</mi></msub></math>.
 De plus, aucun domaine de Sullivan peut être un domaine parabolique car
 le basin d'attraction immédiat
 <math display="inline"><mrow><msup><mi>W</mi><mi class="ss1">i</mi>
@@ -3488,13 +3494,13 @@ dont l'orbite converge vers
 nous avons que
 <math display="inline"><mrow><mi>z</mi><mo>&in;</mo>
 <mover><msub><mrow><mi class="mathcal">&Oscr;</mi>
-<mi class="mathcal">&Cscr;</mi></mrow><mi>R</mi></msub>
+<mi class="mathcal">&Cscr;</mi></mrow><mi class="ss1">R</mi></msub>
 <mo strectchy="true">&macr;</mo></mover></mrow></math>.
 Pour une raison semblable, nous avons que le point super-attractif 
 <math display="inline"><mi>z</mi></math>
 dans la définition d'un domaine super-attractif est dans
 <math display="inline"><mover><msub><mrow><mi class="mathcal">&Oscr;</mi>
-<mi class="mathcal">&Cscr;</mi></mrow><mi>R</mi></msub>
+<mi class="mathcal">&Cscr;</mi></mrow><mi class="ss1">R</mi></msub>
 <mo strectchy="true">&macr;</mo></mover></math>.
 Donc, chaque orbite
 <math display="inline"><msubsup><mrow>
@@ -3511,7 +3517,7 @@ pour
 <msub><mi>S</mi><mi class="ss1">R</mi></msub></mrow></math>
 converge vers un orbite périodique dans
 <math display="inline"><mover><msub><mrow><mi class="mathcal">&Oscr;</mi>
-<mi class="mathcal">&Cscr;</mi></mrow><mi>R</mi></msub>
+<mi class="mathcal">&Cscr;</mi></mrow><mi class="ss1">R</mi></msub>
 <mo strectchy="true">&macr;</mo></mover></math>.
 Il découle de
 <script language="javascript">refResult("fr4A_36","fr","45");</script>
@@ -4256,26 +4262,35 @@ et
 une fonction holomorphe.  Supposons que
 <math display="inline"><mrow><mi>K</mi><mo>&subset;</mo><mi>U</mi></mrow>
 </math>
-est invariant sous l'action de
-<math display="inline"><mi>f</mi></math>.
+satisfait
+<math display="inline"><mrow><mi>f</mi><mrow>
+<mo fence="true" form="prefix" stretchy="false">(</mo><mi>K</mi>
+<mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>&subset;</mo>
+<mi>K</mi></mrow></math>.
 Nous disons que la fonction
 <math display="inline"><mi>f</mi></math>
 est <em>expansive</em> sur
 <math display="inline"><mi>K</mi></math>
-s'il existe un ensemble ouvert
+s'il existe</p>
+<ul>
+<li>un ensemble ouvert
 <math display="inline"><mrow><mi>V</mi><mo>&subset;</mo><mi>U</mi></mrow>
 </math>,
-un mesure Riemannienne sur
+</li>
+<li>un mesure Riemannienne sur
 <math display="inline"><mi>V</mi></math>
 définie par une fonction continue
 <math display="inline"><mrow><mi>h</mi>
 <mo lspace="0.2222em" rspace="0.2222em">:</mo><mi>V</mi><mo>&rarr;</mo>
 <mo form="prefix" stretchy="false">]</mo><mn>0</mn><mo separator="true">,</mo>
 <mi>&infin;</mi><mo form="postfix" stretchy="false">[</mo></mrow></math>
-et
+et </li>
+<li>
 <math display="inline"><mrow><mi>&lambda;</mi><mo>&gt;</mo><mn>1</mn></mrow>
 </math>
-tels que
+</li>
+</ul>
+<p>tels que
 <math display="inline"><mrow><mi>K</mi><mo>&subset;</mo><mi>V</mi></mrow>
 </math>
 et
@@ -4306,8 +4321,11 @@ et
 une fonction holomorphe.  Supposons que
 <math display="inline"><mrow><mi>K</mi><mo>&subset;</mo><mi>U</mi></mrow>
 </math>
-est un sous-ensemble compact qui est invariant sous l'action de
-<math display="inline"><mi>f</mi></math>.
+est un sous-ensemble compact qui satisfait
+<math display="inline"><mrow><mi>f</mi><mrow>
+<mo fence="true" form="prefix" stretchy="false">(</mo><mi>K</mi>
+<mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>&subset;</mo>
+<mi>K</mi></mrow></math>.
 Les énoncés suivants sont équivalents.</p>
 <ol class="dec">
 <li> <math display="inline"><mi>f</mi></math>
@@ -4846,20 +4864,22 @@ nous obtenons que
 <button onclick="moreORless('proof31A','proof31B','proof31C','fr')"
 class="mORl" id="proof31C">Pour en savoir plus</button>
 
-<p>Il semble que nous avons deux définitions pour une fonction
-rationnelle expansive
+<p>Nous disons qu'un fonction rationnelle
+<math display="inline"><mrow><mi>R</mi>
+<mo lspace="0.2222em" rspace="0.2222em">:</mo>
+<msub><mi>&complexes;</mi><mi class="ss1">&infin;</mi></msub><mo>&rarr;</mo>
+<msub><mi>&complexes;</mi><mi class="ss1">&infin;</mi></msub></mrow></math>
+est <em>hyperbolique</em> si
 <math display="inline"><mi>R</mi></math>
-sur
-<math display="inline"><msub><mi>J</mi><mi>R</mi></msub></math>;
-c'est-à-dire,
-<script language="javascript">refResult("fr4B_16","fr","63");</script>
-et <script language="javascript">refResult("fr4B_18","fr","64");</script>
-avec
-<math display="inline"><mrow><mi>f</mi><mo>=</mo><mi>R</mi></mrow></math>
-et
-<math display="inline"><mrow><mi>K</mi><mo>=</mo><msub><mi>J</mi>
-<mi class="ss1">R</mi></msub></mrow></math>.
-En fait, elles coïncident.</p>
+est expansive sur
+<math display="inline"><msub><mi>J</mi><mi class="ss1">R</mi></msub></math>.
+Il y a une relation entre cette définition d'une fonction rationnelle
+hyperbolique
+<math display="inline"><mi>R</mi></math>
+et la définition d'une fonction rationnelle hyperbolique
+<math display="inline"><mi>R</mi></math>
+donnée à la
+<script language="javascript">refResult("fr4B_16","fr","63");</script>.
 
 <div class="Theo">
 <p>
@@ -4875,14 +4895,11 @@ une fonction rationnelle telle que
 <math display="inline"><mrow><mi>&infin;</mi><mo>&notin;</mo><msub>
 <mi>J</mi><mi class="ss1">R</mi></msub></mrow></math>.
 Alors <math display="inline"><mi>R</mi></math>
-est <em>expansive</em> selon la
+est hyperbolique selon la
 <script language="javascript">refResult("fr4B_16","fr","65");</script>
 si et seulement si
 <math display="inline"><mi>R</mi></math>
-est <em>expansive</em> sur
-<math display="inline"><msub><mi>J</mi><mi class="ss1">R</mi></msub></math>
-selon la
-<script language="javascript">refResult("fr4B_18","en","66");</script>.</p>
+est hyperbolique selon la définition précédente.</p>
 </div>
 
 <p><em>Démonstration (ébauche)</em>: Nous démontrons en premier que
@@ -4893,13 +4910,13 @@ selon la
 <script language="javascript">refResult("fr4B_18","fr","67");</script>
 implique que
 <math display="inline"><mi>R</mi></math>
-est <em>expansive</em> selon la
+est <em>hyperbolique</em> selon la
 <script language="javascript">refResult("fr4B_16","fr","68");</script>.
 <span id="proof32A">&nbsp;...</span></p>
 <div id="proof32B" class="moreORless">
 
 <p>Selon la
-<script language="javascript">refResult("fr4B_19","en","69");</script>,
+<script language="javascript">refResult("fr4B_19","fr","69");</script>,
 il existe
 <math display="inline"><mrow><mi>m</mi><mo>&gt;</mo><mn>0</mn></mrow></math>
 tel que
@@ -4920,7 +4937,7 @@ pour tout
 <mi class="ss1">R</mi></msub></mrow></math>.
 Donc,
 <math display="inline"><msub><mi>J</mi><mi class="ss1">R</mi></msub></math>
-ne contient pas de points critiques et de points neutres
+ne contient pas de points critiques et de points neutres.
 Puisque la frontière d'un disque de Siegel ou d'un anneau de Herman
 est un sous-ensemble de la fermeture de l'orbite d'un point critique dans
 <math display="inline"><msub><mi>J</mi><mi class="ss1">R</mi></msub></math>,
@@ -4933,13 +4950,13 @@ convergent vers les orbites attractifs ou super-attractifs dans
 <math display="inline"><msub><mi>S</mi><mi class="ss1">R</mi></msub></math>.
 Ainsi
 <math display="inline"><mrow><mover><msub><mrow><mi class="mathcal">&Oscr;</mi>
-<mi class="mathcal">&Cscr;</mi></mrow><mi>R</mi></msub>
+<mi class="mathcal">&Cscr;</mi></mrow><mi class="ss1">R</mi></msub>
 <mo strectchy="true">&macr;</mo></mover><mo>&subset;</mo>
 <msub><mi>S</mi><mi class="ss1">R</mi></msub></mrow></math>.</p>
 
 <p>Nous démontrons maintenant que
 <math display="inline"><mi>R</mi></math>
-<em>expansif</em> selon la
+<em>hyperbolique</em> selon la
 <script language="javascript">refResult("fr4B_16","fr","70");</script>
 implique que
 <math display="inline"><mi>R</mi></math>
@@ -4957,12 +4974,247 @@ class="mORl" id="proof32C">Pour en savoir plus</button>
 See fractal4B_en.html
 -->
 
+<p>Nous avons besoin d'une définition de fonctions expansives un peut
+plus générale pour notre étude des ensembles de Julia.  Nous devons
+considérer des métriques Riemannienne qui sont définies par des
+fonctions qui peuvent avoir des singularités.</p>  
+
+<p>Nous considérons un ensemble ouvert
+<math display="inline"><mrow><mi>V</mi><mo>&subset;</mo><mi>&complexes;</mi>
+</mrow></math>.
+Une <em>métrique Riemannienne admissible</em> sur
+<math display="inline"><mi>V</mi></math>
+est une mesure positive
+<math display="inline"><mi>&mu;</mi></math>
+sur
+<math display="inline"><mi>V</mi></math>
+définie par une fonction continue
+<math display="inline"><mrow><mi>h</mi>
+<mo lspace="0.2222em" rspace="0.2222em">:</mo><mi>V</mi><mo>&setminus;</mo>
+<mrow><mo fence="true" form="prefix" stretchy="false">{</mo><msub><mi>z</mi>
+<mn class="ss1">1</mn></msub><mo separator="true">,</mo><msub><mi>z</mi>
+<mn class="ss1">2</mn></msub><mo separator="true">,</mo><mi>&hellip;</mi>
+<mo separator="true">,</mo><msub><mi>z</mi><mi class="ss1">J</mi></msub>
+<mo fence="true" form="postfix" stretchy="false">}</mo></mrow><mo>&rarr;</mo>
+<mo form="prefix" stretchy="false">]</mo><mn>0</mn><mo separator="true">,</mo>
+<mi>&infin;</mi><mo form="postfix" stretchy="false">[</mo></mrow></math>
+où, pour chaque
+<math display="inline"><mi>j</mi></math>,
+il existe un voisinage ouvert
+<math display="inline"><mrow><msub><mi>V</mi><mi>j</mi></msub><mo>&subset;</mo>
+<mi>V</mi></mrow></math>
+de
+<math display="inline"><msub><mi>z</mi><mi class="ss1">j</mi></msub></math>
+est des constantes
+<math display="inline"><mrow><msub><mi>m</mi><mi class="ss1">j</mi></msub>
+<mo>&gt;</mo><mn>0</mn></mrow></math>,
+<math display="inline"><mrow><mn>0</mn><mo>&lt;</mo><msub><mi>b</mi>
+<mi class="ss1">j</mi></msub><mo>&lt;</mo><mn>1</mn></mrow></math>,
+<math display="inline"><mrow><mn>0</mn>
+<mspace width="0.2em"></mspace><mo>&lt;</mo><msub><mi>c</mi>
+<mi class="ss1">j</mi></msub><mo>&lt;</mo><mi>&infin;</mi></mrow></math>
+telles que
+<math display="inline"><mrow><msub><mi>m</mi><mi class="ss1">j</mi>
+</msub><mo>&le;</mo><mi>h</mi><mrow>
+<mo fence="true" form="prefix" stretchy="false">(</mo><mi>z</mi>
+<mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>&le;</mo>
+<msub><mi>c</mi><mi class="ss1">j</mi></msub><msup><mrow><mi>|</mi>
+<mi>z</mi><mo>-</mo><msub><mi>z</mi><mi class="ss1">j</mi></msub><mi>|</mi>
+</mrow><mrow>
+<mo form="prefix" stretchy="false" lspace="0em" rspace="0em" class="ss1">-</mo>
+<msub><mi class="ss1">b</mi><mi class="ss2">j</mi></msub></mrow></msup>
+</mrow></math>
+pour tout
+<math display="inline"><mrow><mi>z</mi><mo>&in;</mo><msub><mi>V</mi>
+<mi class="ss1">j</mi></msub></mrow></math>.
+Comme pour les métrique Riemannienne continue ci-dessus, nous avons que
+<math display="inline"><mrow><mi>&mu;</mi><mrow>
+<mo fence="true" form="prefix" stretchy="false">(</mo><mi>E</mi>
+<mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo>
+<msub><mo>&int;</mo><mi class="ss1">E</mi></msub><mi>h</mi><mrow>
+<mo fence="true" form="prefix" stretchy="false">(</mo><mi>v</mi>
+<mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mi>|</mi>
+<mtext>d</mtext><mi>v</mi><mi>|</mi></mrow></math>
+pour tout les ensembles de <em>Borel</em>
+<math display="inline"><mrow><mi>E</mi><mo>&subset;</mo><mi>V</mi></mrow>
+</math>.
+Nous référons aussi à la mesure
+<math display="inline"><mi>&mu;</mi></math>
+par l'expression
+<math display="inline"><mrow><mi>|</mi><mtext>d</mtext><mi>z</mi><mi>|</mi>
+<mo>=</mo><mi>h</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo>
+<mi>v</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow>
+<mi>|</mi><mtext>d</mtext><mi>v</mi><mi>|</mi></mrow></math>.
+Les métriques Riemannienne admissible permettent de définir une
+longueur finie pour une courbe analytique par morceau.  Cela est
+particulièrement utile quand certains points critiques d'une fonction
+rationnelle sont éventuellement périodiques.</p>
+
+<div class="Theo">
+<p>
+<script language="javascript">
+titleResult("fr4B_30","en");
+</script>
+Soit
+<math display="inline"><mrow><mi>U</mi><mo>&subset;</mo><mi>&complexes;</mi>
+</mrow></math>
+un sous ensemble ouvert de
+<math display="inline"><mi>&complexes;</mi></math>
+et
+<math display="inline"><mrow><mi>f</mi>
+<mo lspace="0.2222em" rspace="0.2222em">:</mo><mi>U</mi><mo>&rarr;</mo>
+<mi>&complexes;</mi></mrow></math>
+une fonction holomorphe.  Supposons que
+<math display="inline"><mrow><mi>K</mi><mo>&subset;</mo><mi>U</mi></mrow>
+</math>
+satisfait
+<math display="inline"><mrow><mi>f</mi><mrow>
+<mo fence="true" form="prefix" stretchy="false">(</mo><mi>K</mi>
+<mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>&subset;</mo>
+<mi>K</mi></mrow></math>.
+Nous disons que la fonction
+<math display="inline"><mi>f</mi></math>
+est <em>sous-expansive</em> sur
+<math display="inline"><mi>K</mi></math>
+s'il existe</p>
+<ul>
+<li>un ensemble ouvert
+<math display="inline"><mrow><mi>V</mi><mo>&subset;</mo><mi>U</mi></mrow>
+</math>,
+</li>
+<li>
+<math display="inline"><mrow><mi>Z</mi><mo>=</mo><mrow>
+<mo fence="true" form="prefix" stretchy="false">{</mo><msub><mi>z</mi>
+<mn class="ss1">1</mn></msub><mo separator="true">,</mo><msub><mi>z</mi>
+<mn class="ss1">2</mn></msub><mo separator="true">,</mo><mi>&hellip;</mi>
+<mo separator="true">,</mo><msub><mi>z</mi><mi class="ss1">J</mi></msub>
+<mo fence="true" form="postfix" stretchy="false">}</mo></mrow>
+<mo>&subset;</mo><mi>V</mi></mrow></math>,
+</li>
+<li>une métrique Riemannienne admissible sur
+<math display="inline"><mi>V</mi></math>
+définie par une fonction continue
+<math display="inline"><mrow><mi>h</mi>
+<mo lspace="0.2222em" rspace="0.2222em">:</mo><mi>V</mi><mo>&setminus;</mo>
+<mi>Z</mi><mo>&rarr;</mo>
+<mo form="prefix" stretchy="false">]</mo><mn>0</mn><mo separator="true">,</mo>
+<mi>&infin;</mi><mo form="postfix" stretchy="false">[</mo></mrow></math>
+et </li>
+<li>
+<math display="inline"><mrow><mi>&lambda;</mi><mo>&gt;</mo><mn>1</mn></mrow>
+</math>
+</li>
+</ul>
+<p>telles que
+<math display="inline"><mrow><mi>K</mi><mo>&subset;</mo><mi>V</mi></mrow>
+</math>,
+<math display="inline"><mrow><mi>f</mi><mrow>
+<mo fence="true" form="prefix" stretchy="false">(</mo><mi>Z</mi>
+<mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>&subset;</mo>
+<mi>Z</mi></mrow></math>
+et
+<math display="inline"><mrow><mi>&Vert;</mi><msub><mi>T</mi>
+<mi class="ss1">z</mi></msub><mi>f</mi><msub><mi>&Vert;</mi><mrow>
+<mi class="ss1">h</mi><mo separator="true">,</mo><mi class="ss1">h</mi>
+</mrow></msub><mo>&ge;</mo><mi>&lambda;</mi></mrow></math>
+pour tout
+<math display="inline"><mrow><mi>z</mi><mo>&in;</mo><mi>K</mi>
+<mo>&setminus;</mo><mrow>
+<mo fence="true" form="prefix" symmetric="true" minsize="1.4em" maxsize="1.4em">(</mo>
+<mi>Z</mi><mo>&cup;</mo><msup><mi>f</mi><mrow>
+<mo form="prefix" stretchy="false" lspace="0em" rspace="0em" class="ss1">-</mo>
+<mn class="ss1">1</mn></mrow></msup><mrow>
+<mo fence="true" form="prefix" stretchy="false">(</mo><mi>Z</mi>
+<mo fence="true" form="postfix" stretchy="false">)</mo></mrow>
+<mo fence="true" form="postfix" symmetric="true" minsize="1.4em" maxsize="1.4em">)</mo>
+</mrow></mrow></math>.
+</p>
+</div>
+
+<p>Pour être consistant, nous disons qu'une fonction rationnelle
+<math display="inline"><mrow><mi>R</mi>
+<mo lspace="0.2222em" rspace="0.2222em">:</mo>
+<msub><mi>&complexes;</mi><mi class="ss1">&infin;</mi></msub><mo>&rarr;</mo>
+<msub><mi>&complexes;</mi><mi class="ss1">&infin;</mi></msub></mrow></math>
+est <em>sous-hyperbolique</em> si
+<math display="inline"><mi>R</mi></math>
+est sous-expansive sur
+<math display="inline"><msub><mi>J</mi><mi class="ss1">R</mi></msub></math>.
+</p>
+
+<p>En anticipation de la prochaine section sur les fonctions
+polynomiales, il y a quelques résultats au sujet des fonction
+polynomiales hyperboliques et sous-hyperboliques que nous énonçons
+présentement.</p>
+
+<div class="Theo">
+<p>
+<script language="javascript">
+titleResult("fr4B_35","fr");
+</script>
+Si
+<math display="inline"><mrow><mi>P</mi>
+<mo lspace="0.2222em" rspace="0.2222em">:</mo>
+<msub><mi>&complexes;</mi><mi class="ss1">&infin;</mi></msub><mo>&rarr;</mo>
+<msub><mi>&complexes;</mi><mi class="ss1">&infin;</mi></msub></mrow></math>
+est une fonction polynomiale sous-hyperbolique telle que
+<math display="inline"><msub><mi>K</mi><mi class="ss1">P</mi></msub></math>
+est connexe, alors
+<math display="inline"><msub><mi>K</mi><mi class="ss1">P</mi></msub></math>
+est localement connexe et
+<math display="inline"><msub><mi>J</mi><mi class="ss1">P</mi></msub></math>
+l'est aussi.</p>
+</div>
+
+<p>Notons que la proposition précédente mentionne l'ensemble
+<math display="inline"><msub><mi>K</mi><mi class="ss1">P</mi></msub></math>
+qui est le sujet principal du prochain document; c'est-à-dire, le
+document
+<script language="javascript">
+buildLinK(fractal4C.url_fr,fractal4C.text_fr,
+"MMathSStat",fractal4B.id+"0", fractal4C.target);
+</script>.  Pour la prochaine section, seulement l'information au
+sujet de l'ensemble de Julia
+<math display="inline"><msub><mi>J</mi><mi class="ss1">P</mi></msub></math>
+est requise.</p>
+
+<div class="Theo">
+<p>
+<script language="javascript">
+titleResult("fr4B_36","fr");
+</script>
+Soit
+<math display="inline"><mrow><mi>P</mi>
+<mo lspace="0.2222em" rspace="0.2222em">:</mo>
+<msub><mi>&complexes;</mi><mi class="ss1">&infin;</mi></msub><mo>&rarr;</mo>
+<msub><mi>&complexes;</mi><mi class="ss1">&infin;</mi></msub></mrow></math>
+une fonction polynomiale.  Alors
+<math display="inline"><mi>P</mi></math>
+est une fonction hyperbolique (resp. sous-hyperbolique) si et
+seulement si l'orbite de chaque point critique de
+<math display="inline"><mi>P</mi></math>
+autre que
+<math display="inline"><mi>&infin;</mi></math>
+converge vers une orbite attractive ou super-attractive
+(resp. est éventuellement périodique ou converge vers une orbite
+attractive ou super-attractive).</p>
+</div>
+
+<p>Les démonstrations des deux propositions précédentes se trouvent dans
+la section <q lang="fr">Connexité locale de certains ensembles de Julia</q>
+du document par <script language="javascript">
+buildLinK("#DH1", "A. Douady and J. Hubbard","MMathSStat",
+"DH1ID1","_top");</script>.</p>
+
 <hr class="MMathSStat">
 
 <h3 id="SS5">Fonctions polynomiales</h3>
 
 <p>Les prochaines propositions seront utiles pour dessiner les ensembles
-de Julia de fonctions polynomiales.</p>
+de Julia de fonctions polynomiales.  Le lecteur ne doit pas oublier
+que nous considérons seulement les fonctions rationnelles de degré
+égal ou plus grand que deux.  Donc, nous considérons seulement les
+fonctions polynomiales de degré égal ou plus grand que deux.</p>
 
 <div class="Theo">
 <p>
@@ -5052,10 +5304,6 @@ ne peut pas être borné.
 <button onclick="moreORless('proof27A','proof27B','proof27C','fr')"
 class="mORl" id="proof27C">Pour en savoir plus</button>
 
-<p>Une démonstration semblable à la démonstration de la
-<script language="javascript">refResult("fr4B_15","fr","81");</script>
-donne le résultat suivant.</p>
-
 <div class="Theo">
 <p>
 <script language="javascript">
@@ -5071,6 +5319,73 @@ l'ensemble des points stables
 <math display="inline"><msub><mi>S</mi><mi class="ss1">P</mi></msub></math>
 sont simplement connexes.</p>
 </div>
+
+<p><em>Démonstration (ébauche)</em>: La démonstration possède quelques
+ressemblances avec la démonstration de la
+<script language="javascript">refResult("fr4B_15","fr","81");</script>.
+<span id="proof3A">&nbsp;...</span></p>
+<div id="proof3B" class="moreORless">
+
+<p>La démonstration est par contradiction.  Supposons que
+<math display="inline"><mrow><mi>A</mi><mo>&subset;</mo><msub><mi>S</mi>
+<mi class="ss1">P</mi></msub></mrow></math>
+est une composante connexe et bornée qui n'est simplement connexe.  Puisque
+<math display="inline"><mi>P</mi></math>
+envoie les ensembles simplement connexes sur les ensembles simplement
+connexes, nous pouvons supposer que
+<math display="inline"><mi>A</mi></math>
+est une composante connexe de période
+<math display="inline"><mi>k</mi></math>
+sous l'action de
+<math display="inline"><mi>P</mi></math>.
+Donc
+<math display="inline"><mi>A</mi></math>
+est complètement invariant sous l'action de
+<math display="inline"><mrow><mi>T</mi><mo>=</mo><msup><mi>P</mi>
+<mi class="ss1">k</mi></msup></mrow></math>.
+Soit
+<math display="inline"><mrow><mi>Γ</mi><mo>&subset;</mo><mi>A</mi></mrow>
+</math>
+une courbe fermée d'index
+<math display="inline"><mn>1</mn></math>
+qui ne peut pas être contractée homotopiquement dans
+<math display="inline"><mi>A</mi></math>
+à un point, et soit
+<math display="inline"><mi>W</mi></math>
+la région bornée par
+<math display="inline"><mi>Γ</mi></math>
+qui ne contient pas
+<math display="inline"><mi>&infin;</mi></math>.
+Nous pouvons utilise la formule d'intégration de cauchy
+comme nous l'avons fait dans la démonstration de la
+<script language="javascript">refResult("fr4B_15","fr","81");</script>
+pour démontrer que la famille de fonctions polynomiales
+<math display="inline"><mrow><msub><mrow>
+<mo fence="true" form="prefix" stretchy="false">{</mo>
+<msup><mi>T</mi><mrow>
+<mo form="prefix" stretchy="false" lspace="0em" rspace="0em" class="ss1">&compfn;</mo>
+<mi class="ss1">j</mi></mrow></msup>
+<mo fence="true" form="postfix" stretchy="false">}</mo></mrow>
+<mrow><mi class="ss1">j</mi><mo class="ss1">&gt;</mo>
+<mn class="ss1">0</mn></mrow></msub></mrow></math>
+est normale sur
+<math display="inline"><mi>W</mi></math>.
+Cela contredit le fait que
+<math display="inline"><msub><mi>J</mi><mi class="ss1">T</mi></msub></math>
+ne contient pas de points stables car
+<math display="inline"><mrow><mi>&part;</mi><mi>A</mi><mo>&subset;</mo>
+<msub><mi>J</mi><mi class="ss1">P</mi></msub><mo>=</mo><msub><mi>J</mi>
+<msup><mi class="ss1">P</mi><mrow>
+<mo form="prefix" stretchy="false" lspace="0em" rspace="0em" class="ss1">&compfn;</mo>
+<mi class="ss2">k</mi></mrow></msup></msub><mo>=</mo><msub><mi>J</mi>
+<mi class="ss1">T</mi></msub></mrow></math>
+et
+<math display="inline"><mrow><mi>&part;</mi><mi>A</mi><mo>&cap;</mo>
+<mi>W</mi><mo>&ne;</mo><mi>&emptyset;</mi></mow></math>.
+<span class="Proof_Right">&#8718;</span></p>
+</div>
+<button onclick="moreORless('proof3A','proof3B','proof3C','fr')"
+class="mORl" id="proof3C">Pour en savoir plus</button>
 
 <p>Le point
 <math display="inline"><mi>&infin;</mi></math>
@@ -5232,9 +5547,27 @@ pour tout
 <button onclick="moreORless('proof14A','proof14B','proof14C','fr')"
 class="mORl" id="proof14C">Pour en savoir plus</button>
 
-<p>Il y a un résultat semblable au
-<script language="javascript">refResult("fr4B_13","fr","82");</script>
-avec une démonstration semblable pour les fonctions polynomiales.</p>
+<div class="Theo">
+<p>
+<script language="javascript">
+titleResult("fr4B_25","fr");
+</script>
+Soit
+<math display="inline"><mrow><mi>P</mi>
+<mo lspace="0.2222em" rspace="0.2222em">:</mo>
+<msub><mi>&complexes;</mi><mi class="ss1">&infin;</mi></msub><mo>&rarr;</mo>
+<msub><mi>&complexes;</mi><mi class="ss1">&infin;</mi></msub></mrow></math>
+une fonction polynomiale.  Si l'ensemble stable
+<math display="inline"><msub><mi>S</mi><mi class="ss1">R</mi></msub></math>
+est connexe dans
+<math display="inline"><mrow><msub><mi>&complexes;</mi>
+<mi class="ss1">&infin;</mi></msub></mrow></math>,
+et l'ensemble de Julia
+<math display="inline"><msub><mi>J</mi><mi class="ss1">R</mi></msub></math>
+est connexe et localement connexe, alors 
+<math display="inline"><msub><mi>J</mi><mi class="ss1">R</mi></msub></math>
+est appelé une <em>dendrite</em>.</p>
+</div>
 
 <div class="Theo">
 <p>
@@ -5250,8 +5583,9 @@ une fonction polynomiale.  Si tous les points critiques de
 <math display="inline"><mi>P</mi></math>
 sauf pour
 <math display="inline"><mi>&infin;</mi></math>
-sont éventuellement périodiques, et aucun des points périodiques
-finis est un point critique, alors
+sont éventuellement périodiques, et aucun n'est un point périodique, alors
+<math display="inline"><msub><mi>J</mi><mi class="ss1">P</mi></msub></math>
+est une dendrite.  En particulier,
 <math display="inline"><mrow><msub><mi>&complexes;</mi>
 <mi class="ss1">&infin;</mi></msub><mo>=</mo><msub><mi>J</mi>
 <mi class="ss1">P</mi></msub><mo>&cup;</mo><msup><mi>W</mi>
@@ -5262,50 +5596,64 @@ finis est un point critique, alors
 </p>
 </div>
 
-<p>Lorsque
+<p><em>Démonstration (ébauche)</em>: En procédant comme nous avons
+fait pour la démonstration de la
+<script language="javascript">refResult("fr4B_13","fr","82");</script>,
+nous obtenons que le seul domaine de Sullivan est le domaine
+super-attractif
 <math display="inline"><mrow><msup><mi>W</mi><mi class="ss1">i</mi></msup>
 <mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>&infin;</mi>
 <mo separator="true">,</mo><mi>P</mi>
 <mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></math>
-est un ensemble simplement connex, les ensembles de Julia qui
-satisfont la conclusion de la proposition précédente portent un nom
-spécial.</p>
+qui est connexe.
+<span id="proof4A">&nbsp;...</span></p>
+<div id="proof4B" class="moreORless">
 
-<div class="Theo">
-<p>
-<script language="javascript">
-titleResult("fr4B_25","fr");
-</script>
-Soit
-<math display="inline"><mrow><mi>R</mi>
-<mo lspace="0.2222em" rspace="0.2222em">:</mo>
-<msub><mi>&complexes;</mi><mi class="ss1">&infin;</mi></msub><mo>&rarr;</mo>
-<msub><mi>&complexes;</mi><mi class="ss1">&infin;</mi></msub></mrow></math>
-une fonction rationnelle.  Si l'ensemble stable
-<math display="inline"><msub><mi>S</mi><mi class="ss1">R</mi></msub></math>
-est composé d'une seule composante connexe et simplement connexe dans
+<p>Donc
+<math display="inline"><mrow><msub><mi>S</mi><mi class="ss1">P</mi></msub>
+<mo>=</mo><msup><mi>W</mi><mi class="ss1">i</mi></msup><mrow>
+<mo fence="true" form="prefix" stretchy="false">(</mo><mi>∞</mi>
+<mo separator="true">,</mo><mi>P</mi>
+<mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></math>.
+Ainsi
+<math display="inline"><mrow><msub><mi>J</mi><mi class="ss1">P</mi></msub>
+<mo>≠</mo><msub><mi>&complexes;</mi><mi class="ss1">&infin;</mi>
+</msub></mrow></math>,
 <math display="inline"><mrow><msub><mi>&complexes;</mi>
-<mi class="ss1">&infin;</mi></msub></mrow></math>,
-et l'ensemble de Julia
-<math display="inline"><msub><mi>J</mi><mi class="ss1">R</mi></msub></math>
-est localement connexe, alors 
-<math display="inline"><msub><mi>J</mi><mi class="ss1">R</mi></msub></math>
-est appelé une <em>dendrite</em>.</p>
+<mi class="ss1">&infin;</mi></msub><mo>=</mo><msub><mi>J</mi>
+<mi class="ss1">P</mi></msub><mo>&cup;</mo><msup><mi>W</mi>
+<mi class="ss1">i</mi></msup><mrow>
+<mo fence="true" form="prefix" stretchy="false">(</mo><mi>&infin;</mi>
+<mo separator="true">,</mo><mi>P</mi>
+<mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></math>
+et
+<math display="inline"><msub><mi>J</mi><mi class="ss1">P</mi></msub></math>
+ne peut pas séparer
+<math display="inline"><msub><mi>&complexes;</mi><mi class="ss1">&infin;</mi>
+</msub></math>.
+Il découle aussi de la
+<script language="javascript">refResult("fr4A_20","fr","82");</script>
+du document
+<script language="javascript">
+  buildLinK(fractal4A.url_fr, fractal4A.text_fr,
+  "MMathSStat", fractal4A.id+"82", fractal4A.target);
+</script>
+que
+<math display="inline"><msub><mi>J</mi><mi class="ss1">P</mi></msub></math>
+a un intérieur vide.  Il découle de la
+<script language="javascript">refResult("fr4B_36","fr","2");</script>
+que
+<math display="inlie"><mi>P</mi></math>
+est une fonction polynomiale sous-hyperbolique.  Donc, nous pouvons
+utiliser la
+<script language="javascript">refResult("fr4B_35","en","3");</script>
+pour conclure que
+<math display="inline"><msub><mi>J</mi><mi class="ss1">P</mi></msub></math>
+est localement connexe.</p>
+<span class="Proof_Right">&#8718;</span></p>
 </div>
-
-<p>Nous rappelons qu'un ensemble
-<math display="inline"><mrow><mi>A</mi><mo>&subset;</mo><msub><mi>C</mi>
-<mi class="ss1">&infin;</mi></msub></mrow></math>
-est <em>localement connexe</em> si, pour chaque
-<math display="inline"><mrow><mi>z</mi><mo>&in;</mo><mi>A</mi></mrow></math>,
-il existe un voisinage ouvert
-<math display="inline"><mi>U</mi></math>
-de
-<math display="inline"><mi>z</mi></math>
-tel que
-<math display="inline"><mrow><mi>U</mi><mo>&cap;</mo><mi>A</mi></mrow></math>
-est un ensemble connexe dans la topologie induite sur
-<math display="inline"><mi>A</mi></math>.</p>
+<button onclick="moreORless('proof4A','proof4B','proof4C','fr')"
+class="mORl" id="proof4C">Pour en savoir plus</button>
 
 <div class="Example">
 <p><em>Exemple</em>: L'ensemble de Julia
@@ -5317,7 +5665,30 @@ de la fonction
 est dessiné dans la figure ci-dessous.  Nous avons que
 <math display="inline"><msub><mi>J</mi><msub><mi class="ss1">P</mi>
 <mn class="ss2">i</mn></msub></msub></math>
-est une dendrite.</p>
+est une dendrite car
+<math display="inline"><mn>0</mn></math>
+est le seul point critique de
+<math display="inline"><msub><mi>P</mi><mi class="ss1">i</mi></msub></math>
+qui est fini et 
+<math display="inline"><mrow><msubsup><mrow>
+<mo fence="true" form="prefix" symmetric="true" minsize="1.4em" maxsize="1.4em">{</mo>
+<msup><mi>P</mi><mrow>
+<mo form="prefix" stretchy="false" lspace="0em" rspace="0em" class="ss1">&compfn;</mo>
+<mi class="ss1">j</mi></mrow></msup><mrow>
+<mo fence="true" form="prefix" stretchy="false">(</mo><mn>0</mn>
+<mo fence="true" form="postfix" stretchy="false">)</mo></mrow>
+<mo fence="true" form="postfix" symmetric="true" minsize="1.4em" maxsize="1.4em">}</mo>
+</mrow><mrow><mi class="ss1">j</mi><mo class="ss1">=</mo><mn class="ss1">0</mn>
+</mrow><mi class="ss1">&infin;</mi></msubsup><mo>=</mo><mrow>
+<mo fence="true" form="prefix" stretchy="false">{</mo><mn>0</mn>
+<mo separator="true">,</mo><mi>i</mi><mo separator="true">,</mo><mi>i</mi>
+<mo>-</mo><mn>1</mn><mo separator="true">,</mo>
+<mo form="prefix" stretchy="false">-</mo><mi>i</mi>
+<mo separator="true">,</mo><mi>i</mi><mo>-</mo><mn>1</mn>
+<mo separator="true">,</mo><mo form="prefix" stretchy="false">-</mo><mi>i</mi>
+<mo separator="true">,</mo><mi>…</mi>
+<mo fence="true" form="postfix" stretchy="false">}</mo></mrow></mrow></math>
+est une orbite éventuellement périodique.</p>
 
 <div class="center"> 
 <img src="julia5.png" style="width: 400px"
@@ -5335,7 +5706,7 @@ Soit
 <mo lspace="0.2222em" rspace="0.2222em">:</mo>
 <msub><mi>&complexes;</mi><mi class="ss1">&infin;</mi></msub><mo>&rarr;</mo>
 <msub><mi>&complexes;</mi><mi class="ss1">&infin;</mi></msub></mrow></math>
-une fonction polynomiale de degré
+une fonction polynomiale monique de degré
 <math display="inline"><mi>d</mi></math>.
 Les énoncés suivants sont équivalents.</p>
 <ol class="dec">
@@ -5440,14 +5811,14 @@ nous obtenons de (2) que
 est connexe.</li>
 <li> <em>(3) &rArr; (4)</em>: La démonstration est par contradiction.  Soit
 <math display="inline"><mrow><msub><mover><mi>&Cscr;</mi>
-<mo stretchy="false" class="ss4" style="math-depth:0;">&tilde;</mo></mover>
+<mo stretchy="false" style="math-depth:0;">&circ;</mo></mover>
 <mi class="ss1">P</mi></msub><mo>=</mo><msub><mi>&Cscr;</mi>
 <mi class="ss1">P</mi></msub><mo>&setminus;</mo><mrow>
 <mo fence="true" form="prefix" stretchy="false">{</mo><mi>&infin;</mi>
 <mo fence="true" form="postfix" stretchy="false">}</mo></mrow></mrow></math>
 et supposons que
 <math display="inline"><mrow><msub><mover><mi>&Cscr;</mi>
-<mo stretchy="false" class="ss4" style="math-depth:0;">&tilde;</mo></mover>
+<mo stretchy="false" style="math-depth:0;">&circ;</mo></mover>
 <mi class="ss1">P</mi></msub><mo>&cap;</mo><msup><mi>W</mi>
 <mi class="ss1">i</mi></msup><mrow>
 <mo fence="true" form="prefix" stretchy="false">(</mo><mi>&infin;</mi>
@@ -5513,8 +5884,8 @@ sur
 <mn class="ss1">0</mn></msub>
 <mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></math>.
 Si
-<math display="inline"><mrow><msub><mover><mi>C</mi>
-<mo stretchy="false" class="ss4" style="math-depth:0;">&tilde;</mo>
+<math display="inline"><mrow><msub><mover><mi>&Csrc;</mi>
+<mo stretchy="false" style="math-depth:0;">&circ;</mo>
 </mover><mi class="ss1">P</mi></msub><mo>&cap;</mo><msub><mi>A</mi><mrow>
 <mo form="prefix" stretchy="false" lspace="0em" rspace="0em" class="ss1">-</mo>
 <mn class="ss1">1</mn></mrow></msub><mo>=</mo><mi>&emptyset;</mi></mrow></math>,
@@ -5691,8 +6062,8 @@ avec
 <mn class="ss1">1</mn></mrow></msub>
 <mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></math>.
 Si
-<math display="inline"><mrow><msub><mover><mi>C</mi>
-<mo stretchy="false" class="ss4" style="math-depth:0;">&tilde;</mo>
+<math display="inline"><mrow><msub><mover><mi>&Cscr;</mi>
+<mo stretchy="false" style="math-depth:0;">&circ;</mo>
 </mover><mi class="ss1">P</mi></msub><mo>&cap;</mo><msub><mi>A</mi><mrow>
 <mo form="prefix" stretchy="false" lspace="0em" rspace="0em" class="ss1">-</mo>
 <mn class="ss1">2</mn></mrow></msub><mo>=</mo><mi>&emptyset;</mi></mrow></math>,
@@ -5747,7 +6118,7 @@ précédentes pour étendre
 </math>
 ne peut pas être répétée indéfiniment car nous avons assumé que
 <math display="inline"><mrow><msub><mover><mi>&Cscr;</mi>
-<mo stretchy="false" class="ss4" style="math-depth:0;">&tilde;</mo></mover>
+<mo stretchy="false" style="math-depth:0;">&circ;</mo></mover>
 <mi class="ss1">P</mi></msub><mo>&cap;</mo><msup><mi>W</mi>
 <mi class="ss1">i</mi></msup><mrow>
 <mo fence="true" form="prefix" stretchy="false">(</mo><mi>&infin;</mi>
@@ -5757,8 +6128,8 @@ ne peut pas être répétée indéfiniment car nous avons assumé que
 Donc, il existe un entier
 <math display="inline"><mrow><mi>n</mi><mo>&gt;</mo><mn>0</mn></mrow></math>
 tel que
-<math display="inline"><mrow><msub><mover><mi>C</mi>
-<mo stretchy="false" class="ss4" style="math-depth:0;">&tilde;</mo>
+<math display="inline"><mrow><msub><mover><mi>&Cscr;</mi>
+<mo stretchy="false" style="math-depth:0;">&circ;</mo>
 </mover><mi class="ss1">P</mi></msub><mo>&cap;</mo><msub><mi>A</mi><mrow>
 <mo form="prefix" stretchy="false" lspace="0em" rspace="0em" class="ss1">-</mo>
 <mi class="ss1">n</mi></mrow></msub><mo>&ne;</mo>
@@ -5855,7 +6226,7 @@ l'avons fait en <em>(3) &rArr; (4)</em> pour étendre
 </math>.
 Puisque nous assumons que
 <math display="inline"><mrow><msub><mover><mi>&Cscr;</mi>
-<mo stretchy="false" class="ss4" style="math-depth:0;">&tilde;</mo></mover>
+<mo stretchy="false" style="math-depth:0;">&circ;</mo></mover>
 <mi class="ss1">P</mi></msub><mo>&cap;</mo><msup><mi>W</mi>
 <mi class="ss1">i</mi></msup><mrow>
 <mo fence="true" form="prefix" stretchy="false">(</mo><mi>&infin;</mi>
@@ -6013,7 +6384,7 @@ C'est en fait le cas le plus important pour notre étude de
 <script language="javascript">refResult("fr4B_26","fr","83");</script>.
 Soit
 <math display="inline"><mrow><msub><mover><mi>&Cscr;</mi>
-<mo stretchy="false" class="ss4" style="math-depth:0;">&tilde;</mo></mover>
+<mo stretchy="false" style="math-depth:0;">&circ;</mo></mover>
 <mi class="ss1">P</mi></msub><mo>=</mo><msub><mi>&Cscr;</mi>
 <mi class="ss1">P</mi></msub><mo>&setminus;</mo><mrow>
 <mo fence="true" form="prefix" stretchy="false">{</mo><mi>&infin;</mi>
@@ -6729,7 +7100,21 @@ est totalement discontinu autrement.</p>
 <p>Pour conclure cette section, nous énonçons un résultat de
 Douady and Hubbard au sujet du nombre maximal d'orbites périodiques
 super-attractives, attractives et neutres d'une fonction polynomiale.
-Nous avons vu précédemment que si
+Nous déduisons de la
+<script language="javascript">refResult("fr4A_36","fr","1");</script>
+du document
+<script language="javascript">
+buildLinK(fractal4A.url_fr, fractal4A.text_fr, "MMathSStat",
+fractal4A.id+"01", fractal4A.target);
+</script>
+que le nombre maximum d'orbites périodiques attractives et
+super-attractives d'une fonction polynomiale de degré
+<math display="inline"><mi>d</mi></math>
+est au plus
+<math display="inline"><mrow><mi>d</mi><mo>-</mo><mn>1</mn></mrow></math>.
+Nous avons vu dans la démonstration du
+<script language="javascript">refResult("fr4B_5","fr","2");</script>
+que si
 <math display="inline"><msub><mi>k</mi><mn class="ss1">1</mn></msub></math>
 est le nombre d'orbites périodiques super-attractives ou attractives, et
 <math display="inline"><msub><mi>k</mi><mn class="ss1">2</mn></msub></math>
@@ -6771,472 +7156,6 @@ qui sont toujours sans réponses.</p>
 
 <hr class="MMathSStat">
 
-<h3 id="JuliaFig">Représentation graphique des ensembles de Julia</h3>
-
-<p>La meilleure méthode pour dessiner l'ensemble de Julia d'une
-fonction rationnelle
-<math display="inline"><mrow><mi>R</mi>
-<mo lspace="0.2222em" rspace="0.2222em">:</mo>
-<msub><mi>&complexes;</mi><mi class="ss1">&infin;</mi></msub><mo>&rarr;</mo>
-<msub><mi>&complexes;</mi><mi class="ss1">&infin;</mi></msub></mrow></math>
-repose sur la
-<script language="javascript">refResult("fr4A_16","fr","49");</script>.
-En particulier, si nous pouvons trouver un point
-<math display="inline"><mrow><mi>w</mi><mo>&in;</mo><msub>
-<mi>J</mi><mi class="ss1">P</mi></msub></mrow></math>,
-alors
-<math display="inline"><msub><mi>J</mi><mi class="ss1">R</mi></msub></math>
-est la fermeture de
-<math display="inline"><mrow><mrow><munder><mo movablelimits="false">&cup;</mo>
-<mrow><mi class="ss1">n</mi><mo class="ss1">&gt;</mo><mn class="ss1">0</mn>
-</mrow></munder></mrow><msup><mi>R</mi><mrow>
-<mo form="prefix" stretchy="false" lspace="0em" rspace="0em" class="ss1">&compfn;</mo>
-<mrow><mo fence="true" form="prefix" stretchy="false" class="ss1">(</mo>
-<mo form="prefix" stretchy="false" class="ss1">-</mo><mi class="ss1">n</mi>
-<mo fence="true" form="postfix" stretchy="false" class="ss1">)</mo></mrow>
-</mrow></msup><mrow><mo fence="true" form="prefix" stretchy="false">(</mo>
-<mrow><mo fence="true" form="prefix" stretchy="false">{</mo><mi>w</mi>
-<mo fence="true" form="postfix" stretchy="false">}</mo></mrow>
-<mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></math>.
-Cependant, le temps de calcul et l'espace mémoire d'un ordinateur
-peuvent limiter l'usage de cette méthode.  De plus, la résolution de
-l'écran d'ordinateur peut affecter l'apparence de l'image.  Cette
-méthode est mise en oeuvre dans le document
-<script language="javascript">
-  buildLinK(matlabProgr.url_fr+"#Sect28", matlabProgr.text_fr+" in Matlab",
-  "MMathSStat", matlabProgr.id, matlabProgr.target);
-</script>.  Donc, cette méthode est réservée pour les situations où
-nous avons accès à un bon ordinateur avec un écran d'ordinateur de
-haute résolution.  Pour une application, comme celle ci-dessous, qui est
-écrite en JavaScript et qui est utilisée pour un site Internet, il est
-préférable d'utiliser la méthode moins exigeante décrite ci-dessous.</p>
-
-<p>Dans la suite de cette section, nous considérons la fonction
-polynomiale
-<math display="inline"><msub><mi>P</mi><mi class="ss1">c</mi></msub></math>
-définie par
-<math display="inline"><mrow><msub><mi>P</mi><mi class="ss1">c</mi></msub>
-<mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>z</mi>
-<mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo>
-<msup><mi>z</mi><mn class="ss1">2</mn></msup><mo>+</mo><mi>c</mi>
-</mrow></math>
-pour
-<math display="inline"><mrow><mi>c</mi><mo>&in;</mo><mi>&complexes;</mi>
-</mrow></math>
-fixe mais arbitraire.</p>
-
-<div class="Note">
-<p><em>Remarque</em>: Rappelons que nous avons vu à
-l'<script language="javascript">refResult("fr4A_37","fr","1");</script>
-que toute fonction polynomiale de degré deux est
-conformément conjuguée à une fonction polynomiale
-<math display="inline"><msub><mi>P</mi><mi class="ss1">c</mi></msub></math>
-pour une certaine valeur de
-<math display="inline"><mi>c</mi></math>.
-Ainsi, il n'y a aucune perte de généralité à considérer seulement les
-fonctions polynomiales
-<math display="inline"><msub><mi>P</mi><mi class="ss1">c</mi></msub></math>.
-</p>
-</div>
-
-<p>Pour dessiner l'ensemble de Julia
-<math display="inline"><msub><mi>J</mi><msub><mi class="ss1">P</mi>
-<mi class="ss2">c</mi></msub></msub></math>
-de
-<math display="inline"><msub><mi>P</mi><mi class="ss1">c</mi></msub></math>,
-nous utilisons le fait que
-<math display="inline"><mrow><msub><mi>J</mi><msub><mi class="ss1">P</mi>
-<mi class="ss2">c</mi></msub></msub><mo>=</mo><mi>&part;</mi><msup>
-<mi>W</mi><mi class="ss1">s</mi></msup><mrow>
-<mo fence="true" form="prefix" stretchy="false">(</mo><mi>&infin;</mi>
-<mo separator="true">,</mo><msub><mi>P</mi><mi class="ss1">c</mi></msub>
-<mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo>
-<mi>&part;</mi><msup><mi>W</mi><mi class="ss1">i</mi></msup><mrow>
-<mo fence="true" form="prefix" stretchy="false">(</mo><mi>&infin;</mi>
-<mo separator="true">,</mo><msub><mi>P</mi><mi class="ss1">c</mi></msub>
-<mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></math>,
-la frontière du basin d'attraction du point fixe
-<math display="inline"><mi>&infin;</mi></math>
-de
-<math display="inline"><msub><mi>P</mi><mi class="ss1">c</mi></msub></math>.
-En fait, l'application ci-dessous dessine
-<em>l'ensemble de Julia plein</em> de
-<math display="inline"><msub><mi>P</mi><mi class="ss1">c</mi></msub></math>;
-C'est-à-dire, l'ensemble
-<math display="inline"><mrow><msub><mi>K</mi><msub><mi class="ss1">P</mi>
-<mi class="ss2">c</mi></msub></msub><mo>=</mo><mi>&complexes;</mi>
-<mo>&setminus;</mo><msup><mi>W</mi><mi class="ss1">s</mi></msup><mrow>
-<mo fence="true" form="prefix" stretchy="false">(</mo><mi>&infin;</mi>
-<mo separator="true">,</mo><msub><mi>P</mi><mi class="ss1">c</mi></msub>
-<mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></math>.
-Donc, la frontière
-<math display="inline"><mrow><mi>&part;</mi>
-<msub><mi>K</mi><msub><mi class="ss1">P</mi>
-<mi class="ss2">c</mi></msub></msub></mrow></math>
-de
-<math display="inline"><msub><mi>K</mi><msub><mi class="ss1">P</mi>
-<mi class="ss2">c</mi></msub></msub></math>
-est l'ensemble de Julia
-<math display="inline"><mrow><msub><mi>J</mi><msub><mi class="ss1">P</mi>
-<mi class="ss2">c</mi></msub></msub></mrow></math>
-de
-<math display="inline"><msub><mi>P</mi><mi class="ss1">c</mi></msub></math>.
-</p>
-
-<p>Il découle de la
-<script language="javascript">refResult("fr4B_21","fr","90");</script>
-que l'ensemble de Julia plein
-<math display="inline"><msub><mi>K</mi><msub><mi class="ss1">P</mi>
-<mi class="ss2">c</mi></msub></msub></math>
-est complètement invariant.</p>
-
-<div class="Theo">
-<p>
-<script language="javascript">
-titleResult("fr4B_30","fr");
-</script>
-Si
-<math display="inline"><mrow><mi>|</mi><mi>z</mi><mi>|</mi><mo>&gt;</mo>
-<mi>C</mi><mo>=</mo><mi>max</mi><mrow>
-<mo fence="true" form="prefix" stretchy="false">{</mo>
-<mi>|</mi><mi>c</mi><mi>|</mi><mo separator="true">,</mo><mn>2</mn>
-<mo fence="true" form="postfix" stretchy="false">}</mo></mrow></mrow></math>,
-alors
-<math display="inline"><mrow><mi>|</mi><msubsup><mi>P</mi>
-<mi class="ss1">c</mi><mrow>
-<mo form="prefix" stretchy="false" lspace="0em" rspace="0em" class="ss1">&compfn;</mo>
-<mi class="ss1">j</mi></mrow></msubsup><mrow>
-<mo fence="true" form="prefix" stretchy="false">(</mo><mi>z</mi>
-<mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mi>|</mi>
-<mo>&rarr;</mo><mi>&infin;</mi></mrow></math>
-lorsque
-<math display="inline"><mrow><mi>j</mi><mo>&rarr;</mo><mi>&infin;</mi>
-</mrow></math>.
-</p>
-</div>
-
-<p><em>Démonstration</em>  Étant donné
-<math display="inline"><mrow><mi>|</mi><mi>z</mi><mi>|</mi><mo>&gt;</mo>
-<mi>C</mi></mrow>.</math>,
-nous démontrons par induction que</p>
-
-<div class="EQ_center">
-<math display="block" style="display:block math;"><mrow><mi>|</mi><msubsup>
-<mi>P</mi><mi class="ss1">c</mi><mrow>
-<mo form="prefix" stretchy="false" lspace="0em" rspace="0em" class="ss1">&compfn;</mo>
-<mi class="ss1">j</mi></mrow></msubsup><mrow>
-<mo fence="true" form="prefix" stretchy="false">(</mo><mi>z</mi>
-<mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mi>|</mi>
-<mo>&ge;</mo><mi>|</mi><mi>z</mi><mi>|</mi><msup><mrow>
-<mo fence="true" form="prefix" stretchy="false">(</mo><mn>1</mn>
-<mo>+</mo><mi>&delta;</mi><mo fence="true" form="postfix" stretchy="false">)</mo>
-</mrow><mi class="ss1">j</mi></msup><mo>&gt;</mo><mi>C</mi></mrow></math>
-</div>
-
-<p>pour tout
-<math display="inline"><mrow><mi>j</mi><mo>&gt;</mo><mn>0</mn></mrow>.</math>
-et une valeur
-<math display="inline"><mrow><mi>&delta;</mi><mo>&gt;</mo>
-<mn>0</mn></mrow></math>.
-<span id="proof15A">&nbsp;...</span></p>
-<div id="proof15B" class="moreORless">
-
-<p>Nous obtenons de
-<math display="inline"><mrow><mi>|</mi><msup><mi>w</mi><mn class="ss1">2</mn>
-</msup><mi>|</mi><mo>=</mo><mi>|</mi><msup><mi>w</mi><mn class="ss1">2</mn>
-</msup><mo>+</mo><mi>c</mi><mo>-</mo><mi>c</mi><mi>|</mi><mo>&le;</mo>
-<mi>|</mi><msup><mi>w</mi><mn class="ss1">2</mn></msup><mo>+</mo><mi>c</mi>
-<mi>|</mi><mo>+</mo><mi>|</mi><mi>c</mi><mi>|</mi></mrow></math>
-que
-<math display="inline"><mrow><mi>|</mi><msup><mi>w</mi><mn class="ss1">2</mn>
-</msup><mi>|</mi><mo>-</mo><mi>|</mi><mi>c</mi><mi>|</mi><mo>&le;</mo>
-<mi>|</mi><msup><mi>w</mi><mn class="ss1">2</mn></msup><mo>+</mo><mi>c</mi>
-<mi>|</mi><mo>=</mo><mi>|</mi><msub><mi>P</mi><mi class="ss1">c</mi></msub>
-<mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>w</mi>
-<mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mi>|</mi>
-</mrow></math>
-pour tout
-<math display="inline"><mrow><mi>w</mi><mo>&in;</mo>
-<mi>&complexes;</mi></mrow></math>.
-Puisque
-<math display="inline"><mrow><mi>|</mi><mi>z</mi><mi>|</mi><mo>&gt;</mo>
-<mi>C</mi></mrow></math>,
-nous avons que
-<math display="inline"><mrow><mi>|</mi><mi>z</mi><mi>|</mi><mo>=</mo>
-<mn>2</mn><mo>+</mo><mi>&delta;</mi></mrow></math>
-pour une valeur
-<math display="inline"><mrow><mi>&delta;</mi><mo>&gt;</mo>
-<mn>0</mn></mrow></math>.
-Ainsi,</p>
-
-<div class="EQ_center">
-<math display="block" style="display:block math;"><mrow><mi>|</mi><msub>
-<mi>P</mi><mi class="ss1">c</mi></msub><mrow>
-<mo fence="true" form="prefix" stretchy="false">(</mo><mi>z</mi>
-<mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mi>|</mi>
-<mo>&ge;</mo><mi>|</mi><msup><mi>z</mi><mn class="ss1">2</mn></msup>
-<mi>|</mi><mo>-</mo><mi>|</mi><mi>c</mi><mi>|</mi><mo>=</mo><msup><mrow>
-<mi>|</mi><mi>z</mi><mi>|</mi></mrow><mn class="ss1">2</mn></msup><mo>-</mo>
-<mi>|</mi><mi>c</mi><mi>|</mi><mo>&ge;</mo><msup><mrow><mi>|</mi><mi>z</mi>
-<mi>|</mi></mrow><mn class="ss1">2</mn></msup><mo>-</mo><mi>|</mi><mi>z</mi>
-<mi>|</mi></mrow></math>
-
-<math display="block" style="display:block math;"><mrow>
-<mo>=</mo><mi>|</mi><mi>z</mi><mi>|</mi><mrow>
-<mo fence="true" form="prefix" stretchy="false">(</mo><mi>|</mi><mi>z</mi>
-<mi>|</mi><mo>-</mo><mn>1</mn>
-<mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo>
-<mi>|</mi><mi>z</mi><mi>|</mi><mrow>
-<mo fence="true" form="prefix" stretchy="false">(</mo><mn>1</mn><mo>+</mo>
-<mi>&delta;</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow>
-<mo>&gt;</mo><mi>|</mi><mi>z</mi><mi>|</mi><mo>&gt;</mo><mi>C</mi>
-<mspace width="1ex"></mspace><mtext>.</mtext></mrow></math>
-</div>
-
-<p>Ceci démontre notre énoncé initial pour
-<math display="inline"><mrow><mi>j</mi><mo>=</mo><mn>1</mn></mrow></math>.
-Nous assumons que notre énoncé initial est vrai pour une valeur
-arbitraire
-<math display="inline"><mrow><mi>j</mi><mo>&ge;</mo><mn>1</mn></mrow></math>.
-Puisque
-<math display="inline"><mrow><mi>|</mi><msubsup>
-<mi>P</mi><mi class="ss1">c</mi><mrow>
-<mo form="prefix" stretchy="false" lspace="0em" rspace="0em" class="ss1">&compfn;</mo>
-<mi class="ss1">j</mi></mrow></msubsup><mrow>
-<mo fence="true" form="prefix" stretchy="false">(</mo><mi>z</mi>
-<mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mi>|</mi>
-<mo>&gt;</mo><mi>C</mi></mrow></math>
-par supposition, nous obtenons de l'énoncé initial avec
-<math display="inline"><mrow><mi>j</mi><mo>=</mo><mn>1</mn></mrow></math>
-que</p>
-
-<div class="EQ_center">
-<math display="block" style="display:block math;"><mrow><mi>|</mi><msubsup>
-<mi>P</mi><mi class="ss1">c</mi><mrow>
-<mo form="prefix" stretchy="false" lspace="0em" rspace="0em" class="ss1">&compfn;</mo>
-<mo fence="true" form="prefix" stretchy="false" class="ss1">(</mo>
-<mi class="ss1">j</mi><mo class="ss1">+</mo><mn class="ss1">1</mn>
-<mo fence="true" form="postfix" stretchy="false" class="ss1">)</mo>
-</mrow></msubsup><mrow>
-<mo fence="true" form="prefix" stretchy="false">(</mo><mi>z</mi>
-<mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mi>|</mi>
-<mo>=</mo><mi>|</mi><msub><mi>P</mi><mi class="ss1">c</mi></msub><mrow>
-<mo fence="true" form="prefix" stretchy="false">(</mo><msubsup>
-<mi>P</mi><mi class="ss1">c</mi><mrow>
-<mo form="prefix" stretchy="false" lspace="0em" rspace="0em" class="ss1">&compfn;</mo>
-<mi class="ss1">j</mi></mrow></msubsup><mrow>
-<mo fence="true" form="prefix" stretchy="false">(</mo><mi>z</mi>
-<mo fence="true" form="postfix" stretchy="false">)</mo></mrow>
-<mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mi>|</mi>
-<mo>&ge;</mo><mi>|</mi><msubsup><mi>P</mi><mi class="ss1">c</mi><mrow>
-<mo form="prefix" stretchy="false" lspace="0em" rspace="0em" class="ss1">&compfn;</mo>
-<mi class="ss1">j</mi></mrow></msubsup><mrow>
-<mo fence="true" form="prefix" stretchy="false">(</mo><mi>z</mi>
-<mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mi>|</mi>
-<mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>1</mn>
-<mo>+</mo><mi>&delta;</mi>
-<mo fence="true" form="postfix" stretchy="false">)</mo></mrow>
-<mspace width="1ex"></mspace><mtext>.</mtext></mrow></math>
-</div>
-
-<p>Il découle de notre assomption que l'énoncé initial est vrai pour
-<math display="inline"><mi>j</mi></math>
-que</p>
-
-<div class="EQ_center">
-<math display="block" style="display:block math;"><mrow><mi>|</mi><msubsup>
-<mi>P</mi><mi class="ss1">c</mi><mrow>
-<mo form="prefix" stretchy="false" lspace="0em" rspace="0em" class="ss1">&compfn;</mo>
-<mo fence="true" form="prefix" stretchy="false" class="ss1">(</mo>
-<mi class="ss1">j</mi><mo class="ss1">+</mo><mn class="ss1">1</mn>
-<mo fence="true" form="postfix" stretchy="false" class="ss1">)</mo>
-</mrow></msubsup><mrow>
-<mo fence="true" form="prefix" stretchy="false">(</mo><mi>z</mi>
-<mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mi>|</mi>
-<mo>&ge;</mo><mi>|</mi><mi>z</mi><mi>|</mi><msup>
-<mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mn>1</mn>
-<mo>+</mo><mi>&delta;</mi>
-<mo fence="true" form="postfix" stretchy="false">)</mo></mrow>
-<mrow><mi class="ss1">j</mi><mo class="ss1">+</mo>
-<mn class="ss1">1</mn></mrow></msup><mo>&gt;</mo><mi>|</mi>
-<mi>z</mi><mi>|</mi><mo>&gt;</mo><mi>C</mi>
-<mspace width="1ex"></mspace><mtext>.</mtext></mrow></math>
-</div>
-
-<p>Ceci termine la démonstration par induction de notre énoncé initial.
-Ainsi, nous avons que</p>
-
-<div class="EQ_center">
-<math display="block" style="display:block math;"><mrow><mi>|</mi><msubsup>
-<mi>P</mi><mi class="ss1">c</mi><mrow>
-<mo form="prefix" stretchy="false" lspace="0em" rspace="0em" class="ss1">&compfn;</mo>
-<mi class="ss1">j</mi></mrow></msubsup><mrow>
-<mo fence="true" form="prefix" stretchy="false">(</mo><mi>z</mi>
-<mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mi>|</mi>
-<mo>&ge;</mo><mi>|</mi><mi>z</mi><mi>|</mi><msup><mrow>
-<mo fence="true" form="prefix" stretchy="false">(</mo><mn>1</mn>
-<mo>+</mo><mi>&delta;</mi>
-<mo fence="true" form="postfix" stretchy="false">)</mo>
-</mrow><mi class="ss1">j</mi></msup><mo>&rarr;</mo>
-<mi>&infin;</mi></mrow></math>
-</div>
-
-<p>lorsque
-<math display="inline"><mrow><mi>j</mi><mo>&rarr;</mo><mi>&infin;</mi>
-</mrow></math>.
-<span class="Proof_Right">&#8718;</span></p>
-</div>
-<button onclick="moreORless('proof15A','proof15B','proof15C','fr')"
-class="mORl" id="proof15C">Pour en savoir plus</button>
-
-<p>Nous avons donc que
-<math display="inline"><mrow><msup><mi>W</mi><mi class="ss1">s</mi></msup>
-<mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>&infin;</mi>
-<mo separator="true">,</mo><msub><mi>P</mi><mi class="ss1">c</mi></msub>
-<mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo>
-<mrow><mo fence="true" form="prefix" stretchy="false">{</mo><mi>z</mi>
-<mo>&in;</mo><mi>&complexes;</mi><mo lspace="0.2222em" rspace="0.2222em">:</mo>
-<mi>|</mi><msubsup><mi>P</mi><mi class="ss1">c</mi><mrow>
-<mo form="prefix" stretchy="false" lspace="0em" rspace="0em" class="ss1">&compfn;</mo>
-<mi class="ss1">j</mi></mrow></msubsup><mrow>
-<mo fence="true" form="prefix" stretchy="false">(</mo><mi>z</mi>
-<mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mi>|</mi>
-<mo>&gt;</mo><mi>C</mi><mspace width="1ex"></mspace>
-<mtext>pour une valeur de</mtext><mspace width="1ex"></mspace>
-<mi>j</mi><mo fence="true" form="postfix" stretchy="false">}</mo>
-</mrow></mrow></math>.
-</p>
-
-<p>Dans le but de dessiner des ensembles de Julia pleins, nous
-choisissons un grand nombre
-<math display="inline"><mi>N</mi></math>,
-disons
-<math display="inline"><mrow><mi>N</mi><mo>=</mo><mn>50</mn></mrow></math>,
-et nous déclarons que
-<math display="inline"><mrow><mi>z</mi><mo>&in;</mo><msub><mi>K</mi><msub>
-<mi class="ss1">P</mi><mi class="ss2">c</mi></msub></msub></mrow></math>
-si
-<math display="inline"><mrow><mi>|</mi><msubsup><mi>P</mi>
-<mi class="ss1">c</mi><mrow>
-<mo form="prefix" stretchy="false" lspace="0em" rspace="0em" class="ss1">&compfn;</mo>
-<mi class="ss1">n</mi></mrow></msubsup><mrow>
-<mo fence="true" form="prefix" stretchy="false">(</mo><mi>z</mi>
-<mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mi>|</mi>
-<mo>&lt;</mo><mi>C</mi></mrow></math>
-pour tout
-<math display="inline"><mrow><mi>n</mi><mo>&le;</mo><mi>N</mi></mrow></math>.
-Naturellement, nous n'obtenons pas exactement
-<math display="inline"><msub><mi>K</mi><msub>
-<mi class="ss1">P</mi><mi class="ss2">c</mi></msub></msub></math>
-mais, si
-<math display="inline"><mi>N</mi></math>
-est assez grand, c'est une approximation assez précise de
-<math display="inline"><msub><mi>K</mi><msub>
-<mi class="ss1">P</mi><mi class="ss2">c</mi></msub></msub></math>
-pour les écrans d'ordinateurs dont la résolution est limitée par le
-nombre de pixels.  Quand nous dessinons des ensembles de Julia,
-nous devons tenir compte de l'augmentation du temps de calcul lorsque
-nous augmentons
-<math display="inline"><mi>N</mi></math>.
-</p>
-
-<p>Quand
-<math display="inline"><msub><mi>J</mi><msub>
-<mi class="ss1">P</mi><mi class="ss2">c</mi></msub></msub></math>
-est une dendrite, alors
-<math display="inline"><mrow><msub><mi>K</mi><msub>
-<mi class="ss1">P</mi><mi class="ss2">c</mi></msub></msub><mo>=</mo>
-<msub><mi>J</mi><msub><mi class="ss1">P</mi><mi class="ss2">c</mi>
-</msub></msub><mrow></math>
-a un intérieur vide.  Donc, dans cette situation, il est possible que
-la figure soit presque vide si la majorité des pixels de l'écran
-d'ordinateur ne sont pas associés à des points dans
-<math display="inline"><msub><mi>K</mi><msub>
-<mi class="ss1">P</mi><mi class="ss2">c</mi></msub></msub></math>.
-D'autres méthodes numériques pour dessiner les ensembles de Julia,
-incluant les dendrites, sont décrites à la section
-<script language="javascript">
-buildLinK(matlabProgr.url_fr+"#Sect28", "Ensembles de Julia","MMathSStat",
-matlabProgr.id, matlabProgr.target);
-</script> du document
-<script language="javascript">
-  buildLinK(matlabProgr.url_fr, matlabProgr.text_fr+" in Matlab",
-  "MMathSStat", matlabProgr.id, matlabProgr.target);
-</script>.</p>
-
-<p>Nous pouvons utiliser l'application graphique ci-dessous
-pour dessiner des ensembles de Julia pleins.  Étant donné un nombre
-complexe
-<math display="inline"><mi>c</mi></math>,
-les points
-<math display="inline"><mi>z</mi></math>
-du plan complexe qui sont colorés en noire sont des points qui appartiennent
-à l'ensemble
-<math display="inline"><msub><mi>K</mi><msub>
-<mi class="ss1">P</mi><mi class="ss2">c</mi></msub></msub></math>.
-La frontière de la région en noire est donc <em>l'ensemble de Julia</em> de
-<math display="inline"><msub><mi>P</mi><mi class="ss1">c</mi></msub></math>.
-</p>
-
-<div class="center">
-<canvas id="julia" width="400" height="400"> </canvas>
-</div>
-
-<input type="hidden" value="0.27" id="default_c_real">
-<input type="hidden" value="-0.48" id="default_c_img">
-
-<table class="noB">
-<tr><td style="width: 50%;">
-<ul>
-<li>
-<math display="inline"><mrow><mtext>Real</mtext><mrow>
-<mo fence="true" form="prefix" stretchy="false">(</mo><mi>c</mi>
-<mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo>
-</mrow></math>
-  <input type="text" value="0.27" id="c_real"></li>
-<li>
-<math display="inline"><mrow><mtext>Im</mtext><mrow>
-<mo fence="true" form="prefix" stretchy="false">(</mo><mi>c</mi>
-<mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo>
-</mrow></math>
-  <input type="text" value="-0.48" id="c_img"> </li>
-<li> Nombre d'itérations <input type="text" value="100" id="julia_nbr"></li>
-<li> <input type="button" value="Départ" onclick="julia()">
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <input type="button" value="Effacer"
-	 onclick="clearCanvasText
-	  ('julia','c_real','c_img','default_c_real','default_c_img')"> </li>
-</ul>
-</td>
-<td style="width: 50%;">
-<p>Pour <em>agrandir</em> une région de l'ensemble de Julia, il suffit
-de cliquer avec le bouton gauche de la souris sur la région désirée dans la
-figure ci-dessus.  Le nombre d'itérations doit être augmenté lorsque
-l'image est agrandie pour obtenir une image plus précise. </p>
-<p><em>Attention</em>: Augmenter le nombre d'itérations n'assure pas
-la production d'une image plus précise en raison des erreurs de
-troncature.  En fait, le contraire peut se produire.</p>
-<p>Pour voir l'<q lang="fr">ombre</q> d'une dendrite, le nombre
-d'itérations doit être petit.</p>
-<p>Seulement des nombres décimaux peuvent être utilisés comme valeurs
-de
-<math display="inline"><mrow><mtext>Real</mtext><mrow>
-<mo fence="true" form="prefix" stretchy="false">(</mo><mi>c</mi>
-<mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></math>
-et
-<math display="inline"><mrow><mtext>Im</mtext><mrow>
-<mo fence="true" form="prefix" stretchy="false">(</mo><mi>c</mi>
-<mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></math>.
-Un expression de la forme
-<math display="inline"><mrow><mn>1</mn><mi>/</mi><mn>2</mn></mrow></math>
-n'est pas acceptable car le contenu de ces champs n'est pas évalué
-mathématiquement.</p>
-</td>
-</tr>
-</table>
-
-<hr class="MMathSStat">
-
 <h3 id="REF">Références</h3>
 
 <p>Le contenu de ce document est principalement basé sur les livres et
@@ -7255,6 +7174,10 @@ Ssystems</em>, The Benjamin/Cummings Publishing Co., Inc. (1986).</li>
 <li id="AD">A. Douady, <em>Systèmes dynamiques holomorphes</em>,
 Séminaire Bourbaki, 35<sup>e</sup> année, <em>599</em>, Astérisque
 105-106 (1982), 39-63.</li>
+<li id="DH1">A. Douady and J. Hubbard (avec la collaboration de
+P. Lavours, T. Lei et P. Sentena), <em>Étude dynamique des polynômes
+complexes</em>, Soc. Math. France (2007). (The initial version was
+published in Publ. Math. Orsay in 1984, 1985.)</li>
 <li id="PF">P. Fatou, <em>Sur les équations fonctionnelles
 (3<sup>e</sup> mémoire)</em>, Null. Sci. Math., <em>48</em>, (1920),
 208-314.</li>
@@ -7287,7 +7210,7 @@ pour une liste plus exhaustive de références.</p>
 <tr> <td rowspan="1" colspan="1" class="left">
 <a href="fractal4A_fr.html"> Document précédent </a> </td>
 <td rowspan="1" colspan="1" class="right">
-<a href="fractal5_fr.html"> Document suivant </a> </td>
+<a href="fractal4C_fr.html"> Document suivant </a> </td>
 </tr>
 </table>
 
